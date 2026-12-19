@@ -32,6 +32,9 @@
   <data name="Tool_Mass" xml:space="preserve">
     <value>Calculadora de masas</value>
   </data>
+  <data name="Tool_Morse" xml:space="preserve">
+    <value>Morse</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -95,5 +98,52 @@
   </data>
   <data name="Rule_TapHint" xml:space="preserve">
     <value>Toca a lo largo del lado izquierdo para leer una medida</value>
+  </data>
+
+  <!-- Morse con flash / pantalla -->
+  <data name="Morse_TextLabel" xml:space="preserve">
+    <value>Mensaje</value>
+  </data>
+  <data name="Morse_Placeholder" xml:space="preserve">
+    <value>Escribe el texto que quieres transmitir</value>
+  </data>
+  <data name="Morse_Preview" xml:space="preserve">
+    <value>Código morse</value>
+  </data>
+  <data name="Morse_UseFlash" xml:space="preserve">
+    <value>Usar flash</value>
+  </data>
+  <data name="Morse_ModeHelp" xml:space="preserve">
+    <value>Desactivado: transmite con la pantalla. Activado: transmite con el flash del dispositivo.</value>
+  </data>
+  <data name="Morse_ScreenColor" xml:space="preserve">
+    <value>Color de la pantalla</value>
+  </data>
+  <data name="Morse_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Morse_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Morse_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Morse_Transmit" xml:space="preserve">
+    <value>Transmitir</value>
+  </data>
+  <data name="Morse_Stop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="Morse_TapToStop" xml:space="preserve">
+    <value>Toca dos veces la pantalla para detener</value>
+  </data>
+  <data name="Morse_FlashUnavailable" xml:space="preserve">
+    <value>Este dispositivo no tiene flash disponible; se usará la pantalla.</value>
+  </data>
+  <data name="Morse_FlashError" xml:space="preserve">
+    <value>No se pudo encender el flash. Se usará la pantalla.</value>
+  </data>
+  <data name="Morse_Empty" xml:space="preserve">
+    <value>Escribe un texto para transmitir.</value>
   </data>
 </root>

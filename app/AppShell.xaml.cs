@@ -11,6 +11,7 @@ namespace app
             // Rutas de las pantallas: la navegación con Shell muestra el botón
             // de regresar y permite volver a la pantalla principal.
             Routing.RegisterRoute(nameof(RulePage), typeof(RulePage));
+            Routing.RegisterRoute(nameof(MorsePage), typeof(MorsePage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
         }
     }

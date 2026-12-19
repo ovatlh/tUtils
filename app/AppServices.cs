@@ -17,6 +17,11 @@ public static class AppServices
 
     public static ThemeService Theme { get; } = new();
 
+    private static FlashlightService? _flashlight;
+
+    /// <summary>Flash del dispositivo; se crea la primera vez que se usa.</summary>
+    public static FlashlightService Flashlight => _flashlight ??= new FlashlightService();
+
     public static void Initialize(Application app)
     {
         App = app;
