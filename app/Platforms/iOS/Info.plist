@@ -28,5 +28,12 @@
 	</array>
 	<key>XSAppIconAssets</key>
 	<string>Assets.xcassets/appicon.appiconset</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>es-MX</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>es-MX</string>
+		<string>en-US</string>
+	</array>
 </dict>
 </plist>

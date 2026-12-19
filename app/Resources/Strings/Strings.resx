@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- Pantalla principal -->
+  <data name="Tools_Heading" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+  <data name="Tool_Rule" xml:space="preserve">
+    <value>Regla</value>
+  </data>
+  <data name="Tool_Compass" xml:space="preserve">
+    <value>Brújula</value>
+  </data>
+  <data name="Tool_Converter" xml:space="preserve">
+    <value>Conversor de unidades</value>
+  </data>
+  <data name="Tool_Area" xml:space="preserve">
+    <value>Calculadora de áreas</value>
+  </data>
+  <data name="Tool_Mass" xml:space="preserve">
+    <value>Calculadora de masas</value>
+  </data>
+  <data name="Tool_ComingSoon" xml:space="preserve">
+    <value>Próximamente</value>
+  </data>
+
+  <!-- Opciones -->
+  <data name="Settings_Heading" xml:space="preserve">
+    <value>Opciones</value>
+  </data>
+  <data name="Settings_Appearance" xml:space="preserve">
+    <value>Apariencia</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema de la aplicación</value>
+  </data>
+  <data name="Theme_Day" xml:space="preserve">
+    <value>Día</value>
+  </data>
+  <data name="Theme_Night" xml:space="preserve">
+    <value>Noche</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Idioma de la aplicación</value>
+  </data>
+
+  <!-- Regla -->
+  <data name="Unit_Cm" xml:space="preserve">
+    <value>cm</value>
+  </data>
+  <data name="Unit_In" xml:space="preserve">
+    <value>in</value>
+  </data>
+  <data name="Rule_Calibrate" xml:space="preserve">
+    <value>Calibrar</value>
+  </data>
+  <data name="Rule_CalibrationTitle" xml:space="preserve">
+    <value>Calibración de la regla</value>
+  </data>
+  <data name="Rule_CalibrationHelp" xml:space="preserve">
+    <value>Coloca una regla física a lo largo del lado izquierdo de la pantalla, con su marca 0 en el borde superior. Ajusta la escala hasta que la línea de referencia coincida con la marca de la regla real. Si la línea de referencia se sale de la pantalla, elige una referencia menor.</value>
+  </data>
+  <data name="Rule_Reference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="Rule_Scale" xml:space="preserve">
+    <value>Escala</value>
+  </data>
+  <data name="Rule_ScreenLength" xml:space="preserve">
+    <value>Largo de la pantalla</value>
+  </data>
+  <data name="Rule_Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Rule_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Rule_Reset" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Rule_Saved" xml:space="preserve">
+    <value>Calibración guardada</value>
+  </data>
+  <data name="Rule_TapHint" xml:space="preserve">
+    <value>Toca a lo largo del lado izquierdo para leer una medida</value>
+  </data>
+</root>

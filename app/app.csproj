@@ -28,7 +28,10 @@
 		<MauiXamlInflator>SourceGen</MauiXamlInflator>
 
 		<!-- Display name -->
-		<ApplicationTitle>app</ApplicationTitle>
+		<ApplicationTitle>tUtils</ApplicationTitle>
+
+		<!-- Idioma neutro: se usa cuando no existe recurso para el idioma solicitado -->
+		<NeutralLanguage>es-MX</NeutralLanguage>
 
 		<!-- App Identifier -->
 		<ApplicationId>com.companyname.app</ApplicationId>

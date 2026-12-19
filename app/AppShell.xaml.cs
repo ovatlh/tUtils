@@ -1,10 +1,17 @@
-﻿namespace app
+﻿using app.Views;
+
+namespace app
 {
     public partial class AppShell : Shell
     {
         public AppShell()
         {
             InitializeComponent();
+
+            // Rutas de las pantallas: la navegación con Shell muestra el botón
+            // de regresar y permite volver a la pantalla principal.
+            Routing.RegisterRoute(nameof(RulePage), typeof(RulePage));
+            Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
         }
     }
 }
