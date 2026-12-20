@@ -333,7 +333,7 @@ public partial class EmergencyLightsPage : ContentPage
 
         Shell.SetNavBarIsVisible(this, false);
         KeepScreenOn(true);
-        SensorOrientation.Enable();
+        SensorOrientation.Disable();
 
         SetLights(null, null);
         PreviewOverlay.IsVisible = true;
