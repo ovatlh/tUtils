@@ -9,4 +9,5 @@ public static class SettingsKeys
     public const string MorseMode = "morse.mode";
     public const string MorseColor = "morse.color";
     public const string MorseDotMs = "morse.dotms";
+    public const string LightsStepMs = "lights.stepms";
 }

@@ -35,6 +35,9 @@
   <data name="Tool_Morse" xml:space="preserve">
     <value>Morse</value>
   </data>
+  <data name="Tool_EmergencyLights" xml:space="preserve">
+    <value>Luces de emergencia</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -145,5 +148,49 @@
   </data>
   <data name="Morse_Empty" xml:space="preserve">
     <value>Escribe un texto para transmitir.</value>
+  </data>
+
+  <!-- Luces de emergencia -->
+  <data name="Lights_Help" xml:space="preserve">
+    <value>Elige un tipo de luz para verla a pantalla completa.</value>
+  </data>
+  <data name="Lights_ListTitle" xml:space="preserve">
+    <value>Tipos de luz</value>
+  </data>
+  <data name="Lights_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Lights_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Lights_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Lights_TapToExit" xml:space="preserve">
+    <value>Toca dos veces o presiona atrás para salir</value>
+  </data>
+  <data name="Lights_Police" xml:space="preserve">
+    <value>Policía</value>
+  </data>
+  <data name="Lights_Police_Desc" xml:space="preserve">
+    <value>Rojo y azul alternantes</value>
+  </data>
+  <data name="Lights_Ambulance" xml:space="preserve">
+    <value>Ambulancia</value>
+  </data>
+  <data name="Lights_Ambulance_Desc" xml:space="preserve">
+    <value>Rojo y blanco alternantes</value>
+  </data>
+  <data name="Lights_FireTruck" xml:space="preserve">
+    <value>Camión de bomberos</value>
+  </data>
+  <data name="Lights_FireTruck_Desc" xml:space="preserve">
+    <value>Rojo con destellos blancos</value>
+  </data>
+  <data name="Lights_Warning" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="Lights_Warning_Desc" xml:space="preserve">
+    <value>Ámbar alternante</value>
   </data>
 </root>
