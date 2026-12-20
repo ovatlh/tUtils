@@ -299,4 +299,36 @@
   <data name="Picker_Title" xml:space="preserve">
     <value>Choose color</value>
   </data>
+
+  <!-- Compass -->
+  <data name="Compass_Help" xml:space="preserve">
+    <value>The red arrow always points to magnetic north.</value>
+  </data>
+  <data name="Compass_HeadingLabel" xml:space="preserve">
+    <value>Heading</value>
+  </data>
+  <data name="Compass_UnavailableTitle" xml:space="preserve">
+    <value>Compass unavailable</value>
+  </data>
+  <data name="Compass_Unavailable" xml:space="preserve">
+    <value>This device doesn't have the sensors required (magnetometer and accelerometer) to calculate north.</value>
+  </data>
+  <data name="Compass_StartErrorTitle" xml:space="preserve">
+    <value>Could not start the compass</value>
+  </data>
+  <data name="Compass_StartError" xml:space="preserve">
+    <value>There was a problem activating the compass sensors.</value>
+  </data>
+  <data name="Compass_CardinalN" xml:space="preserve">
+    <value>N</value>
+  </data>
+  <data name="Compass_CardinalE" xml:space="preserve">
+    <value>E</value>
+  </data>
+  <data name="Compass_CardinalS" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="Compass_CardinalW" xml:space="preserve">
+    <value>W</value>
+  </data>
 </root>

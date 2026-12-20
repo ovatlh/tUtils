@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.CompassPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid Padding="20,16"
+          RowDefinitions="Auto,*,Auto"
+          RowSpacing="12">
+
+        <VerticalStackLayout Grid.Row="0"
+                             Spacing="4">
+            <Label Text="{Binding [Tool_Compass]}"
+                   FontSize="24"
+                   FontAttributes="Bold" />
+            <Label Text="{Binding [Compass_Help]}"
+                   FontSize="12"
+                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                   LineBreakMode="WordWrap" />
+        </VerticalStackLayout>
+
+        <!-- Brújula digital: el limbo y la flecha roja giran para señalar el norte. -->
+        <GraphicsView x:Name="CompassView"
+                      Grid.Row="1"
+                      IsVisible="False"
+                      HorizontalOptions="Fill"
+                      VerticalOptions="Fill" />
+
+        <!-- Se muestra cuando el dispositivo no tiene los sensores necesarios. -->
+        <Border x:Name="UnavailablePanel"
+                Grid.Row="1"
+                IsVisible="False"
+                Padding="18"
+                VerticalOptions="Center"
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 12">
+            <VerticalStackLayout Spacing="8">
+                <Label x:Name="UnavailableTitleLbl"
+                       FontSize="16"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center"
+                       LineBreakMode="WordWrap" />
+                <Label x:Name="UnavailableMessageLbl"
+                       FontSize="13"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       HorizontalTextAlignment="Center"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+        </Border>
+
+        <Border x:Name="HeadingPanel"
+                Grid.Row="2"
+                IsVisible="False"
+                Padding="16,8"
+                HorizontalOptions="Center"
+                MinimumWidthRequest="130"
+                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 12">
+            <VerticalStackLayout Spacing="0">
+                <Label x:Name="HeadingValueLbl"
+                       Text="—"
+                       FontSize="26"
+                       FontAttributes="Bold"
+                       HorizontalTextAlignment="Center" />
+                <Label Text="{Binding [Compass_HeadingLabel]}"
+                       FontSize="11"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       HorizontalTextAlignment="Center" />
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>

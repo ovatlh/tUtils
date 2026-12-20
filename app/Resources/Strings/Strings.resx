@@ -299,4 +299,36 @@
   <data name="Picker_Title" xml:space="preserve">
     <value>Elegir color</value>
   </data>
+
+  <!-- Brújula -->
+  <data name="Compass_Help" xml:space="preserve">
+    <value>La flecha roja apunta siempre al norte magnético.</value>
+  </data>
+  <data name="Compass_HeadingLabel" xml:space="preserve">
+    <value>Rumbo</value>
+  </data>
+  <data name="Compass_UnavailableTitle" xml:space="preserve">
+    <value>Brújula no disponible</value>
+  </data>
+  <data name="Compass_Unavailable" xml:space="preserve">
+    <value>Este dispositivo no cuenta con los sensores necesarios (magnetómetro y acelerómetro) para calcular el norte.</value>
+  </data>
+  <data name="Compass_StartErrorTitle" xml:space="preserve">
+    <value>No se pudo iniciar la brújula</value>
+  </data>
+  <data name="Compass_StartError" xml:space="preserve">
+    <value>Ocurrió un problema al activar los sensores de la brújula.</value>
+  </data>
+  <data name="Compass_CardinalN" xml:space="preserve">
+    <value>N</value>
+  </data>
+  <data name="Compass_CardinalE" xml:space="preserve">
+    <value>E</value>
+  </data>
+  <data name="Compass_CardinalS" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="Compass_CardinalW" xml:space="preserve">
+    <value>O</value>
+  </data>
 </root>

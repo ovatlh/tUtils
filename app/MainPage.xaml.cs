@@ -11,6 +11,9 @@ public partial class MainPage : ContentPage
     private async void OnRuleTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.RulePage));
 
+    private async void OnCompassTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.CompassPage));
+
     private async void OnMorseTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.MorsePage));
 
