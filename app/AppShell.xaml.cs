@@ -15,6 +15,7 @@ namespace app
             Routing.RegisterRoute(nameof(EmergencyLightsPage), typeof(EmergencyLightsPage));
             Routing.RegisterRoute(nameof(CustomLightEditorPage), typeof(CustomLightEditorPage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));
+            Routing.RegisterRoute(nameof(ScrollingMessagePage), typeof(ScrollingMessagePage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
         }
     }

@@ -122,6 +122,9 @@
   <data name="Morse_ScreenColor" xml:space="preserve">
     <value>Screen color</value>
   </data>
+  <data name="Morse_CustomColor" xml:space="preserve">
+    <value>Custom color</value>
+  </data>
   <data name="Morse_Speed" xml:space="preserve">
     <value>Speed</value>
   </data>
@@ -330,5 +333,82 @@
   </data>
   <data name="Compass_CardinalW" xml:space="preserve">
     <value>W</value>
+  </data>
+
+  <!-- Scrolling message -->
+  <data name="Tool_ScrollingMessage" xml:space="preserve">
+    <value>Scrolling message</value>
+  </data>
+  <data name="Scrolling_Help" xml:space="preserve">
+    <value>Shows a full-screen message that slides from one side to the other so it can be read from a distance.</value>
+  </data>
+  <data name="Scrolling_MessageLabel" xml:space="preserve">
+    <value>Message</value>
+  </data>
+  <data name="Scrolling_Placeholder" xml:space="preserve">
+    <value>Type the message you want to show</value>
+  </data>
+  <data name="Scrolling_Font" xml:space="preserve">
+    <value>Font</value>
+  </data>
+  <data name="Scrolling_FontPixel" xml:space="preserve">
+    <value>Pixel</value>
+  </data>
+  <data name="Scrolling_FontConsolas" xml:space="preserve">
+    <value>Consolas</value>
+  </data>
+  <data name="Scrolling_FontSegoeUi" xml:space="preserve">
+    <value>Segoe UI</value>
+  </data>
+  <data name="Scrolling_FontLedBoard" xml:space="preserve">
+    <value>LED board</value>
+  </data>
+  <data name="Scrolling_Speed" xml:space="preserve">
+    <value>Scroll speed</value>
+  </data>
+  <data name="Scrolling_SpeedUnit" xml:space="preserve">
+    <value>px/s</value>
+  </data>
+  <data name="Scrolling_InvalidSpeed" xml:space="preserve">
+    <value>Enter a speed greater than 0.</value>
+  </data>
+  <data name="Scrolling_Slow" xml:space="preserve">
+    <value>Slow</value>
+  </data>
+  <data name="Scrolling_Fast" xml:space="preserve">
+    <value>Fast</value>
+  </data>
+  <data name="Scrolling_Colors" xml:space="preserve">
+    <value>Colors</value>
+  </data>
+  <data name="Scrolling_BackgroundColor" xml:space="preserve">
+    <value>Background color</value>
+  </data>
+  <data name="Scrolling_TextColor" xml:space="preserve">
+    <value>Text color</value>
+  </data>
+  <data name="Scrolling_Direction" xml:space="preserve">
+    <value>Scroll direction</value>
+  </data>
+  <data name="Scrolling_DirectionLeftToRight" xml:space="preserve">
+    <value>Left to right</value>
+  </data>
+  <data name="Scrolling_DirectionRightToLeft" xml:space="preserve">
+    <value>Right to left</value>
+  </data>
+  <data name="Scrolling_DirectionTopToBottom" xml:space="preserve">
+    <value>Top to bottom</value>
+  </data>
+  <data name="Scrolling_DirectionBottomToTop" xml:space="preserve">
+    <value>Bottom to top</value>
+  </data>
+  <data name="Scrolling_Start" xml:space="preserve">
+    <value>Start transmission</value>
+  </data>
+  <data name="Scrolling_TapToStop" xml:space="preserve">
+    <value>Double-tap the screen to stop</value>
+  </data>
+  <data name="Scrolling_Empty" xml:space="preserve">
+    <value>Type a message to show.</value>
   </data>
 </root>

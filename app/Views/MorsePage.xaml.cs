@@ -1,4 +1,5 @@
 using System.Globalization;
+using app.Controls;
 using app.Models;
 using app.Services;
 using Microsoft.Maui.Devices;
@@ -26,6 +27,7 @@ public partial class MorsePage : ContentPage
     };
 
     private Color _screenColor = Colors.White;
+    private ColorPicker? _customColorPicker;
     private int _dotMs = DefaultDotMilliseconds;
     private bool _useFlash;
     private bool _isTransmitting;
@@ -38,6 +40,7 @@ public partial class MorsePage : ContentPage
         BindingContext = AppServices.Loc;
 
         BuildColorPalette();
+        BuildCustomColorPicker();
         LoadPreferences();
 
         _initializing = false;
@@ -172,6 +175,9 @@ public partial class MorsePage : ContentPage
             FlashStatusLbl.Text = AppServices.Loc["Morse_FlashUnavailable"];
 
         ColorSection.IsVisible = !_useFlash;
+
+        if (_customColorPicker is not null)
+            _customColorPicker.IsEnabled = !_isTransmitting;
     }
 
     // ----------------------------------------------------------- color pantalla
@@ -198,6 +204,35 @@ public partial class MorsePage : ContentPage
             button.Clicked += OnColorChipClicked;
             ColorPalette.Children.Add(button);
         }
+    }
+
+    private void BuildCustomColorPicker()
+    {
+        _customColorPicker = new ColorPicker
+        {
+            SupportsAlpha = false,
+            Title = AppServices.Loc["Morse_CustomColor"]
+        };
+        _customColorPicker.SelectedColorChanged += OnCustomColorChanged;
+        CustomColorPickerHost.Children.Add(_customColorPicker);
+    }
+
+    private void OnCustomColorChanged(object? sender, SelectedColorChangedEventArgs e)
+    {
+        if (_initializing || _isTransmitting)
+            return;
+
+        Color color = e.NewColor;
+        _screenColor = color;
+
+        _initializing = true;
+        RedSlider.Value = Math.Round(color.Red * 255);
+        GreenSlider.Value = Math.Round(color.Green * 255);
+        BlueSlider.Value = Math.Round(color.Blue * 255);
+        _initializing = false;
+
+        UpdateColorUi();
+        AppServices.Database.SetSetting(SettingsKeys.MorseColor, ToHex(_screenColor));
     }
 
     private void OnColorChipClicked(object? sender, EventArgs e)
@@ -232,7 +267,14 @@ public partial class MorsePage : ContentPage
 
     private void UpdateColorUi()
     {
-        ColorPreview.BackgroundColor = _screenColor;
+        if (_customColorPicker is not null &&
+            !string.Equals(ToHex(_customColorPicker.SelectedColor), ToHex(_screenColor), StringComparison.OrdinalIgnoreCase))
+        {
+            bool wasInitializing = _initializing;
+            _initializing = true;
+            _customColorPicker.SelectedColor = _screenColor;
+            _initializing = wasInitializing;
+        }
 
         RedValueLbl.Text = ((int)Math.Round(RedSlider.Value)).ToString(CultureInfo.CurrentCulture);
         GreenValueLbl.Text = ((int)Math.Round(GreenSlider.Value)).ToString(CultureInfo.CurrentCulture);
@@ -331,6 +373,7 @@ public partial class MorsePage : ContentPage
         SendBtn.Text = AppServices.Loc["Morse_Stop"];
         MessageEditor.IsEnabled = false;
         FlashSwitch.IsEnabled = false;
+        UpdateModeUi();
 
         if (!_useFlash)
         {

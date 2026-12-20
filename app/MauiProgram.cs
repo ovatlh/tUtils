@@ -15,6 +15,8 @@ namespace app
                 {
                     fonts.AddFont("OpenSans-Regular.ttf", "OpenSansRegular");
                     fonts.AddFont("OpenSans-Semibold.ttf", "OpenSansSemibold");
+                    // Fuente de tablero LED de puntos (Doto Bold, licencia SIL OFL).
+                    fonts.AddFont("Doto-Bold.ttf", "LedBoardFont");
                 });
 
 #if DEBUG
