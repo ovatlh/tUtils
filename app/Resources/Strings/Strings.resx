@@ -193,4 +193,110 @@
   <data name="Lights_Warning_Desc" xml:space="preserve">
     <value>Ámbar alternante</value>
   </data>
+  <data name="Lights_AddCustom" xml:space="preserve">
+    <value>Agregar luz personalizada</value>
+  </data>
+  <data name="Lights_CustomTitle" xml:space="preserve">
+    <value>Mis luces</value>
+  </data>
+  <data name="Lights_StepsCount" xml:space="preserve">
+    <value>Pasos: {0}</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Common_Clone" xml:space="preserve">
+    <value>Clonar</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Common_Accept" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+
+  <!-- Editor de luces personalizadas -->
+  <data name="Editor_Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="Editor_PreviewInfo" xml:space="preserve">
+    <value>Base: {0} ms</value>
+  </data>
+  <data name="Editor_NameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Editor_NamePlaceholder" xml:space="preserve">
+    <value>Nombre de la luz</value>
+  </data>
+  <data name="Editor_AddStep" xml:space="preserve">
+    <value>Agregar paso</value>
+  </data>
+  <data name="Editor_StepsTitle" xml:space="preserve">
+    <value>Pasos de la secuencia</value>
+  </data>
+  <data name="Editor_ReorderHint" xml:space="preserve">
+    <value>Mantén presionado ≡ en un paso y arrástralo para cambiar el orden.</value>
+  </data>
+  <data name="Editor_EmptySteps" xml:space="preserve">
+    <value>Aún no hay pasos. Agrega uno para empezar.</value>
+  </data>
+  <data name="Editor_StepNumber" xml:space="preserve">
+    <value>Paso {0}</value>
+  </data>
+  <data name="Editor_Top" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="Editor_Bottom" xml:space="preserve">
+    <value>Abajo</value>
+  </data>
+  <data name="Editor_Duration" xml:space="preserve">
+    <value>Duración</value>
+  </data>
+  <data name="Editor_Swap" xml:space="preserve">
+    <value>Intercambiar</value>
+  </data>
+  <data name="Editor_Save" xml:space="preserve">
+    <value>Guardar luz</value>
+  </data>
+  <data name="Editor_DeleteLight" xml:space="preserve">
+    <value>Eliminar luz</value>
+  </data>
+  <data name="Editor_DeleteStepTitle" xml:space="preserve">
+    <value>Eliminar paso</value>
+  </data>
+  <data name="Editor_DeleteStepMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el paso {0}?</value>
+  </data>
+  <data name="Editor_NameRequiredTitle" xml:space="preserve">
+    <value>Falta el nombre</value>
+  </data>
+  <data name="Editor_NameRequired" xml:space="preserve">
+    <value>Escribe un nombre para la luz.</value>
+  </data>
+  <data name="Editor_StepsRequiredTitle" xml:space="preserve">
+    <value>Faltan pasos</value>
+  </data>
+  <data name="Editor_StepsRequired" xml:space="preserve">
+    <value>Agrega al menos un paso a la secuencia.</value>
+  </data>
+  <data name="Editor_DeleteLightTitle" xml:space="preserve">
+    <value>Eliminar luz</value>
+  </data>
+  <data name="Editor_DeleteLightMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar esta luz personalizada?</value>
+  </data>
+
+  <!-- Selector de color -->
+  <data name="Picker_TopColor" xml:space="preserve">
+    <value>Color de arriba</value>
+  </data>
+  <data name="Picker_BottomColor" xml:space="preserve">
+    <value>Color de abajo</value>
+  </data>
+  <data name="Picker_Title" xml:space="preserve">
+    <value>Elegir color</value>
+  </data>
 </root>

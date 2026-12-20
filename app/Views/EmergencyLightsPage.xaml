@@ -77,11 +77,30 @@
                     <VerticalStackLayout x:Name="LightsList"
                                          Spacing="10" />
                 </VerticalStackLayout>
+
+                <!-- Agregar una luz personalizada -->
+                <Button x:Name="AddCustomBtn"
+                        Text="{Binding [Lights_AddCustom]}"
+                        Clicked="OnAddCustomClicked" />
+
+                <!-- Luces creadas por el usuario (guardadas en la base local) -->
+                <VerticalStackLayout x:Name="CustomSection"
+                                     Spacing="10"
+                                     IsVisible="False">
+                    <Label Text="{Binding [Lights_CustomTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <VerticalStackLayout x:Name="CustomLightsList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
             </VerticalStackLayout>
         </ScrollView>
 
-        <!-- Vista previa a pantalla completa: dos mitades que cambian de color
-             según la secuencia elegida. Un doble toque sale de la vista previa. -->
+        <!-- Vista previa a pantalla completa: mitad superior y mitad inferior que
+             cambian de color según la secuencia elegida. Sigue la rotación del sensor
+             del dispositivo. Un doble toque sale de la vista previa. -->
         <Grid x:Name="PreviewOverlay"
               IsVisible="False"
               BackgroundColor="Black">
@@ -90,13 +109,13 @@
                                       NumberOfTapsRequired="2" />
             </Grid.GestureRecognizers>
 
-            <Grid ColumnDefinitions="*,*"
+            <Grid RowDefinitions="*,*"
                   InputTransparent="True">
-                <Grid x:Name="LeftLight"
-                      Grid.Column="0"
+                <Grid x:Name="TopLight"
+                      Grid.Row="0"
                       BackgroundColor="Black" />
-                <Grid x:Name="RightLight"
-                      Grid.Column="1"
+                <Grid x:Name="BottomLight"
+                      Grid.Row="1"
                       BackgroundColor="Black" />
             </Grid>
 

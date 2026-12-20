@@ -13,6 +13,7 @@ namespace app
             Routing.RegisterRoute(nameof(RulePage), typeof(RulePage));
             Routing.RegisterRoute(nameof(MorsePage), typeof(MorsePage));
             Routing.RegisterRoute(nameof(EmergencyLightsPage), typeof(EmergencyLightsPage));
+            Routing.RegisterRoute(nameof(CustomLightEditorPage), typeof(CustomLightEditorPage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
         }
     }

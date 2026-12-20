@@ -19,6 +19,7 @@ public sealed class DatabaseService
         _connection = new SQLiteConnection(path, SQLiteOpenFlags.ReadWrite | SQLiteOpenFlags.Create);
         _connection.CreateTable<Setting>();
         _connection.CreateTable<RulerCalibration>();
+        _connection.CreateTable<CustomLightRecord>();
     }
 
     public string? GetSetting(string key) =>
@@ -32,4 +33,24 @@ public sealed class DatabaseService
 
     public void SaveRulerCalibration(RulerCalibration calibration) =>
         _connection.InsertOrReplace(calibration);
+
+    // ------------------------------------------------------- luces personalizadas
+
+    public List<CustomLightRecord> GetCustomLights() =>
+        _connection.Table<CustomLightRecord>().OrderBy(light => light.Id).ToList();
+
+    public CustomLightRecord? GetCustomLight(int id) =>
+        _connection.Table<CustomLightRecord>().FirstOrDefault(light => light.Id == id);
+
+    public int SaveCustomLight(CustomLightRecord light)
+    {
+        if (light.Id == 0)
+            _connection.Insert(light);
+        else
+            _connection.Update(light);
+
+        return light.Id;
+    }
+
+    public void DeleteCustomLight(int id) => _connection.Delete<CustomLightRecord>(id);
 }
