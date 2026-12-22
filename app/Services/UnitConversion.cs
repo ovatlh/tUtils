@@ -15,10 +15,12 @@ public sealed class UnitDefinition
         double factor = 1,
         Func<double, double>? toBase = null,
         Func<double, double>? fromBase = null,
-        bool isBase = false)
+        bool isBase = false,
+        string? symbolKey = null)
     {
         NameKey = nameKey;
         Symbol = symbol;
+        SymbolKey = symbolKey;
         _factor = factor;
         _toBase = toBase;
         _fromBase = fromBase;
@@ -29,6 +31,9 @@ public sealed class UnitDefinition
 
     public string Symbol { get; }
 
+    /// <summary>Clave opcional de localización para el símbolo de la unidad.</summary>
+    public string? SymbolKey { get; }
+
     public bool IsBase { get; }
 
     public double ToBase(double value) =>
@@ -38,6 +43,9 @@ public sealed class UnitDefinition
         _fromBase is not null ? _fromBase(value) : value / _factor;
 
     public string DisplayName(LocalizationService loc) => loc[NameKey];
+
+    public string DisplaySymbol(LocalizationService loc) =>
+        SymbolKey is not null ? loc[SymbolKey] : Symbol;
 }
 
 /// <summary>Magnitud (longitud, tiempo, masa, etc.) con sus unidades disponibles.</summary>
@@ -91,7 +99,10 @@ public static class UnitConversion
             Linear("UnitConv_Unit_Second", "s", 1, isBase: true),
             Linear("UnitConv_Unit_Minute", "min", 60),
             Linear("UnitConv_Unit_Hour", "h", 3600),
-            Linear("UnitConv_Unit_Day", "d", 86400)),
+            Linear("UnitConv_Unit_Day", "d", 86400),
+            Linear("UnitConv_Unit_Week", "wk", 604800, symbolKey: "UnitConv_Symbol_Week"),
+            Linear("UnitConv_Unit_Month", "mo", 2629746, symbolKey: "UnitConv_Symbol_Month"),
+            Linear("UnitConv_Unit_Year", "yr", 31556952, symbolKey: "UnitConv_Symbol_Year")),
 
         new(
             "UnitConv_Category_Mass",
@@ -101,6 +112,20 @@ public static class UnitConversion
             Linear("UnitConv_Unit_Tonne", "t", 1000),
             Linear("UnitConv_Unit_Ounce", "oz", 0.028349523125),
             Linear("UnitConv_Unit_Pound", "lb", 0.45359237)),
+
+        new(
+            "UnitConv_Category_Volume",
+            Linear("UnitConv_Unit_Milliliter", "mL", 0.001),
+            Linear("UnitConv_Unit_Liter", "L", 1, isBase: true),
+            Linear("UnitConv_Unit_CubicCentimeter", "cm³", 0.001),
+            Linear("UnitConv_Unit_CubicMeter", "m³", 1000),
+            Linear("UnitConv_Unit_FluidOunce", "fl oz", 0.0295735295625),
+            Linear("UnitConv_Unit_Cup", "cup", 0.2365882365),
+            Linear("UnitConv_Unit_Pint", "pt", 0.473176473),
+            Linear("UnitConv_Unit_Quart", "qt", 0.946352946),
+            Linear("UnitConv_Unit_Gallon", "gal", 3.785411784),
+            Linear("UnitConv_Unit_CubicInch", "in³", 0.016387064),
+            Linear("UnitConv_Unit_CubicFoot", "ft³", 28.316846592)),
 
         new(
             "UnitConv_Category_Current",
@@ -139,24 +164,26 @@ public static class UnitConversion
         string nameKey,
         string symbol,
         double factor,
-        bool isBase = false) => new(nameKey, symbol, factor, isBase: isBase);
+        bool isBase = false,
+        string? symbolKey = null) =>
+        new(nameKey, symbol, factor, isBase: isBase, symbolKey: symbolKey);
 
     public static double Convert(double value, UnitDefinition from, UnitDefinition to) =>
         to.FromBase(from.ToBase(value));
 
-    /// <summary>Formato compacto y legible para los resultados de conversión.</summary>
+    /// <summary>
+    /// Formato de los resultados con separador de miles y punto decimal,
+    /// por ejemplo "1,000.00". Usa siempre el punto como separador decimal.
+    /// </summary>
     public static string FormatNumber(double value)
     {
         if (!double.IsFinite(value))
             return "—";
 
-        if (value == 0)
-            return "0";
-
         double absolute = Math.Abs(value);
-        if (absolute >= 1e12 || absolute < 1e-9)
-            return value.ToString("0.######E+0", CultureInfo.CurrentCulture);
+        if (absolute >= 1e12 || absolute is > 0 and < 1e-9)
+            return value.ToString("0.######E+0", CultureInfo.InvariantCulture);
 
-        return value.ToString("0.############", CultureInfo.CurrentCulture);
+        return value.ToString("#,##0.00##########", CultureInfo.InvariantCulture);
     }
 }

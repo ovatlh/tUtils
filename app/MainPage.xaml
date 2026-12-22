@@ -6,8 +6,8 @@
 
     <ContentPage.ToolbarItems>
         <ToolbarItem IconImageSource="settings.png"
-                      Clicked="OnSettingsClicked"
-                      SemanticProperties.Description="Opciones" />
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
     </ContentPage.ToolbarItems>
 
     <ScrollView>

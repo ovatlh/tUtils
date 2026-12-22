@@ -12,6 +12,7 @@ namespace app.Models;
 public sealed class UnitConversionItem : INotifyPropertyChanged
 {
     private readonly UnitCategory _category;
+    private LocalizationService _loc;
 
     private UnitDefinition _sourceUnit;
     private double? _inputValue;
@@ -27,6 +28,7 @@ public sealed class UnitConversionItem : INotifyPropertyChanged
         LocalizationService loc)
     {
         _category = category;
+        _loc = loc;
         _sourceUnit = sourceUnit;
         _targetIndex = targetIndex;
         _targetNames = BuildTargetNames(loc);
@@ -99,7 +101,7 @@ public sealed class UnitConversionItem : INotifyPropertyChanged
             if (_inputValue is not double value)
                 return "—";
 
-            return $"{UnitConversion.FormatNumber(value)} {_sourceUnit.Symbol}";
+            return $"{UnitConversion.FormatNumber(value)} {_sourceUnit.DisplaySymbol(_loc)}";
         }
     }
 
@@ -116,12 +118,14 @@ public sealed class UnitConversionItem : INotifyPropertyChanged
 
             UnitDefinition target = _category.Units[_targetIndex];
             double result = UnitConversion.Convert(value, _sourceUnit, target);
-            return $"{UnitConversion.FormatNumber(result)} {target.Symbol}";
+            return $"{UnitConversion.FormatNumber(result)} {target.DisplaySymbol(_loc)}";
         }
     }
 
     public void RefreshLocalization(LocalizationService loc)
     {
+        _loc = loc;
+
         int selected = _targetIndex;
 
         _targetNames = BuildTargetNames(loc);

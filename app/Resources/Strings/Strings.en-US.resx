@@ -537,6 +537,24 @@
   <data name="UnitConv_Unit_Day" xml:space="preserve">
     <value>Day (d)</value>
   </data>
+  <data name="UnitConv_Unit_Week" xml:space="preserve">
+    <value>Week (wk)</value>
+  </data>
+  <data name="UnitConv_Unit_Month" xml:space="preserve">
+    <value>Month (mo)</value>
+  </data>
+  <data name="UnitConv_Unit_Year" xml:space="preserve">
+    <value>Year (yr)</value>
+  </data>
+  <data name="UnitConv_Symbol_Week" xml:space="preserve">
+    <value>wk</value>
+  </data>
+  <data name="UnitConv_Symbol_Month" xml:space="preserve">
+    <value>mo</value>
+  </data>
+  <data name="UnitConv_Symbol_Year" xml:space="preserve">
+    <value>yr</value>
+  </data>
   <data name="UnitConv_Unit_Milligram" xml:space="preserve">
     <value>Milligram (mg)</value>
   </data>
@@ -590,5 +608,42 @@
   </data>
   <data name="UnitConv_Unit_Candela" xml:space="preserve">
     <value>Candela (cd)</value>
+  </data>
+
+  <data name="UnitConv_Category_Volume" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="UnitConv_Unit_Milliliter" xml:space="preserve">
+    <value>Milliliter (mL)</value>
+  </data>
+  <data name="UnitConv_Unit_Liter" xml:space="preserve">
+    <value>Liter (L)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicCentimeter" xml:space="preserve">
+    <value>Cubic centimeter (cm³)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicMeter" xml:space="preserve">
+    <value>Cubic meter (m³)</value>
+  </data>
+  <data name="UnitConv_Unit_FluidOunce" xml:space="preserve">
+    <value>Fluid ounce (fl oz)</value>
+  </data>
+  <data name="UnitConv_Unit_Cup" xml:space="preserve">
+    <value>Cup (cup)</value>
+  </data>
+  <data name="UnitConv_Unit_Pint" xml:space="preserve">
+    <value>Pint (pt)</value>
+  </data>
+  <data name="UnitConv_Unit_Quart" xml:space="preserve">
+    <value>Quart (qt)</value>
+  </data>
+  <data name="UnitConv_Unit_Gallon" xml:space="preserve">
+    <value>US gallon (gal)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicInch" xml:space="preserve">
+    <value>Cubic inch (in³)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicFoot" xml:space="preserve">
+    <value>Cubic foot (ft³)</value>
   </data>
 </root>
