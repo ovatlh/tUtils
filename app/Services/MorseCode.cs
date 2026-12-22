@@ -80,12 +80,43 @@ public static class MorseCode
         ['@'] = ".--.-."
     };
 
+    private static readonly Dictionary<string, char> ReverseTable =
+        Table.ToDictionary(pair => pair.Value, pair => pair.Key, StringComparer.Ordinal);
+
     /// <summary>
     /// Codifica el texto como puntos y rayas, separando letras con un espacio y
     /// palabras con " / ". Los caracteres sin equivalente morse se omiten.
     /// </summary>
     public static string Encode(string? text) =>
         string.Join(" / ", BuildWords(text).Select(word => string.Join(' ', word)));
+
+    /// <summary>
+    /// Decodifica código morse internacional a texto. Las letras se separan con
+    /// espacios y las palabras con " / ". Los códigos desconocidos se escriben como "?".
+    /// </summary>
+    public static string Decode(string? morse)
+    {
+        if (string.IsNullOrWhiteSpace(morse))
+            return string.Empty;
+
+        string normalized = morse
+            .Replace('·', '.')
+            .Replace('•', '.')
+            .Replace('−', '-')
+            .Replace('–', '-')
+            .Replace('—', '-');
+
+        var words = normalized
+            .Split('/', StringSplitOptions.RemoveEmptyEntries)
+            .Select(word => word
+                .Split((char[]?)null, StringSplitOptions.RemoveEmptyEntries)
+                .Select(code => ReverseTable.TryGetValue(code, out char symbol) ? symbol : '?')
+                .ToArray())
+            .Where(word => word.Length > 0)
+            .Select(word => new string(word));
+
+        return string.Join(' ', words);
+    }
 
     /// <summary>
     /// Genera la secuencia de pulsos en unidades morse: punto = 1, raya = 3,

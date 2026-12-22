@@ -17,6 +17,9 @@ public partial class MainPage : ContentPage
     private async void OnMorseTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.MorsePage));
 
+    private async void OnMorseDecoderTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.MorseDecoderPage));
+
     private async void OnEmergencyLightsTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.EmergencyLightsPage));
 

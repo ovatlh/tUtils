@@ -12,6 +12,7 @@ namespace app
             // de regresar y permite volver a la pantalla principal.
             Routing.RegisterRoute(nameof(RulePage), typeof(RulePage));
             Routing.RegisterRoute(nameof(MorsePage), typeof(MorsePage));
+            Routing.RegisterRoute(nameof(MorseDecoderPage), typeof(MorseDecoderPage));
             Routing.RegisterRoute(nameof(EmergencyLightsPage), typeof(EmergencyLightsPage));
             Routing.RegisterRoute(nameof(CustomLightEditorPage), typeof(CustomLightEditorPage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));

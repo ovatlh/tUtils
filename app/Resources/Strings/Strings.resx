@@ -35,6 +35,9 @@
   <data name="Tool_Morse" xml:space="preserve">
     <value>Morse</value>
   </data>
+  <data name="Tool_MorseToText" xml:space="preserve">
+    <value>Morse a texto</value>
+  </data>
   <data name="Tool_EmergencyLights" xml:space="preserve">
     <value>Luces de emergencia</value>
   </data>
@@ -151,6 +154,32 @@
   </data>
   <data name="Morse_Empty" xml:space="preserve">
     <value>Escribe un texto para transmitir.</value>
+  </data>
+
+  <!-- Traductor de morse a texto -->
+  <data name="MorseDecode_Help" xml:space="preserve">
+    <value>Separa las letras con espacios y las palabras con /.</value>
+  </data>
+  <data name="MorseDecode_TextLabel" xml:space="preserve">
+    <value>Código morse</value>
+  </data>
+  <data name="MorseDecode_Placeholder" xml:space="preserve">
+    <value>Escribe el código morse, por ejemplo: .... --- .-.. .-</value>
+  </data>
+  <data name="MorseDecode_Result" xml:space="preserve">
+    <value>Texto</value>
+  </data>
+  <data name="MorseDecode_Space" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+  <data name="MorseDecode_Short" xml:space="preserve">
+    <value>Corta</value>
+  </data>
+  <data name="MorseDecode_Long" xml:space="preserve">
+    <value>Larga</value>
+  </data>
+  <data name="MorseDecode_Delete" xml:space="preserve">
+    <value>Borrar</value>
   </data>
 
   <!-- Luces de emergencia -->
