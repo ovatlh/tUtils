@@ -19,17 +19,16 @@
                    FontAttributes="Bold" />
 
             <!-- Cuadrícula de 2 columnas con las herramientas.
-                 RowDefinitions es obligatorio: sin filas definidas, MAUI crea una sola
-                 fila implícita y "clampa" todas las celdas a la fila 0, apilando los
-                 botones unos sobre otros (iconos y textos "dobles"). -->
-            <Grid ColumnDefinitions="*,*"
-                  RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto"
-                  ColumnSpacing="12"
-                  RowSpacing="12">
+                 FlexLayout con Wrap y Basis del 48%: cada fila admite dos botones y
+                 los demás se ordenan según su orden de definición en el XAML. -->
+            <FlexLayout Wrap="Wrap"
+                        JustifyContent="SpaceBetween"
+                        AlignItems="Start"
+                        AlignContent="Start">
 
                 <!-- Regla (disponible) -->
-                <Border Grid.Row="0"
-                        Grid.Column="0"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -52,8 +51,8 @@
                 </Border>
 
                 <!-- Brújula (disponible) -->
-                <Border Grid.Row="0"
-                        Grid.Column="1"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -76,8 +75,8 @@
                 </Border>
 
                 <!-- Conversor de unidades (disponible) -->
-                <Border Grid.Row="1"
-                        Grid.Column="0"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -100,57 +99,9 @@
                     </VerticalStackLayout>
                 </Border>
 
-                <!-- Calculadora de áreas (próximamente) -->
-                <Border Grid.Row="1"
-                        Grid.Column="1"
-                        Padding="16"
-                        Opacity="0.5"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12">
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="area.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_Area]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                        <Label Text="{Binding [Tool_ComingSoon]}"
-                               FontSize="11" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Calculadora de masas (próximamente) -->
-                <Border Grid.Row="2"
-                        Grid.Column="0"
-                        Padding="16"
-                        Opacity="0.5"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12">
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="scale.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_Mass]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                        <Label Text="{Binding [Tool_ComingSoon]}"
-                               FontSize="11" />
-                    </VerticalStackLayout>
-                </Border>
-
                 <!-- Morse con flash / pantalla (disponible) -->
-                <Border Grid.Row="2"
-                        Grid.Column="1"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -174,8 +125,8 @@
                 </Border>
 
                 <!-- Luces de emergencia (disponible) -->
-                <Border Grid.Row="3"
-                        Grid.Column="0"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -199,8 +150,8 @@
                 </Border>
 
                 <!-- Mensaje deslizante a pantalla completa (disponible) -->
-                <Border Grid.Row="3"
-                        Grid.Column="1"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -224,8 +175,8 @@
                 </Border>
 
                 <!-- Conversor de morse a texto (disponible) -->
-                <Border Grid.Row="4"
-                        Grid.Column="0"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -249,8 +200,8 @@
                 </Border>
 
                 <!-- Calculadora de edades (disponible) -->
-                <Border Grid.Row="4"
-                        Grid.Column="1"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -274,8 +225,8 @@
                 </Border>
 
                 <!-- Estrobo con flash / pantalla (disponible) -->
-                <Border Grid.Row="5"
-                        Grid.Column="0"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -299,8 +250,8 @@
                 </Border>
 
                 <!-- Luces personalizadas de cuadrícula (disponible) -->
-                <Border Grid.Row="5"
-                        Grid.Column="1"
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
                         Padding="16"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
@@ -323,7 +274,55 @@
                     </VerticalStackLayout>
                 </Border>
 
-            </Grid>
+                <!-- Calculadora de áreas (próximamente) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        Opacity="0.5"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="area.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Area]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [Tool_ComingSoon]}"
+                               FontSize="11" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de masas (próximamente) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        Opacity="0.5"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="scale.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Mass]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [Tool_ComingSoon]}"
+                               FontSize="11" />
+                    </VerticalStackLayout>
+                </Border>
+
+            </FlexLayout>
         </VerticalStackLayout>
     </ScrollView>
 
