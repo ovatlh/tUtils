@@ -53,6 +53,9 @@
   <data name="Tool_RandomNumber" xml:space="preserve">
     <value>Random numbers</value>
   </data>
+  <data name="Tool_TeamPicker" xml:space="preserve">
+    <value>Team picker</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -749,6 +752,44 @@
   </data>
   <data name="Random_NotEnoughUnique" xml:space="preserve">
     <value>The range only has {0} available numbers. Turn on repeated numbers or reduce the quantity.</value>
+  </data>
+
+  <!-- Team picker -->
+  <data name="TeamPicker_Help" xml:space="preserve">
+    <value>Enter the names, one per line, and the size of each team. Names are shuffled randomly and the last team may have fewer members.</value>
+  </data>
+  <data name="TeamPicker_NamesLabel" xml:space="preserve">
+    <value>Names (one per line)</value>
+  </data>
+  <data name="TeamPicker_NamesPlaceholder" xml:space="preserve">
+    <value>Ana
+Luis
+Sofía
+Carlos</value>
+  </data>
+  <data name="TeamPicker_SizeLabel" xml:space="preserve">
+    <value>Team size</value>
+  </data>
+  <data name="TeamPicker_SizeHint" xml:space="preserve">
+    <value>The last team may have fewer members.</value>
+  </data>
+  <data name="TeamPicker_Form" xml:space="preserve">
+    <value>Form teams</value>
+  </data>
+  <data name="TeamPicker_ResultTitle" xml:space="preserve">
+    <value>Formed teams</value>
+  </data>
+  <data name="TeamPicker_EmptyResult" xml:space="preserve">
+    <value>Press Form teams to split the names.</value>
+  </data>
+  <data name="TeamPicker_TeamTitle" xml:space="preserve">
+    <value>Team {0}</value>
+  </data>
+  <data name="TeamPicker_InvalidNames" xml:space="preserve">
+    <value>Enter at least one name (one per line).</value>
+  </data>
+  <data name="TeamPicker_InvalidSize" xml:space="preserve">
+    <value>Enter a team size of 1 or more.</value>
   </data>
 
   <!-- Age calculator -->

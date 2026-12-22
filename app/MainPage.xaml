@@ -299,6 +299,31 @@
                     </VerticalStackLayout>
                 </Border>
 
+                <!-- Selector de equipos (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Selector de equipos">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTeamPickerTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="team.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_TeamPicker]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
                 <!-- Calculadora de áreas (próximamente) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"

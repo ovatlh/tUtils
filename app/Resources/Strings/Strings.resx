@@ -53,6 +53,9 @@
   <data name="Tool_RandomNumber" xml:space="preserve">
     <value>Números aleatorios</value>
   </data>
+  <data name="Tool_TeamPicker" xml:space="preserve">
+    <value>Selector de equipos</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -749,6 +752,44 @@
   </data>
   <data name="Random_NotEnoughUnique" xml:space="preserve">
     <value>El rango solo tiene {0} números disponibles. Activa los números repetidos o reduce la cantidad.</value>
+  </data>
+
+  <!-- Selector de equipos -->
+  <data name="TeamPicker_Help" xml:space="preserve">
+    <value>Escribe los nombres, uno por línea, y el tamaño de cada equipo. Los nombres se mezclan al azar y el último equipo puede quedar con menos integrantes.</value>
+  </data>
+  <data name="TeamPicker_NamesLabel" xml:space="preserve">
+    <value>Nombres (uno por línea)</value>
+  </data>
+  <data name="TeamPicker_NamesPlaceholder" xml:space="preserve">
+    <value>Ana
+Luis
+Sofía
+Carlos</value>
+  </data>
+  <data name="TeamPicker_SizeLabel" xml:space="preserve">
+    <value>Tamaño de cada equipo</value>
+  </data>
+  <data name="TeamPicker_SizeHint" xml:space="preserve">
+    <value>El último equipo puede quedar con menos integrantes.</value>
+  </data>
+  <data name="TeamPicker_Form" xml:space="preserve">
+    <value>Formar equipos</value>
+  </data>
+  <data name="TeamPicker_ResultTitle" xml:space="preserve">
+    <value>Equipos formados</value>
+  </data>
+  <data name="TeamPicker_EmptyResult" xml:space="preserve">
+    <value>Presiona Formar equipos para repartir los nombres.</value>
+  </data>
+  <data name="TeamPicker_TeamTitle" xml:space="preserve">
+    <value>Equipo {0}</value>
+  </data>
+  <data name="TeamPicker_InvalidNames" xml:space="preserve">
+    <value>Escribe al menos un nombre (uno por línea).</value>
+  </data>
+  <data name="TeamPicker_InvalidSize" xml:space="preserve">
+    <value>Escribe un tamaño de equipo mayor o igual a 1.</value>
   </data>
 
   <!-- Calculadora de edades -->
