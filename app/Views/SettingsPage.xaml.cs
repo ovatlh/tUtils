@@ -19,11 +19,13 @@ public partial class SettingsPage : ContentPage
         RefreshSelection();
     }
 
-    private void OnDayClicked(object? sender, EventArgs e) => ApplyTheme(AppTheme.Light);
+    private void OnDayClicked(object? sender, EventArgs e) => ApplyTheme(ThemeMode.Light);
 
-    private void OnNightClicked(object? sender, EventArgs e) => ApplyTheme(AppTheme.Dark);
+    private void OnNightClicked(object? sender, EventArgs e) => ApplyTheme(ThemeMode.Dark);
 
-    private void ApplyTheme(AppTheme theme)
+    private void OnOledClicked(object? sender, EventArgs e) => ApplyTheme(ThemeMode.Oled);
+
+    private void ApplyTheme(ThemeMode theme)
     {
         AppServices.Theme.Apply(AppServices.App, theme);
         RefreshSelection();
@@ -64,8 +66,9 @@ public partial class SettingsPage : ContentPage
 
     private void RefreshSelection()
     {
-        ChoiceButton.SetSelected(DayBtn, !AppServices.Theme.IsDark);
-        ChoiceButton.SetSelected(NightBtn, AppServices.Theme.IsDark);
+        ChoiceButton.SetSelected(DayBtn, AppServices.Theme.Mode == ThemeMode.Light);
+        ChoiceButton.SetSelected(NightBtn, AppServices.Theme.Mode == ThemeMode.Dark);
+        ChoiceButton.SetSelected(OledBtn, AppServices.Theme.Mode == ThemeMode.Oled);
 
         string current = AppServices.Loc.CurrentLanguage.Code;
 

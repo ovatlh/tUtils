@@ -31,7 +31,7 @@
                            TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
 
                     <Border Padding="12,4"
-                            BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
                             Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                             StrokeThickness="1"
                             StrokeShape="RoundRectangle 10">
@@ -45,7 +45,7 @@
 
                 <!-- Tipo de fuente -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -84,7 +84,7 @@
 
                 <!-- Colores del mensaje -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -112,7 +112,7 @@
 
                 <!-- Velocidad del desplazamiento en píxeles por segundo -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -131,7 +131,7 @@
                                                    Spacing="4"
                                                    VerticalOptions="Center">
                                 <Border Padding="4,0"
-                                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1F1F1F}"
+                                        BackgroundColor="{DynamicResource InputBackgroundColor}"
                                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                                         StrokeThickness="1"
                                         StrokeShape="RoundRectangle 8">
@@ -182,7 +182,7 @@
 
                 <!-- Dirección del desplazamiento -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">

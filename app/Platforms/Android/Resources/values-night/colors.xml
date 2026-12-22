@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema noche: escala de grises. -->
+    <color name="colorPrimary">#ACACAC</color>
+    <!-- Barra de estado del sistema: siempre negra. -->
+    <color name="colorPrimaryDark">#000000</color>
+    <color name="colorAccent">#BDBDBD</color>
+    <color name="status_bar">#000000</color>
+</resources>

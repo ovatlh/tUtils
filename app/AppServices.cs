@@ -33,11 +33,12 @@ public static class AppServices
 
         // Tema guardado; en la primera ejecución se sigue al tema del sistema.
         string? savedTheme = Database.GetSetting(Models.SettingsKeys.Theme);
-        AppTheme theme = savedTheme switch
+        ThemeMode theme = savedTheme switch
         {
-            "dark" => AppTheme.Dark,
-            "light" => AppTheme.Light,
-            _ => app.RequestedTheme
+            "light" => ThemeMode.Light,
+            "dark" => ThemeMode.Dark,
+            "oled" => ThemeMode.Oled,
+            _ => app.RequestedTheme == AppTheme.Light ? ThemeMode.Light : ThemeMode.Dark
         };
 
         Theme.Apply(app, theme, persist: false);

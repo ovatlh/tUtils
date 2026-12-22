@@ -279,7 +279,7 @@ internal sealed class ColorPickerPopup : Popup<Color?>
 
         Padding = 12;
         Margin = 12;
-        BackgroundColor = theme.IsDark ? Color.FromArgb("#262626") : Colors.White;
+        BackgroundColor = theme.CardBackground;
         HorizontalOptions = LayoutOptions.Center;
         VerticalOptions = LayoutOptions.Center;
         CanBeDismissedByTappingOutsideOfPopup = true;

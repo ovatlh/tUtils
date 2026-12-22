@@ -15,7 +15,7 @@
     <!--
         MAUI dibuja de borde a borde, así que lo que se ve detrás de la barra de
         estado es el fondo del AppBarLayout. Por defecto usa ?attr/colorPrimary
-        (el morado); se fuerza a negro.
+        (el color primario del tema); se fuerza a negro.
     -->
     <style name="MauiAppBarLayout" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
         <item name="android:background">@color/status_bar</item>

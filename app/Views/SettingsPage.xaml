@@ -22,7 +22,7 @@
                 <Label Text="{Binding [Settings_Theme]}"
                        FontSize="16" />
 
-                <Grid ColumnDefinitions="*,*"
+                <Grid ColumnDefinitions="*,*,*"
                       ColumnSpacing="10">
                     <Button x:Name="DayBtn"
                             Grid.Column="0"
@@ -32,6 +32,10 @@
                             Grid.Column="1"
                             Text="{Binding [Theme_Night]}"
                             Clicked="OnNightClicked" />
+                    <Button x:Name="OledBtn"
+                            Grid.Column="2"
+                            Text="{Binding [Theme_Oled]}"
+                            Clicked="OnOledClicked" />
                 </Grid>
             </VerticalStackLayout>
 

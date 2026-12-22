@@ -61,6 +61,9 @@
   <data name="Theme_Night" xml:space="preserve">
     <value>Dark</value>
   </data>
+  <data name="Theme_Oled" xml:space="preserve">
+    <value>OLED</value>
+  </data>
   <data name="Settings_Language" xml:space="preserve">
     <value>Application language</value>
   </data>

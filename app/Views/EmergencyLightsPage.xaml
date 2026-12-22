@@ -27,7 +27,7 @@
 
                 <!-- Velocidad: duración base de cada paso en milisegundos -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">

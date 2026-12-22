@@ -127,7 +127,7 @@ public partial class CustomLightEditorPage : ContentPage, IQueryAttributable
     private Border BuildStepCard(StepEditor step, int index)
     {
         var loc = AppServices.Loc;
-        Color cardBackground = AppServices.Theme.IsDark ? Color.FromArgb("#262626") : Colors.White;
+        Color cardBackground = AppServices.Theme.CardBackground;
         Color border = AppServices.Theme.Border;
         Color textSecondary = AppServices.Theme.TextSecondary;
 

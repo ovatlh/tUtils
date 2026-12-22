@@ -27,7 +27,7 @@ public sealed class CompassDrawable : IDrawable
         if (radius <= 4f)
             return;
 
-        Color dialBackground = theme.IsDark ? Color.FromArgb("#262626") : Colors.White;
+        Color dialBackground = theme.CardBackground;
         Color border = theme.Border;
         Color textPrimary = theme.TextPrimary;
         Color textSecondary = theme.TextSecondary;

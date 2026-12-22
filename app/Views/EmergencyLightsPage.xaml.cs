@@ -99,7 +99,7 @@ public partial class EmergencyLightsPage : ContentPage
         LightsList.Children.Clear();
         CustomLightsList.Children.Clear();
 
-        Color cardBackground = AppServices.Theme.IsDark ? Color.FromArgb("#262626") : Colors.White;
+        Color cardBackground = AppServices.Theme.CardBackground;
         Color border = AppServices.Theme.Border;
         Color textSecondary = AppServices.Theme.TextSecondary;
 

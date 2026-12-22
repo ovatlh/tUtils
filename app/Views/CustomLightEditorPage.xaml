@@ -13,7 +13,7 @@
 
                 <!-- Vista previa de la secuencia, al inicio de la pantalla -->
                 <Border Padding="12"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -85,7 +85,7 @@
                            TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
 
                     <Border Padding="12,4"
-                            BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
                             Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                             StrokeThickness="1"
                             StrokeShape="RoundRectangle 10">
@@ -101,7 +101,7 @@
         <!-- Acciones -->
         <Border Grid.Row="1"
                 Padding="20,12"
-                BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#1F1F1F}"
+                BackgroundColor="{DynamicResource FooterBackgroundColor}"
                 Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                 StrokeThickness="1"
                 StrokeShape="Rectangle">

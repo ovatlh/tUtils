@@ -26,7 +26,7 @@
                            TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
 
                     <Border Padding="12,4"
-                            BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
                             Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                             StrokeThickness="1"
                             StrokeShape="RoundRectangle 10">
@@ -46,7 +46,7 @@
                            TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
 
                     <Border Padding="12"
-                            BackgroundColor="{AppThemeBinding Light=#F7F7F7, Dark=#1F1F1F}"
+                            BackgroundColor="{DynamicResource SubtleBackgroundColor}"
                             Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                             StrokeThickness="1"
                             StrokeShape="RoundRectangle 10">
@@ -59,7 +59,7 @@
 
                 <!-- Interruptor flash / pantalla -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -91,7 +91,7 @@
                 <!-- Selector de color para el modo pantalla -->
                 <Border x:Name="ColorSection"
                         Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">
@@ -175,7 +175,7 @@
 
                 <!-- Velocidad: duración de un punto en milisegundos (la raya dura el triple) -->
                 <Border Padding="14"
-                        BackgroundColor="{AppThemeBinding Light=#FFFFFF, Dark=#262626}"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12">

@@ -23,7 +23,7 @@
                              VerticalOptions="End"
                              Padding="14,12"
                              Spacing="6"
-                             BackgroundColor="{AppThemeBinding Light=#F2FFFFFF, Dark=#F21F1F1F}">
+                             BackgroundColor="{DynamicResource BarBackgroundColor}">
             <Grid ColumnDefinitions="Auto,*,Auto"
                   ColumnSpacing="8">
                 <Label x:Name="ReadoutLbl"
@@ -71,7 +71,7 @@
                 VerticalOptions="End"
                 Margin="10,0,10,10"
                 Padding="14"
-                BackgroundColor="{AppThemeBinding Light=#FAFFFFFF, Dark=#FA262626}"
+                BackgroundColor="{DynamicResource PanelBackgroundColor}"
                 Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                 StrokeThickness="1"
                 StrokeShape="RoundRectangle 14">
