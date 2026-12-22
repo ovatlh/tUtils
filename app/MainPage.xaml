@@ -75,15 +75,18 @@
                     </VerticalStackLayout>
                 </Border>
 
-                <!-- Conversor de unidades (próximamente) -->
+                <!-- Conversor de unidades (disponible) -->
                 <Border Grid.Row="1"
                         Grid.Column="0"
                         Padding="16"
-                        Opacity="0.5"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12">
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Conversor de unidades">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnConverterTapped" />
+                    </Border.GestureRecognizers>
                     <VerticalStackLayout Spacing="10">
                         <Image Source="convert.png"
                                WidthRequest="32"
@@ -94,8 +97,6 @@
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />
-                        <Label Text="{Binding [Tool_ComingSoon]}"
-                               FontSize="11" />
                     </VerticalStackLayout>
                 </Border>
 

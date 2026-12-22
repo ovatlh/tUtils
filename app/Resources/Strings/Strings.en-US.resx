@@ -443,4 +443,152 @@
   <data name="Scrolling_Empty" xml:space="preserve">
     <value>Type a message to show.</value>
   </data>
+
+  <!-- Unit converter -->
+  <data name="UnitConv_Help" xml:space="preserve">
+    <value>Type a number, choose the quantity and add the conversions you want to see.</value>
+  </data>
+  <data name="UnitConv_NumberPlaceholder" xml:space="preserve">
+    <value>Number</value>
+  </data>
+  <data name="UnitConv_CategoryTitle" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="UnitConv_SourceTitle" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="UnitConv_Add" xml:space="preserve">
+    <value>Add conversion</value>
+  </data>
+  <data name="UnitConv_InvalidNumber" xml:space="preserve">
+    <value>Enter a valid number.</value>
+  </data>
+  <data name="UnitConv_ListTitle" xml:space="preserve">
+    <value>Conversions</value>
+  </data>
+  <data name="UnitConv_Empty" xml:space="preserve">
+    <value>You haven't added any conversions yet.</value>
+  </data>
+  <data name="UnitConv_TargetTitle" xml:space="preserve">
+    <value>Convert to</value>
+  </data>
+  <data name="UnitConv_Remove" xml:space="preserve">
+    <value>Remove conversion</value>
+  </data>
+
+  <data name="UnitConv_Category_Length" xml:space="preserve">
+    <value>Length</value>
+  </data>
+  <data name="UnitConv_Category_Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="UnitConv_Category_Mass" xml:space="preserve">
+    <value>Mass</value>
+  </data>
+  <data name="UnitConv_Category_Current" xml:space="preserve">
+    <value>Electric current</value>
+  </data>
+  <data name="UnitConv_Category_Temperature" xml:space="preserve">
+    <value>Temperature</value>
+  </data>
+  <data name="UnitConv_Category_Amount" xml:space="preserve">
+    <value>Amount of substance</value>
+  </data>
+  <data name="UnitConv_Category_Intensity" xml:space="preserve">
+    <value>Intensity</value>
+  </data>
+
+  <data name="UnitConv_Unit_Millimeter" xml:space="preserve">
+    <value>Millimeter (mm)</value>
+  </data>
+  <data name="UnitConv_Unit_Centimeter" xml:space="preserve">
+    <value>Centimeter (cm)</value>
+  </data>
+  <data name="UnitConv_Unit_Meter" xml:space="preserve">
+    <value>Meter (m)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilometer" xml:space="preserve">
+    <value>Kilometer (km)</value>
+  </data>
+  <data name="UnitConv_Unit_Inch" xml:space="preserve">
+    <value>Inch (in)</value>
+  </data>
+  <data name="UnitConv_Unit_Foot" xml:space="preserve">
+    <value>Foot (ft)</value>
+  </data>
+  <data name="UnitConv_Unit_Yard" xml:space="preserve">
+    <value>Yard (yd)</value>
+  </data>
+  <data name="UnitConv_Unit_Mile" xml:space="preserve">
+    <value>Mile (mi)</value>
+  </data>
+  <data name="UnitConv_Unit_Millisecond" xml:space="preserve">
+    <value>Millisecond (ms)</value>
+  </data>
+  <data name="UnitConv_Unit_Second" xml:space="preserve">
+    <value>Second (s)</value>
+  </data>
+  <data name="UnitConv_Unit_Minute" xml:space="preserve">
+    <value>Minute (min)</value>
+  </data>
+  <data name="UnitConv_Unit_Hour" xml:space="preserve">
+    <value>Hour (h)</value>
+  </data>
+  <data name="UnitConv_Unit_Day" xml:space="preserve">
+    <value>Day (d)</value>
+  </data>
+  <data name="UnitConv_Unit_Milligram" xml:space="preserve">
+    <value>Milligram (mg)</value>
+  </data>
+  <data name="UnitConv_Unit_Gram" xml:space="preserve">
+    <value>Gram (g)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilogram" xml:space="preserve">
+    <value>Kilogram (kg)</value>
+  </data>
+  <data name="UnitConv_Unit_Tonne" xml:space="preserve">
+    <value>Tonne (t)</value>
+  </data>
+  <data name="UnitConv_Unit_Ounce" xml:space="preserve">
+    <value>Ounce (oz)</value>
+  </data>
+  <data name="UnitConv_Unit_Pound" xml:space="preserve">
+    <value>Pound (lb)</value>
+  </data>
+  <data name="UnitConv_Unit_Milliampere" xml:space="preserve">
+    <value>Milliampere (mA)</value>
+  </data>
+  <data name="UnitConv_Unit_Ampere" xml:space="preserve">
+    <value>Ampere (A)</value>
+  </data>
+  <data name="UnitConv_Unit_Kiloampere" xml:space="preserve">
+    <value>Kiloampere (kA)</value>
+  </data>
+  <data name="UnitConv_Unit_Celsius" xml:space="preserve">
+    <value>Celsius (°C)</value>
+  </data>
+  <data name="UnitConv_Unit_Fahrenheit" xml:space="preserve">
+    <value>Fahrenheit (°F)</value>
+  </data>
+  <data name="UnitConv_Unit_Kelvin" xml:space="preserve">
+    <value>Kelvin (K)</value>
+  </data>
+  <data name="UnitConv_Unit_Millimole" xml:space="preserve">
+    <value>Millimole (mmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Micromole" xml:space="preserve">
+    <value>Micromole (µmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Mole" xml:space="preserve">
+    <value>Mole (mol)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilomole" xml:space="preserve">
+    <value>Kilomole (kmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Millicandela" xml:space="preserve">
+    <value>Millicandela (mcd)</value>
+  </data>
+  <data name="UnitConv_Unit_Candela" xml:space="preserve">
+    <value>Candela (cd)</value>
+  </data>
 </root>
