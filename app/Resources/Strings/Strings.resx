@@ -44,6 +44,9 @@
   <data name="Tool_AgeCalculator" xml:space="preserve">
     <value>Calculadora de edades</value>
   </data>
+  <data name="Tool_Strobe" xml:space="preserve">
+    <value>Estrobo</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -445,6 +448,166 @@
   </data>
   <data name="Scrolling_Empty" xml:space="preserve">
     <value>Escribe un mensaje para mostrar.</value>
+  </data>
+
+  <!-- Estrobo -->
+  <data name="Strobe_Help" xml:space="preserve">
+    <value>Elige un estrobo y ajusta la velocidad; puedes usar la pantalla o el flash del dispositivo.</value>
+  </data>
+  <data name="Strobe_UseFlash" xml:space="preserve">
+    <value>Usar flash</value>
+  </data>
+  <data name="Strobe_ModeHelp" xml:space="preserve">
+    <value>Desactivado: usa la pantalla. Activado: usa el flash del dispositivo.</value>
+  </data>
+  <data name="Strobe_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Strobe_SpeedUnit" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Strobe_InvalidSpeed" xml:space="preserve">
+    <value>Escribe una velocidad mayor que 0.</value>
+  </data>
+  <data name="Strobe_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Strobe_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Strobe_FlashUnavailable" xml:space="preserve">
+    <value>Este dispositivo no tiene flash disponible; se usará la pantalla.</value>
+  </data>
+  <data name="Strobe_FlashError" xml:space="preserve">
+    <value>No se pudo encender el flash. Se usará la pantalla.</value>
+  </data>
+  <data name="Strobe_ListTitle" xml:space="preserve">
+    <value>Estrobos</value>
+  </data>
+  <data name="Strobe_AddCustom" xml:space="preserve">
+    <value>Agregar estrobo personalizado</value>
+  </data>
+  <data name="Strobe_CustomTitle" xml:space="preserve">
+    <value>Mis estrobos</value>
+  </data>
+  <data name="Strobe_StepsCount" xml:space="preserve">
+    <value>Pasos: {0}</value>
+  </data>
+  <data name="Strobe_Start" xml:space="preserve">
+    <value>Iniciar</value>
+  </data>
+  <data name="Strobe_Stop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="Strobe_TapToStop" xml:space="preserve">
+    <value>Toca dos veces la pantalla para detener</value>
+  </data>
+  <data name="Strobe_PresetFlash" xml:space="preserve">
+    <value>Destello</value>
+  </data>
+  <data name="Strobe_PresetFlash_Desc" xml:space="preserve">
+    <value>Un destello breve cada segundo</value>
+  </data>
+  <data name="Strobe_PresetFast" xml:space="preserve">
+    <value>Estrobo rápido</value>
+  </data>
+  <data name="Strobe_PresetFast_Desc" xml:space="preserve">
+    <value>Destellos rápidos continuos</value>
+  </data>
+  <data name="Strobe_PresetDouble" xml:space="preserve">
+    <value>Doble destello</value>
+  </data>
+  <data name="Strobe_PresetDouble_Desc" xml:space="preserve">
+    <value>Dos destellos rápidos con una pausa</value>
+  </data>
+  <data name="Strobe_PresetPulse" xml:space="preserve">
+    <value>Pulso</value>
+  </data>
+  <data name="Strobe_PresetPulse_Desc" xml:space="preserve">
+    <value>Encendido y apagado suaves</value>
+  </data>
+
+  <!-- Editor de estrobos personalizados -->
+  <data name="StrobeEditor_Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="StrobeEditor_PreviewCycle" xml:space="preserve">
+    <value>Ciclo: {0} ms</value>
+  </data>
+  <data name="StrobeEditor_NameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="StrobeEditor_NamePlaceholder" xml:space="preserve">
+    <value>Nombre del estrobo</value>
+  </data>
+  <data name="StrobeEditor_Color" xml:space="preserve">
+    <value>Color de la pantalla</value>
+  </data>
+  <data name="StrobeEditor_ColorHelp" xml:space="preserve">
+    <value>Solo se usa cuando el estrobo se muestra en la pantalla.</value>
+  </data>
+  <data name="StrobeEditor_AddStep" xml:space="preserve">
+    <value>Agregar paso</value>
+  </data>
+  <data name="StrobeEditor_StepsTitle" xml:space="preserve">
+    <value>Pasos de la secuencia</value>
+  </data>
+  <data name="StrobeEditor_ReorderHint" xml:space="preserve">
+    <value>Mantén presionado ≡ en un paso y arrástralo para cambiar el orden.</value>
+  </data>
+  <data name="StrobeEditor_EmptySteps" xml:space="preserve">
+    <value>Aún no hay pasos. Agrega uno para empezar.</value>
+  </data>
+  <data name="StrobeEditor_StepNumber" xml:space="preserve">
+    <value>Paso {0}</value>
+  </data>
+  <data name="StrobeEditor_State" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="StrobeEditor_On" xml:space="preserve">
+    <value>Encendido</value>
+  </data>
+  <data name="StrobeEditor_Off" xml:space="preserve">
+    <value>Apagado</value>
+  </data>
+  <data name="StrobeEditor_DurationMs" xml:space="preserve">
+    <value>Duración (ms)</value>
+  </data>
+  <data name="StrobeEditor_Save" xml:space="preserve">
+    <value>Guardar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobe" xml:space="preserve">
+    <value>Eliminar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepTitle" xml:space="preserve">
+    <value>Eliminar paso</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el paso {0}?</value>
+  </data>
+  <data name="StrobeEditor_NameRequiredTitle" xml:space="preserve">
+    <value>Falta el nombre</value>
+  </data>
+  <data name="StrobeEditor_NameRequired" xml:space="preserve">
+    <value>Escribe un nombre para el estrobo.</value>
+  </data>
+  <data name="StrobeEditor_StepsRequiredTitle" xml:space="preserve">
+    <value>Faltan pasos</value>
+  </data>
+  <data name="StrobeEditor_StepsRequired" xml:space="preserve">
+    <value>Agrega al menos un paso a la secuencia.</value>
+  </data>
+  <data name="StrobeEditor_InvalidDurationTitle" xml:space="preserve">
+    <value>Duración no válida</value>
+  </data>
+  <data name="StrobeEditor_InvalidDuration" xml:space="preserve">
+    <value>Cada paso debe tener una duración entre {0} y {1} ms.</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeTitle" xml:space="preserve">
+    <value>Eliminar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar este estrobo personalizado?</value>
   </data>
 
   <!-- Calculadora de edades -->

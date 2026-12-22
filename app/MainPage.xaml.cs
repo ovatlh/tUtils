@@ -29,6 +29,9 @@ public partial class MainPage : ContentPage
     private async void OnEmergencyLightsTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.EmergencyLightsPage));
 
+    private async void OnStrobeTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.StrobePage));
+
     private async void OnScrollingMessageTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.ScrollingMessagePage));
 

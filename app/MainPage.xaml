@@ -23,7 +23,7 @@
                  fila implícita y "clampa" todas las celdas a la fila 0, apilando los
                  botones unos sobre otros (iconos y textos "dobles"). -->
             <Grid ColumnDefinitions="*,*"
-                  RowDefinitions="Auto,Auto,Auto,Auto,Auto"
+                  RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto"
                   ColumnSpacing="12"
                   RowSpacing="12">
 
@@ -267,6 +267,31 @@
                                Aspect="AspectFit"
                                HorizontalOptions="Start" />
                         <Label Text="{Binding [Tool_AgeCalculator]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Estrobo con flash / pantalla (disponible) -->
+                <Border Grid.Row="5"
+                        Grid.Column="0"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Estrobo">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnStrobeTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="strobe.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Strobe]}"
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />

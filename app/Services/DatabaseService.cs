@@ -21,6 +21,7 @@ public sealed class DatabaseService
         _connection.CreateTable<RulerCalibration>();
         _connection.CreateTable<CustomLightRecord>();
         _connection.CreateTable<AgeFavoriteRecord>();
+        _connection.CreateTable<StrobeRecord>();
     }
 
     public string? GetSetting(string key) =>
@@ -71,4 +72,24 @@ public sealed class DatabaseService
     }
 
     public void DeleteAgeFavorite(int id) => _connection.Delete<AgeFavoriteRecord>(id);
+
+    // ------------------------------------------------------- estrobos personalizados
+
+    public List<StrobeRecord> GetCustomStrobes() =>
+        _connection.Table<StrobeRecord>().OrderBy(strobe => strobe.Id).ToList();
+
+    public StrobeRecord? GetCustomStrobe(int id) =>
+        _connection.Table<StrobeRecord>().FirstOrDefault(strobe => strobe.Id == id);
+
+    public int SaveCustomStrobe(StrobeRecord strobe)
+    {
+        if (strobe.Id == 0)
+            _connection.Insert(strobe);
+        else
+            _connection.Update(strobe);
+
+        return strobe.Id;
+    }
+
+    public void DeleteCustomStrobe(int id) => _connection.Delete<StrobeRecord>(id);
 }

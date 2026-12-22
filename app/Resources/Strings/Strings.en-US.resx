@@ -44,6 +44,9 @@
   <data name="Tool_AgeCalculator" xml:space="preserve">
     <value>Age calculator</value>
   </data>
+  <data name="Tool_Strobe" xml:space="preserve">
+    <value>Strobe</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -445,6 +448,166 @@
   </data>
   <data name="Scrolling_Empty" xml:space="preserve">
     <value>Type a message to show.</value>
+  </data>
+
+  <!-- Strobe -->
+  <data name="Strobe_Help" xml:space="preserve">
+    <value>Choose a strobe and adjust the speed; you can use the screen or the device flash.</value>
+  </data>
+  <data name="Strobe_UseFlash" xml:space="preserve">
+    <value>Use flash</value>
+  </data>
+  <data name="Strobe_ModeHelp" xml:space="preserve">
+    <value>Off: uses the screen. On: uses the device flash.</value>
+  </data>
+  <data name="Strobe_Speed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="Strobe_SpeedUnit" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Strobe_InvalidSpeed" xml:space="preserve">
+    <value>Enter a speed greater than 0.</value>
+  </data>
+  <data name="Strobe_Slow" xml:space="preserve">
+    <value>Slow</value>
+  </data>
+  <data name="Strobe_Fast" xml:space="preserve">
+    <value>Fast</value>
+  </data>
+  <data name="Strobe_FlashUnavailable" xml:space="preserve">
+    <value>This device has no flash available; the screen will be used.</value>
+  </data>
+  <data name="Strobe_FlashError" xml:space="preserve">
+    <value>Could not turn on the flash. The screen will be used.</value>
+  </data>
+  <data name="Strobe_ListTitle" xml:space="preserve">
+    <value>Strobes</value>
+  </data>
+  <data name="Strobe_AddCustom" xml:space="preserve">
+    <value>Add custom strobe</value>
+  </data>
+  <data name="Strobe_CustomTitle" xml:space="preserve">
+    <value>My strobes</value>
+  </data>
+  <data name="Strobe_StepsCount" xml:space="preserve">
+    <value>Steps: {0}</value>
+  </data>
+  <data name="Strobe_Start" xml:space="preserve">
+    <value>Start</value>
+  </data>
+  <data name="Strobe_Stop" xml:space="preserve">
+    <value>Stop</value>
+  </data>
+  <data name="Strobe_TapToStop" xml:space="preserve">
+    <value>Double-tap the screen to stop</value>
+  </data>
+  <data name="Strobe_PresetFlash" xml:space="preserve">
+    <value>Flash</value>
+  </data>
+  <data name="Strobe_PresetFlash_Desc" xml:space="preserve">
+    <value>A brief flash every second</value>
+  </data>
+  <data name="Strobe_PresetFast" xml:space="preserve">
+    <value>Fast strobe</value>
+  </data>
+  <data name="Strobe_PresetFast_Desc" xml:space="preserve">
+    <value>Rapid continuous flashing</value>
+  </data>
+  <data name="Strobe_PresetDouble" xml:space="preserve">
+    <value>Double flash</value>
+  </data>
+  <data name="Strobe_PresetDouble_Desc" xml:space="preserve">
+    <value>Two quick flashes with a pause</value>
+  </data>
+  <data name="Strobe_PresetPulse" xml:space="preserve">
+    <value>Pulse</value>
+  </data>
+  <data name="Strobe_PresetPulse_Desc" xml:space="preserve">
+    <value>Slow on and off</value>
+  </data>
+
+  <!-- Custom strobe editor -->
+  <data name="StrobeEditor_Preview" xml:space="preserve">
+    <value>Preview</value>
+  </data>
+  <data name="StrobeEditor_PreviewCycle" xml:space="preserve">
+    <value>Cycle: {0} ms</value>
+  </data>
+  <data name="StrobeEditor_NameLabel" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="StrobeEditor_NamePlaceholder" xml:space="preserve">
+    <value>Strobe name</value>
+  </data>
+  <data name="StrobeEditor_Color" xml:space="preserve">
+    <value>Screen color</value>
+  </data>
+  <data name="StrobeEditor_ColorHelp" xml:space="preserve">
+    <value>Only used when the strobe is shown on the screen.</value>
+  </data>
+  <data name="StrobeEditor_AddStep" xml:space="preserve">
+    <value>Add step</value>
+  </data>
+  <data name="StrobeEditor_StepsTitle" xml:space="preserve">
+    <value>Sequence steps</value>
+  </data>
+  <data name="StrobeEditor_ReorderHint" xml:space="preserve">
+    <value>Long-press ≡ on a step and drag it to change the order.</value>
+  </data>
+  <data name="StrobeEditor_EmptySteps" xml:space="preserve">
+    <value>No steps yet. Add one to get started.</value>
+  </data>
+  <data name="StrobeEditor_StepNumber" xml:space="preserve">
+    <value>Step {0}</value>
+  </data>
+  <data name="StrobeEditor_State" xml:space="preserve">
+    <value>State</value>
+  </data>
+  <data name="StrobeEditor_On" xml:space="preserve">
+    <value>On</value>
+  </data>
+  <data name="StrobeEditor_Off" xml:space="preserve">
+    <value>Off</value>
+  </data>
+  <data name="StrobeEditor_DurationMs" xml:space="preserve">
+    <value>Duration (ms)</value>
+  </data>
+  <data name="StrobeEditor_Save" xml:space="preserve">
+    <value>Save strobe</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobe" xml:space="preserve">
+    <value>Delete strobe</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepTitle" xml:space="preserve">
+    <value>Delete step</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepMessage" xml:space="preserve">
+    <value>Are you sure you want to delete step {0}?</value>
+  </data>
+  <data name="StrobeEditor_NameRequiredTitle" xml:space="preserve">
+    <value>Name required</value>
+  </data>
+  <data name="StrobeEditor_NameRequired" xml:space="preserve">
+    <value>Enter a name for the strobe.</value>
+  </data>
+  <data name="StrobeEditor_StepsRequiredTitle" xml:space="preserve">
+    <value>Steps required</value>
+  </data>
+  <data name="StrobeEditor_StepsRequired" xml:space="preserve">
+    <value>Add at least one step to the sequence.</value>
+  </data>
+  <data name="StrobeEditor_InvalidDurationTitle" xml:space="preserve">
+    <value>Invalid duration</value>
+  </data>
+  <data name="StrobeEditor_InvalidDuration" xml:space="preserve">
+    <value>Each step must have a duration between {0} and {1} ms.</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeTitle" xml:space="preserve">
+    <value>Delete strobe</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeMessage" xml:space="preserve">
+    <value>Are you sure you want to delete this custom strobe?</value>
   </data>
 
   <!-- Age calculator -->
