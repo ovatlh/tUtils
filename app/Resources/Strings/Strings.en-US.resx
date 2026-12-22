@@ -47,6 +47,9 @@
   <data name="Tool_Strobe" xml:space="preserve">
     <value>Strobe</value>
   </data>
+  <data name="Tool_CustomLights" xml:space="preserve">
+    <value>Custom lights</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -608,6 +611,76 @@
   </data>
   <data name="StrobeEditor_DeleteStrobeMessage" xml:space="preserve">
     <value>Are you sure you want to delete this custom strobe?</value>
+  </data>
+
+  <!-- Custom lights (grid) -->
+  <data name="CustomLights_Help" xml:space="preserve">
+    <value>Create lights with a grid of colors and view them full screen.</value>
+  </data>
+  <data name="CustomLights_ListTitle" xml:space="preserve">
+    <value>Preset lights</value>
+  </data>
+  <data name="CustomLights_Speed" xml:space="preserve">
+    <value>Speed</value>
+  </data>
+  <data name="CustomLights_SpeedUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="CustomLights_InvalidSpeed" xml:space="preserve">
+    <value>Enter a speed greater than 0.</value>
+  </data>
+  <data name="CustomLights_Slow" xml:space="preserve">
+    <value>Slow</value>
+  </data>
+  <data name="CustomLights_Fast" xml:space="preserve">
+    <value>Fast</value>
+  </data>
+  <data name="CustomLights_TapToExit" xml:space="preserve">
+    <value>Double-tap or press back to exit</value>
+  </data>
+  <data name="CustomLights_AddCustom" xml:space="preserve">
+    <value>Create custom light</value>
+  </data>
+  <data name="CustomLights_CustomTitle" xml:space="preserve">
+    <value>My custom lights</value>
+  </data>
+  <data name="CustomLights_Info" xml:space="preserve">
+    <value>{0} × {1} · Steps: {2}</value>
+  </data>
+  <data name="CustomLights_TrafficLight" xml:space="preserve">
+    <value>Traffic light</value>
+  </data>
+  <data name="CustomLights_TrafficLight_Desc" xml:space="preserve">
+    <value>1 × 3 grid with red, amber and green</value>
+  </data>
+
+  <!-- Custom grid light editor -->
+  <data name="GridEditor_GridSize" xml:space="preserve">
+    <value>Grid size</value>
+  </data>
+  <data name="GridEditor_Columns" xml:space="preserve">
+    <value>Columns</value>
+  </data>
+  <data name="GridEditor_Rows" xml:space="preserve">
+    <value>Rows</value>
+  </data>
+  <data name="GridEditor_Gap" xml:space="preserve">
+    <value>Gap between cells</value>
+  </data>
+  <data name="GridEditor_Cells" xml:space="preserve">
+    <value>Cell colors</value>
+  </data>
+  <data name="GridEditor_CellLabel" xml:space="preserve">
+    <value>R{0} C{1}</value>
+  </data>
+  <data name="GridEditor_CellColorTitle" xml:space="preserve">
+    <value>Cell color (row {0}, column {1})</value>
+  </data>
+  <data name="GridEditor_InvalidGapTitle" xml:space="preserve">
+    <value>Invalid gap</value>
+  </data>
+  <data name="GridEditor_InvalidGap" xml:space="preserve">
+    <value>Enter a gap between {0} and {1}.</value>
   </data>
 
   <!-- Age calculator -->

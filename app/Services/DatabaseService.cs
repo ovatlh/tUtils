@@ -20,6 +20,7 @@ public sealed class DatabaseService
         _connection.CreateTable<Setting>();
         _connection.CreateTable<RulerCalibration>();
         _connection.CreateTable<CustomLightRecord>();
+        _connection.CreateTable<GridLightRecord>();
         _connection.CreateTable<AgeFavoriteRecord>();
         _connection.CreateTable<StrobeRecord>();
     }
@@ -55,6 +56,26 @@ public sealed class DatabaseService
     }
 
     public void DeleteCustomLight(int id) => _connection.Delete<CustomLightRecord>(id);
+
+    // ------------------------------------------- luces personalizadas de cuadrícula
+
+    public List<GridLightRecord> GetCustomGridLights() =>
+        _connection.Table<GridLightRecord>().OrderBy(light => light.Id).ToList();
+
+    public GridLightRecord? GetCustomGridLight(int id) =>
+        _connection.Table<GridLightRecord>().FirstOrDefault(light => light.Id == id);
+
+    public int SaveCustomGridLight(GridLightRecord light)
+    {
+        if (light.Id == 0)
+            _connection.Insert(light);
+        else
+            _connection.Update(light);
+
+        return light.Id;
+    }
+
+    public void DeleteCustomGridLight(int id) => _connection.Delete<GridLightRecord>(id);
 
     // ------------------------------------------------------- calculadora de edades
 

@@ -10,6 +10,7 @@ public static class SettingsKeys
     public const string MorseColor = "morse.color";
     public const string MorseDotMs = "morse.dotms";
     public const string LightsStepMs = "lights.stepms";
+    public const string CustomLightsStepMs = "customlights.stepms";
     public const string StrobeMode = "strobe.mode";
     public const string StrobeSpeed = "strobe.speed";
     public const string ScrollingMessageFont = "scrolling.message.font";

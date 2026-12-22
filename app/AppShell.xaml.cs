@@ -17,6 +17,8 @@ namespace app
             Routing.RegisterRoute(nameof(UnitConverterPage), typeof(UnitConverterPage));
             Routing.RegisterRoute(nameof(EmergencyLightsPage), typeof(EmergencyLightsPage));
             Routing.RegisterRoute(nameof(CustomLightEditorPage), typeof(CustomLightEditorPage));
+            Routing.RegisterRoute(nameof(CustomLightsPage), typeof(CustomLightsPage));
+            Routing.RegisterRoute(nameof(GridLightEditorPage), typeof(GridLightEditorPage));
             Routing.RegisterRoute(nameof(StrobePage), typeof(StrobePage));
             Routing.RegisterRoute(nameof(StrobeEditorPage), typeof(StrobeEditorPage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));

@@ -298,6 +298,31 @@
                     </VerticalStackLayout>
                 </Border>
 
+                <!-- Luces personalizadas de cuadrícula (disponible) -->
+                <Border Grid.Row="5"
+                        Grid.Column="1"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Luces personalizadas">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCustomLightsTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="customlights.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_CustomLights]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
             </Grid>
         </VerticalStackLayout>
     </ScrollView>

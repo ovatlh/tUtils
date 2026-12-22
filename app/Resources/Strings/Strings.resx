@@ -47,6 +47,9 @@
   <data name="Tool_Strobe" xml:space="preserve">
     <value>Estrobo</value>
   </data>
+  <data name="Tool_CustomLights" xml:space="preserve">
+    <value>Luces personalizadas</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -608,6 +611,76 @@
   </data>
   <data name="StrobeEditor_DeleteStrobeMessage" xml:space="preserve">
     <value>¿Seguro que quieres eliminar este estrobo personalizado?</value>
+  </data>
+
+  <!-- Luces personalizadas (cuadrícula) -->
+  <data name="CustomLights_Help" xml:space="preserve">
+    <value>Crea luces con una cuadrícula de colores y míralas a pantalla completa.</value>
+  </data>
+  <data name="CustomLights_ListTitle" xml:space="preserve">
+    <value>Luces predefinidas</value>
+  </data>
+  <data name="CustomLights_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="CustomLights_SpeedUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="CustomLights_InvalidSpeed" xml:space="preserve">
+    <value>Escribe una velocidad mayor que 0.</value>
+  </data>
+  <data name="CustomLights_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="CustomLights_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="CustomLights_TapToExit" xml:space="preserve">
+    <value>Toca dos veces o presiona atrás para salir</value>
+  </data>
+  <data name="CustomLights_AddCustom" xml:space="preserve">
+    <value>Crear luz personalizada</value>
+  </data>
+  <data name="CustomLights_CustomTitle" xml:space="preserve">
+    <value>Mis luces personalizadas</value>
+  </data>
+  <data name="CustomLights_Info" xml:space="preserve">
+    <value>{0} × {1} · Pasos: {2}</value>
+  </data>
+  <data name="CustomLights_TrafficLight" xml:space="preserve">
+    <value>Semáforo</value>
+  </data>
+  <data name="CustomLights_TrafficLight_Desc" xml:space="preserve">
+    <value>Cuadrícula de 1 × 3 con rojo, ámbar y verde</value>
+  </data>
+
+  <!-- Editor de luces personalizadas de cuadrícula -->
+  <data name="GridEditor_GridSize" xml:space="preserve">
+    <value>Tamaño de la cuadrícula</value>
+  </data>
+  <data name="GridEditor_Columns" xml:space="preserve">
+    <value>Columnas</value>
+  </data>
+  <data name="GridEditor_Rows" xml:space="preserve">
+    <value>Filas</value>
+  </data>
+  <data name="GridEditor_Gap" xml:space="preserve">
+    <value>Separación entre celdas</value>
+  </data>
+  <data name="GridEditor_Cells" xml:space="preserve">
+    <value>Colores de las celdas</value>
+  </data>
+  <data name="GridEditor_CellLabel" xml:space="preserve">
+    <value>F{0} C{1}</value>
+  </data>
+  <data name="GridEditor_CellColorTitle" xml:space="preserve">
+    <value>Color de la celda (fila {0}, columna {1})</value>
+  </data>
+  <data name="GridEditor_InvalidGapTitle" xml:space="preserve">
+    <value>Separación no válida</value>
+  </data>
+  <data name="GridEditor_InvalidGap" xml:space="preserve">
+    <value>Escribe una separación entre {0} y {1}.</value>
   </data>
 
   <!-- Calculadora de edades -->
