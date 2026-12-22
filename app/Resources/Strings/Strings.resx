@@ -41,6 +41,9 @@
   <data name="Tool_EmergencyLights" xml:space="preserve">
     <value>Luces de emergencia</value>
   </data>
+  <data name="Tool_AgeCalculator" xml:space="preserve">
+    <value>Calculadora de edades</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -442,6 +445,80 @@
   </data>
   <data name="Scrolling_Empty" xml:space="preserve">
     <value>Escribe un mensaje para mostrar.</value>
+  </data>
+
+  <!-- Calculadora de edades -->
+  <data name="Age_Help" xml:space="preserve">
+    <value>Elige dos fechas para ver la edad entre ellas en años, meses, días y segundos. Guarda tus fechas favoritas para ver su edad actualizada en tiempo real.</value>
+  </data>
+  <data name="Age_FirstDate" xml:space="preserve">
+    <value>Fecha 1</value>
+  </data>
+  <data name="Age_SecondDate" xml:space="preserve">
+    <value>Fecha 2</value>
+  </data>
+  <data name="Age_ResultTitle" xml:space="preserve">
+    <value>Edad entre las fechas</value>
+  </data>
+  <data name="Age_YearsLabel" xml:space="preserve">
+    <value>Años</value>
+  </data>
+  <data name="Age_MonthsLabel" xml:space="preserve">
+    <value>Meses</value>
+  </data>
+  <data name="Age_DaysLabel" xml:space="preserve">
+    <value>Días</value>
+  </data>
+  <data name="Age_SecondsLabel" xml:space="preserve">
+    <value>Segundos</value>
+  </data>
+  <data name="Age_ShowFavorites" xml:space="preserve">
+    <value>Mostrar favoritos</value>
+  </data>
+  <data name="Age_HideFavorites" xml:space="preserve">
+    <value>Ocultar favoritos</value>
+  </data>
+  <data name="Age_NewFavorite" xml:space="preserve">
+    <value>Guardar nuevo favorito</value>
+  </data>
+  <data name="Age_NewFavoriteTitle" xml:space="preserve">
+    <value>Nuevo favorito</value>
+  </data>
+  <data name="Age_FavoriteNameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Age_FavoriteNamePlaceholder" xml:space="preserve">
+    <value>Nombre del favorito</value>
+  </data>
+  <data name="Age_FavoriteDateLabel" xml:space="preserve">
+    <value>Fecha y hora</value>
+  </data>
+  <data name="Age_SaveFavorite" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Age_FavoriteNameRequired" xml:space="preserve">
+    <value>Escribe un nombre para el favorito.</value>
+  </data>
+  <data name="Age_FavoritesTitle" xml:space="preserve">
+    <value>Favoritos</value>
+  </data>
+  <data name="Age_FavoritesEmpty" xml:space="preserve">
+    <value>Aún no hay favoritos guardados.</value>
+  </data>
+  <data name="Age_EditFavorite" xml:space="preserve">
+    <value>Editar favorito</value>
+  </data>
+  <data name="Age_UpdateFavorite" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="Age_DeleteFavorite" xml:space="preserve">
+    <value>Eliminar favorito</value>
+  </data>
+  <data name="Age_DeleteTitle" xml:space="preserve">
+    <value>Eliminar favorito</value>
+  </data>
+  <data name="Age_DeleteMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el favorito "{0}"?</value>
   </data>
 
   <!-- Conversor de unidades -->

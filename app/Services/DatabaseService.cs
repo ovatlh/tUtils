@@ -20,6 +20,7 @@ public sealed class DatabaseService
         _connection.CreateTable<Setting>();
         _connection.CreateTable<RulerCalibration>();
         _connection.CreateTable<CustomLightRecord>();
+        _connection.CreateTable<AgeFavoriteRecord>();
     }
 
     public string? GetSetting(string key) =>
@@ -53,4 +54,21 @@ public sealed class DatabaseService
     }
 
     public void DeleteCustomLight(int id) => _connection.Delete<CustomLightRecord>(id);
+
+    // ------------------------------------------------------- calculadora de edades
+
+    public List<AgeFavoriteRecord> GetAgeFavorites() =>
+        _connection.Table<AgeFavoriteRecord>().OrderBy(favorite => favorite.Id).ToList();
+
+    public int SaveAgeFavorite(AgeFavoriteRecord favorite)
+    {
+        if (favorite.Id == 0)
+            _connection.Insert(favorite);
+        else
+            _connection.Update(favorite);
+
+        return favorite.Id;
+    }
+
+    public void DeleteAgeFavorite(int id) => _connection.Delete<AgeFavoriteRecord>(id);
 }
