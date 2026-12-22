@@ -21,6 +21,7 @@ namespace app
             Routing.RegisterRoute(nameof(GridLightEditorPage), typeof(GridLightEditorPage));
             Routing.RegisterRoute(nameof(StrobePage), typeof(StrobePage));
             Routing.RegisterRoute(nameof(StrobeEditorPage), typeof(StrobeEditorPage));
+            Routing.RegisterRoute(nameof(RandomNumberPage), typeof(RandomNumberPage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));
             Routing.RegisterRoute(nameof(ScrollingMessagePage), typeof(ScrollingMessagePage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));

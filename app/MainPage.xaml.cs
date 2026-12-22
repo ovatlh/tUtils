@@ -35,6 +35,9 @@ public partial class MainPage : ContentPage
     private async void OnCustomLightsTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.CustomLightsPage));
 
+    private async void OnRandomNumberTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.RandomNumberPage));
+
     private async void OnScrollingMessageTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.ScrollingMessagePage));
 

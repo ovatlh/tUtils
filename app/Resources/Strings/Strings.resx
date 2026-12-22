@@ -50,6 +50,9 @@
   <data name="Tool_CustomLights" xml:space="preserve">
     <value>Luces personalizadas</value>
   </data>
+  <data name="Tool_RandomNumber" xml:space="preserve">
+    <value>Números aleatorios</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -681,6 +684,71 @@
   </data>
   <data name="GridEditor_InvalidGap" xml:space="preserve">
     <value>Escribe una separación entre {0} y {1}.</value>
+  </data>
+
+  <!-- Selector de números aleatorios -->
+  <data name="Random_Help" xml:space="preserve">
+    <value>Elige un rango, cuántos números quieres y si se pueden repetir. Cada vez que generes, los resultados se agregan al historial.</value>
+  </data>
+  <data name="Random_MinLabel" xml:space="preserve">
+    <value>Número mínimo</value>
+  </data>
+  <data name="Random_MaxLabel" xml:space="preserve">
+    <value>Número máximo</value>
+  </data>
+  <data name="Random_InclusiveHint" xml:space="preserve">
+    <value>El mínimo y el máximo se incluyen en la selección.</value>
+  </data>
+  <data name="Random_CountLabel" xml:space="preserve">
+    <value>Cantidad de números</value>
+  </data>
+  <data name="Random_AllowRepeats" xml:space="preserve">
+    <value>Permitir números repetidos</value>
+  </data>
+  <data name="Random_AllowRepeatsHelp" xml:space="preserve">
+    <value>Si se desactiva, todos los números de cada generación serán distintos; el historial no se toma en cuenta.</value>
+  </data>
+  <data name="Random_Generate" xml:space="preserve">
+    <value>Generar</value>
+  </data>
+  <data name="Random_ResultTitle" xml:space="preserve">
+    <value>Resultado</value>
+  </data>
+  <data name="Random_EmptyResult" xml:space="preserve">
+    <value>Presiona Generar para obtener tus números.</value>
+  </data>
+  <data name="Random_HistoryTitle" xml:space="preserve">
+    <value>Historial</value>
+  </data>
+  <data name="Random_HistoryEmpty" xml:space="preserve">
+    <value>Aún no has generado números.</value>
+  </data>
+  <data name="Random_ClearHistory" xml:space="preserve">
+    <value>Borrar historial</value>
+  </data>
+  <data name="Random_HistoryEntryTitle" xml:space="preserve">
+    <value>Generación {0}</value>
+  </data>
+  <data name="Random_HistoryEntryInfo" xml:space="preserve">
+    <value>Rango: {0} a {1} · {2}</value>
+  </data>
+  <data name="Random_RepeatsOn" xml:space="preserve">
+    <value>con repetición</value>
+  </data>
+  <data name="Random_RepeatsOff" xml:space="preserve">
+    <value>sin repetición</value>
+  </data>
+  <data name="Random_InvalidRange" xml:space="preserve">
+    <value>Escribe números enteros válidos en el mínimo y el máximo.</value>
+  </data>
+  <data name="Random_MinGreaterThanMax" xml:space="preserve">
+    <value>El número mínimo debe ser menor o igual que el máximo.</value>
+  </data>
+  <data name="Random_InvalidCount" xml:space="preserve">
+    <value>Escribe una cantidad entre 1 y {0}.</value>
+  </data>
+  <data name="Random_NotEnoughUnique" xml:space="preserve">
+    <value>El rango solo tiene {0} números disponibles. Activa los números repetidos o reduce la cantidad.</value>
   </data>
 
   <!-- Calculadora de edades -->
