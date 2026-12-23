@@ -59,6 +59,9 @@
   <data name="Tool_AspectRatio" xml:space="preserve">
     <value>Calculadora de relaciones de aspecto</value>
   </data>
+  <data name="Tool_RuleOfThree" xml:space="preserve">
+    <value>Calculadora de regla de 3 simple</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -915,6 +918,44 @@ Carlos</value>
   </data>
   <data name="AspectRatio_ResultFormat" xml:space="preserve">
     <value>{0} × {1}</value>
+  </data>
+
+  <!-- Calculadora de regla de 3 simple -->
+  <data name="RuleOfThree_Help" xml:space="preserve">
+    <value>Escribe tres valores de una proporción para calcular el cuarto valor desconocido.</value>
+  </data>
+  <data name="RuleOfThree_SectionTitle" xml:space="preserve">
+    <value>Proporción</value>
+  </data>
+  <data name="RuleOfThree_SectionHelp" xml:space="preserve">
+    <value>A es a B como C es a X. Escribe los tres valores conocidos y se calculará X = (B × C) ÷ A.</value>
+  </data>
+  <data name="RuleOfThree_ValueA" xml:space="preserve">
+    <value>Valor A</value>
+  </data>
+  <data name="RuleOfThree_ValueB" xml:space="preserve">
+    <value>Valor B</value>
+  </data>
+  <data name="RuleOfThree_ValueC" xml:space="preserve">
+    <value>Valor C</value>
+  </data>
+  <data name="RuleOfThree_ResultTitle" xml:space="preserve">
+    <value>Resultado (X)</value>
+  </data>
+  <data name="RuleOfThree_Empty" xml:space="preserve">
+    <value>Escribe los tres valores para calcular el cuarto.</value>
+  </data>
+  <data name="RuleOfThree_Invalid" xml:space="preserve">
+    <value>Escribe números válidos en los tres campos.</value>
+  </data>
+  <data name="RuleOfThree_Zero" xml:space="preserve">
+    <value>El valor A no puede ser 0.</value>
+  </data>
+  <data name="RuleOfThree_InvalidResult" xml:space="preserve">
+    <value>No se pudo obtener un resultado válido con esos valores.</value>
+  </data>
+  <data name="RuleOfThree_Expression" xml:space="preserve">
+    <value>X = ({0} × {1}) ÷ {2}</value>
   </data>
 
   <!-- Calculadora de edades -->

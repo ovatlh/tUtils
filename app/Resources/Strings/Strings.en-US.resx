@@ -59,6 +59,9 @@
   <data name="Tool_AspectRatio" xml:space="preserve">
     <value>Aspect ratio calculator</value>
   </data>
+  <data name="Tool_RuleOfThree" xml:space="preserve">
+    <value>Simple rule of three calculator</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -915,6 +918,44 @@ Carlos</value>
   </data>
   <data name="AspectRatio_ResultFormat" xml:space="preserve">
     <value>{0} × {1}</value>
+  </data>
+
+  <!-- Simple rule of three calculator -->
+  <data name="RuleOfThree_Help" xml:space="preserve">
+    <value>Enter three values of a proportion to calculate the unknown fourth value.</value>
+  </data>
+  <data name="RuleOfThree_SectionTitle" xml:space="preserve">
+    <value>Proportion</value>
+  </data>
+  <data name="RuleOfThree_SectionHelp" xml:space="preserve">
+    <value>A is to B as C is to X. Enter the three known values and X = (B × C) ÷ A will be calculated.</value>
+  </data>
+  <data name="RuleOfThree_ValueA" xml:space="preserve">
+    <value>Value A</value>
+  </data>
+  <data name="RuleOfThree_ValueB" xml:space="preserve">
+    <value>Value B</value>
+  </data>
+  <data name="RuleOfThree_ValueC" xml:space="preserve">
+    <value>Value C</value>
+  </data>
+  <data name="RuleOfThree_ResultTitle" xml:space="preserve">
+    <value>Result (X)</value>
+  </data>
+  <data name="RuleOfThree_Empty" xml:space="preserve">
+    <value>Enter the three values to calculate the fourth.</value>
+  </data>
+  <data name="RuleOfThree_Invalid" xml:space="preserve">
+    <value>Enter valid numbers in all three fields.</value>
+  </data>
+  <data name="RuleOfThree_Zero" xml:space="preserve">
+    <value>Value A cannot be 0.</value>
+  </data>
+  <data name="RuleOfThree_InvalidResult" xml:space="preserve">
+    <value>A valid result could not be calculated with those values.</value>
+  </data>
+  <data name="RuleOfThree_Expression" xml:space="preserve">
+    <value>X = ({0} × {1}) ÷ {2}</value>
   </data>
 
   <!-- Age calculator -->

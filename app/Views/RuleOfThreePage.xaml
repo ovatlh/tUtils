@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.RuleOfThreePage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_RuleOfThree]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [RuleOfThree_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Proporción: A es a B como C es a X -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [RuleOfThree_SectionTitle]}"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [RuleOfThree_SectionHelp]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,Auto,*"
+                          RowDefinitions="Auto,Auto"
+                          ColumnSpacing="8"
+                          RowSpacing="12">
+
+                        <VerticalStackLayout Grid.Row="0"
+                                             Grid.Column="0"
+                                             Spacing="4">
+                            <Label Text="{Binding [RuleOfThree_ValueA]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="ValueAEntry"
+                                       Placeholder="4"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnInputChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <Label Grid.Row="0"
+                               Grid.Column="1"
+                               Text="→"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               VerticalOptions="End"
+                               Margin="0,0,0,14" />
+
+                        <VerticalStackLayout Grid.Row="0"
+                                             Grid.Column="2"
+                                             Spacing="4">
+                            <Label Text="{Binding [RuleOfThree_ValueB]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="ValueBEntry"
+                                       Placeholder="6"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnInputChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Row="1"
+                                             Grid.Column="0"
+                                             Spacing="4">
+                            <Label Text="{Binding [RuleOfThree_ValueC]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="ValueCEntry"
+                                       Placeholder="8"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Done"
+                                       TextChanged="OnInputChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <Label Grid.Row="1"
+                               Grid.Column="1"
+                               Text="→"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               VerticalOptions="End"
+                               Margin="0,0,0,14" />
+
+                        <VerticalStackLayout Grid.Row="1"
+                                             Grid.Column="2"
+                                             Spacing="4">
+                            <Label Text="{Binding [RuleOfThree_ResultTitle]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border HeightRequest="44"
+                                    Padding="8,0"
+                                    BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Label x:Name="ResultInlineLbl"
+                                       Text="—"
+                                       FontSize="16"
+                                       FontAttributes="Bold"
+                                       HorizontalTextAlignment="End"
+                                       VerticalOptions="Center"
+                                       LineBreakMode="WordWrap" />
+                            </Border>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Border Padding="12"
+                            BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding [RuleOfThree_ResultTitle]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="ResultLbl"
+                                   Text="—"
+                                   FontSize="28"
+                                   FontAttributes="Bold"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="DetailLbl"
+                                   IsVisible="False"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="EmptyLbl"
+                                   Text="{Binding [RuleOfThree_Empty]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label x:Name="ErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
