@@ -47,6 +47,9 @@ public partial class MainPage : ContentPage
     private async void OnRuleOfThreeTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.RuleOfThreePage));
 
+    private async void OnQrCodeTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.QrCodePage));
+
     private async void OnScrollingMessageTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.ScrollingMessagePage));
 

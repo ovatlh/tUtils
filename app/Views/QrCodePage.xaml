@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.QrCodePage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_QrCode]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [QrCode_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Texto para codificar -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [QrCode_TextLabel]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Border Padding="10,6"
+                                BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 10">
+                            <Editor x:Name="TextEditor"
+                                    Placeholder="{Binding [QrCode_TextPlaceholder]}"
+                                    HeightRequest="150"
+                                    FontSize="15"
+                                    TextChanged="OnTextChanged" />
+                        </Border>
+                        <Label Text="{Binding [QrCode_TextHint]}"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Button x:Name="GenerateBtn"
+                            Text="{Binding [QrCode_Generate]}"
+                            Clicked="OnGenerateClicked" />
+
+                    <Label x:Name="ErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Código QR generado -->
+            <Border x:Name="ResultCard"
+                    IsVisible="False"
+                    Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+                    <Label Text="{Binding [QrCode_ResultTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+
+                    <Border Padding="12"
+                            BackgroundColor="White"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 12"
+                            HorizontalOptions="Center">
+                        <Image x:Name="QrImage"
+                               WidthRequest="260"
+                               HeightRequest="260"
+                               Aspect="AspectFit" />
+                    </Border>
+
+                    <Label Text="{Binding [QrCode_ResultHelp]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           HorizontalTextAlignment="Center"
+                           LineBreakMode="WordWrap" />
+
+                    <Button x:Name="SaveBtn"
+                            Text="{Binding [QrCode_Save]}"
+                            Clicked="OnSaveClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

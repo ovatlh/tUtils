@@ -62,6 +62,9 @@
   <data name="Tool_RuleOfThree" xml:space="preserve">
     <value>Simple rule of three calculator</value>
   </data>
+  <data name="Tool_QrCode" xml:space="preserve">
+    <value>QR code generator</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -956,6 +959,53 @@ Carlos</value>
   </data>
   <data name="RuleOfThree_Expression" xml:space="preserve">
     <value>X = ({0} × {1}) ÷ {2}</value>
+  </data>
+
+  <!-- QR code generator -->
+  <data name="QrCode_Help" xml:space="preserve">
+    <value>Enter text and generate a static QR code that can be read by any device.</value>
+  </data>
+  <data name="QrCode_TextLabel" xml:space="preserve">
+    <value>Text</value>
+  </data>
+  <data name="QrCode_TextPlaceholder" xml:space="preserve">
+    <value>Type the text you want to turn into a QR code here</value>
+  </data>
+  <data name="QrCode_TextHint" xml:space="preserve">
+    <value>The text is encoded directly in the QR, with no external links or expiration.</value>
+  </data>
+  <data name="QrCode_Generate" xml:space="preserve">
+    <value>Generate QR code</value>
+  </data>
+  <data name="QrCode_ResultTitle" xml:space="preserve">
+    <value>QR code</value>
+  </data>
+  <data name="QrCode_ResultHelp" xml:space="preserve">
+    <value>Static QR code ready to scan or save.</value>
+  </data>
+  <data name="QrCode_Save" xml:space="preserve">
+    <value>Save image</value>
+  </data>
+  <data name="QrCode_Empty" xml:space="preserve">
+    <value>Enter text to generate the QR code.</value>
+  </data>
+  <data name="QrCode_TooLong" xml:space="preserve">
+    <value>The text is too long for a QR code. Shorten it and try again.</value>
+  </data>
+  <data name="QrCode_Error" xml:space="preserve">
+    <value>The QR code could not be generated. Try again.</value>
+  </data>
+  <data name="QrCode_SaveSuccessTitle" xml:space="preserve">
+    <value>Image saved</value>
+  </data>
+  <data name="QrCode_SaveSuccess" xml:space="preserve">
+    <value>The QR code was saved as an image.</value>
+  </data>
+  <data name="QrCode_SaveErrorTitle" xml:space="preserve">
+    <value>Could not save</value>
+  </data>
+  <data name="QrCode_SaveError" xml:space="preserve">
+    <value>The QR code image could not be saved.</value>
   </data>
 
   <!-- Age calculator -->
