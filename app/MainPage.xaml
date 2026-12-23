@@ -324,15 +324,18 @@
                     </VerticalStackLayout>
                 </Border>
 
-                <!-- Calculadora de áreas (próximamente) -->
+                <!-- Calculadora de áreas (disponible) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"
                         Padding="16"
-                        Opacity="0.5"
                         BackgroundColor="{DynamicResource CardBackgroundColor}"
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12">
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de áreas">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAreaCalculatorTapped" />
+                    </Border.GestureRecognizers>
                     <VerticalStackLayout Spacing="10">
                         <Image Source="area.png"
                                WidthRequest="32"
@@ -343,8 +346,6 @@
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />
-                        <Label Text="{Binding [Tool_ComingSoon]}"
-                               FontSize="11" />
                     </VerticalStackLayout>
                 </Border>
 

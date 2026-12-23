@@ -24,6 +24,7 @@ namespace app
             Routing.RegisterRoute(nameof(RandomNumberPage), typeof(RandomNumberPage));
             Routing.RegisterRoute(nameof(TeamPickerPage), typeof(TeamPickerPage));
             Routing.RegisterRoute(nameof(AspectRatioPage), typeof(AspectRatioPage));
+            Routing.RegisterRoute(nameof(AreaCalculatorPage), typeof(AreaCalculatorPage));
             Routing.RegisterRoute(nameof(RuleOfThreePage), typeof(RuleOfThreePage));
             Routing.RegisterRoute(nameof(QrCodePage), typeof(QrCodePage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));

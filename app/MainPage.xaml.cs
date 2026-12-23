@@ -44,6 +44,9 @@ public partial class MainPage : ContentPage
     private async void OnAspectRatioTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.AspectRatioPage));
 
+    private async void OnAreaCalculatorTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.AreaCalculatorPage));
+
     private async void OnRuleOfThreeTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.RuleOfThreePage));
 

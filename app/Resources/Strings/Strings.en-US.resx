@@ -1296,4 +1296,111 @@ Carlos</value>
   <data name="UnitConv_Unit_CubicFoot" xml:space="preserve">
     <value>Cubic foot (ft³)</value>
   </data>
+
+  <!-- Area calculator -->
+  <data name="Area_Help" xml:space="preserve">
+    <value>Choose a shape, enter its measurements and get its area. For 3D shapes such as the cube, cone and sphere, the volume is also shown.</value>
+  </data>
+  <data name="Area_SelectTitle" xml:space="preserve">
+    <value>Shape</value>
+  </data>
+  <data name="Area_SelectHint" xml:space="preserve">
+    <value>Select a shape to calculate its area.</value>
+  </data>
+  <data name="Area_ResultTitle" xml:space="preserve">
+    <value>Area</value>
+  </data>
+  <data name="Area_ResultFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Area_UnitSquare" xml:space="preserve">
+    <value>sq units</value>
+  </data>
+  <data name="Area_VolumeTitle" xml:space="preserve">
+    <value>Volume</value>
+  </data>
+  <data name="Area_VolumeUnitCube" xml:space="preserve">
+    <value>cu units</value>
+  </data>
+  <data name="Area_Empty" xml:space="preserve">
+    <value>Enter all measurements to calculate the area.</value>
+  </data>
+  <data name="Area_InvalidInput" xml:space="preserve">
+    <value>Enter valid positive numbers for all measurements.</value>
+  </data>
+  <data name="Area_AngleRange" xml:space="preserve">
+    <value>The angle must be greater than 0° and less than or equal to 360°.</value>
+  </data>
+  <data name="Area_InvalidResult" xml:space="preserve">
+    <value>Could not calculate a valid area with those measurements.</value>
+  </data>
+  <data name="Area_DiagramTitle" xml:space="preserve">
+    <value>Visual guide</value>
+  </data>
+  <data name="Area_DiagramHint" xml:space="preserve">
+    <value>The letters in the drawing match the form fields.</value>
+  </data>
+  <data name="Area_Figure_Rectangle" xml:space="preserve">
+    <value>Rectangle</value>
+  </data>
+  <data name="Area_Figure_Triangle" xml:space="preserve">
+    <value>Triangle</value>
+  </data>
+  <data name="Area_Figure_Trapezoid" xml:space="preserve">
+    <value>Trapezoid</value>
+  </data>
+  <data name="Area_Figure_Circle" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="Area_Figure_Sector" xml:space="preserve">
+    <value>Sector</value>
+  </data>
+  <data name="Area_Figure_Ellipse" xml:space="preserve">
+    <value>Ellipse</value>
+  </data>
+  <data name="Area_Figure_Parallelogram" xml:space="preserve">
+    <value>Parallelogram</value>
+  </data>
+  <data name="Area_Figure_Cube" xml:space="preserve">
+    <value>Cube</value>
+  </data>
+  <data name="Area_Figure_Cone" xml:space="preserve">
+    <value>Cone</value>
+  </data>
+  <data name="Area_Figure_Sphere" xml:space="preserve">
+    <value>Sphere</value>
+  </data>
+  <data name="Area_Base" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="Area_Height" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="Area_MajorBase" xml:space="preserve">
+    <value>Major base</value>
+  </data>
+  <data name="Area_MinorBase" xml:space="preserve">
+    <value>Minor base</value>
+  </data>
+  <data name="Area_Length" xml:space="preserve">
+    <value>Length</value>
+  </data>
+  <data name="Area_Width" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="Area_Depth" xml:space="preserve">
+    <value>Depth</value>
+  </data>
+  <data name="Area_Radius" xml:space="preserve">
+    <value>Radius</value>
+  </data>
+  <data name="Area_Angle" xml:space="preserve">
+    <value>Angle in degrees</value>
+  </data>
+  <data name="Area_SemiMajorAxis" xml:space="preserve">
+    <value>Semi-major axis</value>
+  </data>
+  <data name="Area_SemiMinorAxis" xml:space="preserve">
+    <value>Semi-minor axis</value>
+  </data>
 </root>
