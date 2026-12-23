@@ -349,30 +349,6 @@
                     </VerticalStackLayout>
                 </Border>
 
-                <!-- Calculadora de masas (próximamente) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        Opacity="0.5"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12">
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="scale.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_Mass]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                        <Label Text="{Binding [Tool_ComingSoon]}"
-                               FontSize="11" />
-                    </VerticalStackLayout>
-                </Border>
-
                 <!-- Calculadora de relaciones de aspecto (disponible) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"
