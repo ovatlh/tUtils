@@ -56,6 +56,9 @@
   <data name="Tool_TeamPicker" xml:space="preserve">
     <value>Team picker</value>
   </data>
+  <data name="Tool_AspectRatio" xml:space="preserve">
+    <value>Aspect ratio calculator</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Coming soon</value>
   </data>
@@ -853,6 +856,65 @@ Carlos</value>
   </data>
   <data name="TeamPicker_InvalidSize" xml:space="preserve">
     <value>Enter a team size of 1 or more.</value>
+  </data>
+
+  <!-- Aspect ratio calculator -->
+  <data name="AspectRatio_Help" xml:space="preserve">
+    <value>Enter a width and height to get their aspect ratio, or calculate a resolution that keeps the ratio you specify.</value>
+  </data>
+  <data name="AspectRatio_RatioSectionTitle" xml:space="preserve">
+    <value>Aspect ratio</value>
+  </data>
+  <data name="AspectRatio_RatioHelp" xml:space="preserve">
+    <value>Enter the width and height without units; the simplified ratio will be shown.</value>
+  </data>
+  <data name="AspectRatio_WidthLabel" xml:space="preserve">
+    <value>Width</value>
+  </data>
+  <data name="AspectRatio_HeightLabel" xml:space="preserve">
+    <value>Height</value>
+  </data>
+  <data name="AspectRatio_RatioResultTitle" xml:space="preserve">
+    <value>Aspect ratio</value>
+  </data>
+  <data name="AspectRatio_RatioEmpty" xml:space="preserve">
+    <value>Enter the width and height to calculate the ratio.</value>
+  </data>
+  <data name="AspectRatio_RatioInvalid" xml:space="preserve">
+    <value>Enter valid positive numbers for the width and height.</value>
+  </data>
+  <data name="AspectRatio_DecimalRatio" xml:space="preserve">
+    <value>≈ {0} : 1</value>
+  </data>
+  <data name="AspectRatio_ResizeSectionTitle" xml:space="preserve">
+    <value>Calculate resolution</value>
+  </data>
+  <data name="AspectRatio_ResizeHelp" xml:space="preserve">
+    <value>Enter the aspect ratio you want to keep (for example, 16 and 9) and then type the width or height; the other side will be calculated automatically.</value>
+  </data>
+  <data name="AspectRatio_RatioInputLabel" xml:space="preserve">
+    <value>Aspect ratio to keep (width : height)</value>
+  </data>
+  <data name="AspectRatio_ResizeRatioInvalid" xml:space="preserve">
+    <value>Enter a valid aspect ratio with positive numbers.</value>
+  </data>
+  <data name="AspectRatio_TargetWidthLabel" xml:space="preserve">
+    <value>New width</value>
+  </data>
+  <data name="AspectRatio_TargetHeightLabel" xml:space="preserve">
+    <value>New height</value>
+  </data>
+  <data name="AspectRatio_ResizeResultTitle" xml:space="preserve">
+    <value>Calculated resolution</value>
+  </data>
+  <data name="AspectRatio_ResizeEmpty" xml:space="preserve">
+    <value>Enter a width or height to calculate the other side.</value>
+  </data>
+  <data name="AspectRatio_ResizeInvalid" xml:space="preserve">
+    <value>Enter a valid positive number.</value>
+  </data>
+  <data name="AspectRatio_ResultFormat" xml:space="preserve">
+    <value>{0} × {1}</value>
   </data>
 
   <!-- Age calculator -->

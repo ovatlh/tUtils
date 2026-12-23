@@ -56,6 +56,9 @@
   <data name="Tool_TeamPicker" xml:space="preserve">
     <value>Selector de equipos</value>
   </data>
+  <data name="Tool_AspectRatio" xml:space="preserve">
+    <value>Calculadora de relaciones de aspecto</value>
+  </data>
   <data name="Tool_ComingSoon" xml:space="preserve">
     <value>Próximamente</value>
   </data>
@@ -853,6 +856,65 @@ Carlos</value>
   </data>
   <data name="TeamPicker_InvalidSize" xml:space="preserve">
     <value>Escribe un tamaño de equipo mayor o igual a 1.</value>
+  </data>
+
+  <!-- Calculadora de relaciones de aspecto -->
+  <data name="AspectRatio_Help" xml:space="preserve">
+    <value>Escribe un ancho y un alto para obtener su relación de aspecto, o calcula una resolución que mantenga la relación que indiques.</value>
+  </data>
+  <data name="AspectRatio_RatioSectionTitle" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="AspectRatio_RatioHelp" xml:space="preserve">
+    <value>Escribe el ancho y el alto sin unidades; se mostrará la relación simplificada.</value>
+  </data>
+  <data name="AspectRatio_WidthLabel" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+  <data name="AspectRatio_HeightLabel" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="AspectRatio_RatioResultTitle" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="AspectRatio_RatioEmpty" xml:space="preserve">
+    <value>Escribe el ancho y el alto para calcular la relación.</value>
+  </data>
+  <data name="AspectRatio_RatioInvalid" xml:space="preserve">
+    <value>Escribe números positivos válidos para el ancho y el alto.</value>
+  </data>
+  <data name="AspectRatio_DecimalRatio" xml:space="preserve">
+    <value>≈ {0} : 1</value>
+  </data>
+  <data name="AspectRatio_ResizeSectionTitle" xml:space="preserve">
+    <value>Calcular resolución</value>
+  </data>
+  <data name="AspectRatio_ResizeHelp" xml:space="preserve">
+    <value>Escribe la relación de aspecto que quieres mantener (por ejemplo, 16 y 9) y luego escribe el ancho o el alto; el otro lado se calculará automáticamente.</value>
+  </data>
+  <data name="AspectRatio_RatioInputLabel" xml:space="preserve">
+    <value>Relación de aspecto a mantener (ancho : alto)</value>
+  </data>
+  <data name="AspectRatio_ResizeRatioInvalid" xml:space="preserve">
+    <value>Escribe una relación de aspecto válida con números positivos.</value>
+  </data>
+  <data name="AspectRatio_TargetWidthLabel" xml:space="preserve">
+    <value>Nuevo ancho</value>
+  </data>
+  <data name="AspectRatio_TargetHeightLabel" xml:space="preserve">
+    <value>Nuevo alto</value>
+  </data>
+  <data name="AspectRatio_ResizeResultTitle" xml:space="preserve">
+    <value>Resolución calculada</value>
+  </data>
+  <data name="AspectRatio_ResizeEmpty" xml:space="preserve">
+    <value>Escribe un ancho o un alto para calcular el otro lado.</value>
+  </data>
+  <data name="AspectRatio_ResizeInvalid" xml:space="preserve">
+    <value>Escribe un número positivo válido.</value>
+  </data>
+  <data name="AspectRatio_ResultFormat" xml:space="preserve">
+    <value>{0} × {1}</value>
   </data>
 
   <!-- Calculadora de edades -->

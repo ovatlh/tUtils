@@ -23,6 +23,7 @@ namespace app
             Routing.RegisterRoute(nameof(StrobeEditorPage), typeof(StrobeEditorPage));
             Routing.RegisterRoute(nameof(RandomNumberPage), typeof(RandomNumberPage));
             Routing.RegisterRoute(nameof(TeamPickerPage), typeof(TeamPickerPage));
+            Routing.RegisterRoute(nameof(AspectRatioPage), typeof(AspectRatioPage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));
             Routing.RegisterRoute(nameof(ScrollingMessagePage), typeof(ScrollingMessagePage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));

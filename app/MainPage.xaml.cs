@@ -41,6 +41,9 @@ public partial class MainPage : ContentPage
     private async void OnTeamPickerTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.TeamPickerPage));
 
+    private async void OnAspectRatioTapped(object? sender, EventArgs e) =>
+        await Shell.Current.GoToAsync(nameof(Views.AspectRatioPage));
+
     private async void OnScrollingMessageTapped(object? sender, EventArgs e) =>
         await Shell.Current.GoToAsync(nameof(Views.ScrollingMessagePage));
 
