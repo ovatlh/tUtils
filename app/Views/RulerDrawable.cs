@@ -40,10 +40,16 @@ public sealed class RulerDrawable : IDrawable
     public float ReferenceValue { get; set; } = 5f;
 
     /// <summary>
-    /// Posición del cursor de lectura en DIP, medida desde el borde superior
-    /// (eje vertical, el lado más largo del dispositivo).
+    /// Posición del cursor de lectura vertical en DIP, medida desde el borde
+    /// superior (eje vertical, el lado más largo del dispositivo).
     /// </summary>
     public float? CursorDip { get; set; }
+
+    /// <summary>
+    /// Posición de la guía horizontal en DIP, medida desde el borde izquierdo
+    /// (eje horizontal de la regla superior).
+    /// </summary>
+    public float? HorizontalCursorDip { get; set; }
 
     /// <summary>Longitud de una unidad en centímetros.</summary>
     public float CmPerUnit => Unit == RulerUnit.Cm ? 1f : 2.54f;
@@ -114,7 +120,7 @@ public sealed class RulerDrawable : IDrawable
             canvas.DrawString(referenceText, BandSize + 8, labelY, 120, 18, HorizontalAlignment.Left, VerticalAlignment.Top);
         }
 
-        // Cursor de lectura (línea horizontal a lo largo del lado izquierdo).
+        // Guía vertical de lectura (línea horizontal a lo largo del lado izquierdo).
         if (CursorDip is float cursor)
         {
             canvas.StrokeColor = accent;
@@ -123,6 +129,17 @@ public sealed class RulerDrawable : IDrawable
 
             canvas.FillColor = accent;
             canvas.FillCircle(6f, cursor, 4f);
+        }
+
+        // Guía horizontal de lectura (línea vertical a lo largo de la regla superior).
+        if (HorizontalCursorDip is float horizontal)
+        {
+            canvas.StrokeColor = accent;
+            canvas.StrokeSize = 1.5f;
+            canvas.DrawLine(horizontal, 0, horizontal, height);
+
+            canvas.FillColor = accent;
+            canvas.FillCircle(horizontal, 6f, 4f);
         }
     }
 

@@ -18,41 +18,108 @@
             </GraphicsView.GestureRecognizers>
         </GraphicsView>
 
-        <!-- Barra inferior: lectura, unidades y acceso a la calibración -->
+        <!-- Barra inferior: medidas editables, unidades, bloqueo y calibración -->
         <VerticalStackLayout x:Name="BottomBar"
                              VerticalOptions="End"
                              Padding="14,12"
-                             Spacing="6"
+                             Spacing="8"
                              BackgroundColor="{DynamicResource BarBackgroundColor}">
-            <Grid ColumnDefinitions="Auto,*,Auto"
-                  ColumnSpacing="8">
-                <Label x:Name="ReadoutLbl"
-                       Grid.Column="0"
-                       FontSize="18"
-                       FontAttributes="Bold"
-                       Text="—"
-                       VerticalOptions="Center" />
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="12">
+                <VerticalStackLayout Grid.Column="0"
+                                     Spacing="4">
+                    <Label Text="{Binding [Rule_Vertical]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                    <Border Padding="8,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="6">
+                            <Entry x:Name="VerticalEntry"
+                                   Grid.Column="0"
+                                   Placeholder="—"
+                                   Keyboard="Numeric"
+                                   IsSpellCheckEnabled="False"
+                                   IsTextPredictionEnabled="False"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnVerticalMeasureChanged" />
+                            <Label x:Name="VerticalUnitLbl"
+                                   Grid.Column="1"
+                                   Text="cm"
+                                   FontSize="12"
+                                   VerticalOptions="Center"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
 
-                <HorizontalStackLayout Grid.Column="1"
-                                       Spacing="6"
-                                       HorizontalOptions="End"
-                                       VerticalOptions="Center">
-                    <Button x:Name="CmBtn"
-                            Text="cm"
-                            Clicked="OnCmClicked"
-                            WidthRequest="46"
-                            Padding="8,6" />
-                    <Button x:Name="InBtn"
-                            Text="in"
-                            Clicked="OnInClicked"
-                            WidthRequest="46"
-                            Padding="8,6" />
-                </HorizontalStackLayout>
+                <VerticalStackLayout Grid.Column="1"
+                                     Spacing="4">
+                    <Label Text="{Binding [Rule_Horizontal]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                    <Border Padding="8,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="6">
+                            <Entry x:Name="HorizontalEntry"
+                                   Grid.Column="0"
+                                   Placeholder="—"
+                                   Keyboard="Numeric"
+                                   IsSpellCheckEnabled="False"
+                                   IsTextPredictionEnabled="False"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnHorizontalMeasureChanged" />
+                            <Label x:Name="HorizontalUnitLbl"
+                                   Grid.Column="1"
+                                   Text="cm"
+                                   FontSize="12"
+                                   VerticalOptions="Center"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
+            </Grid>
 
-                <Button Grid.Column="2"
+            <Grid ColumnDefinitions="Auto,Auto,*,Auto"
+                  ColumnSpacing="6">
+                <Button x:Name="CmBtn"
+                        Grid.Column="0"
+                        Text="cm"
+                        Clicked="OnCmClicked"
+                        WidthRequest="46"
+                        Padding="8,6" />
+                <Button x:Name="InBtn"
+                        Grid.Column="1"
+                        Text="in"
+                        Clicked="OnInClicked"
+                        WidthRequest="46"
+                        Padding="8,6" />
+
+                <Button x:Name="LockBtn"
+                        Grid.Column="2"
+                        Text="{Binding [Rule_LockGuides]}"
+                        Clicked="OnLockClicked"
+                        FontSize="12"
+                        Padding="8,6"
+                        HorizontalOptions="Fill" />
+
+                <Button Grid.Column="3"
                         Text="{Binding [Rule_Calibrate]}"
                         Clicked="OnCalibrateClicked"
-                        Padding="14,6" />
+                        Padding="12,6" />
             </Grid>
 
             <Label Text="{Binding [Rule_TapHint]}"

@@ -193,7 +193,19 @@
     <value>Calibración guardada</value>
   </data>
   <data name="Rule_TapHint" xml:space="preserve">
-    <value>Toca a lo largo del lado izquierdo para leer una medida</value>
+    <value>Toca la regla o escribe un número para colocar las guías</value>
+  </data>
+  <data name="Rule_LockGuides" xml:space="preserve">
+    <value>Bloquear guías</value>
+  </data>
+  <data name="Rule_UnlockGuides" xml:space="preserve">
+    <value>Desbloquear guías</value>
+  </data>
+  <data name="Rule_Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Rule_Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
   </data>
 
   <!-- Morse con flash / pantalla -->
