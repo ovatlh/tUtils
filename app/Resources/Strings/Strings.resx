@@ -29,9 +29,6 @@
   <data name="Tool_Area" xml:space="preserve">
     <value>Calculadora de áreas</value>
   </data>
-  <data name="Tool_Mass" xml:space="preserve">
-    <value>Calculadora de masas</value>
-  </data>
   <data name="Tool_Morse" xml:space="preserve">
     <value>Morse</value>
   </data>
@@ -64,9 +61,6 @@
   </data>
   <data name="Tool_QrCode" xml:space="preserve">
     <value>Generador de códigos QR</value>
-  </data>
-  <data name="Tool_ComingSoon" xml:space="preserve">
-    <value>Próximamente</value>
   </data>
 
   <!-- Opciones -->
