@@ -82,6 +82,69 @@
   <data name="Settings_Language" xml:space="preserve">
     <value>Idioma de la aplicación</value>
   </data>
+  <data name="Settings_DataSection" xml:space="preserve">
+    <value>Datos y copia de seguridad</value>
+  </data>
+  <data name="Settings_DataHelp" xml:space="preserve">
+    <value>Exporta una copia de la base de datos local para respaldar tus configuraciones y datos, o importa una copia existente para restaurarlos.</value>
+  </data>
+  <data name="Settings_ExportDisclaimer" xml:space="preserve">
+    <value>Eres el único responsable del archivo de base de datos que exportes y del lugar donde lo guardes. Puede contener tus configuraciones y datos personales; guárdalo en un lugar seguro y no lo compartas con personas de poca confianza.</value>
+  </data>
+  <data name="Settings_ExportBtn" xml:space="preserve">
+    <value>Exportar base de datos</value>
+  </data>
+  <data name="Settings_ImportHelp" xml:space="preserve">
+    <value>Importa un archivo de base de datos exportado previamente para reemplazar los datos actuales.</value>
+  </data>
+  <data name="Settings_ImportBtn" xml:space="preserve">
+    <value>Importar base de datos</value>
+  </data>
+  <data name="Settings_ImportWarning" xml:space="preserve">
+    <value>Al importar, se sobrescribe la base de datos local y esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Settings_ExportSuccessTitle" xml:space="preserve">
+    <value>Copia exportada</value>
+  </data>
+  <data name="Settings_ExportSuccess" xml:space="preserve">
+    <value>La base de datos se exportó correctamente en la ubicación que elegiste.</value>
+  </data>
+  <data name="Settings_ExportErrorTitle" xml:space="preserve">
+    <value>No se pudo exportar</value>
+  </data>
+  <data name="Settings_ExportError" xml:space="preserve">
+    <value>No se pudo guardar el archivo de base de datos. Inténtalo de nuevo.</value>
+  </data>
+  <data name="Settings_ImportPickerTitle" xml:space="preserve">
+    <value>Elige el archivo de base de datos</value>
+  </data>
+  <data name="Settings_ImportConfirmTitle" xml:space="preserve">
+    <value>¿Importar base de datos?</value>
+  </data>
+  <data name="Settings_ImportConfirmMessage" xml:space="preserve">
+    <value>Al importar este archivo se sobrescribirá la base de datos local de la aplicación y esta acción no se puede deshacer. ¿Deseas continuar?</value>
+  </data>
+  <data name="Settings_ImportConfirmAccept" xml:space="preserve">
+    <value>Importar y sobrescribir</value>
+  </data>
+  <data name="Settings_ImportInvalidTitle" xml:space="preserve">
+    <value>Archivo no válido</value>
+  </data>
+  <data name="Settings_ImportInvalid" xml:space="preserve">
+    <value>El archivo seleccionado no es una base de datos válida de tUtils.</value>
+  </data>
+  <data name="Settings_ImportErrorTitle" xml:space="preserve">
+    <value>No se pudo importar</value>
+  </data>
+  <data name="Settings_ImportError" xml:space="preserve">
+    <value>Ocurrió un error al importar la base de datos.</value>
+  </data>
+  <data name="Settings_ImportSuccessTitle" xml:space="preserve">
+    <value>Base de datos importada</value>
+  </data>
+  <data name="Settings_ImportSuccess" xml:space="preserve">
+    <value>La base de datos local se reemplazó correctamente. Las configuraciones importadas ya están activas.</value>
+  </data>
 
   <!-- Regla -->
   <data name="Unit_Cm" xml:space="preserve">

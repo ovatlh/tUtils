@@ -82,6 +82,69 @@
   <data name="Settings_Language" xml:space="preserve">
     <value>Application language</value>
   </data>
+  <data name="Settings_DataSection" xml:space="preserve">
+    <value>Data &amp; backup</value>
+  </data>
+  <data name="Settings_DataHelp" xml:space="preserve">
+    <value>Export a copy of the local database to back up your settings and data, or import an existing copy to restore them.</value>
+  </data>
+  <data name="Settings_ExportDisclaimer" xml:space="preserve">
+    <value>You are solely responsible for the database file you export and where you save it. It may contain your settings and personal data; keep it in a safe place and do not share it with untrusted people.</value>
+  </data>
+  <data name="Settings_ExportBtn" xml:space="preserve">
+    <value>Export database</value>
+  </data>
+  <data name="Settings_ImportHelp" xml:space="preserve">
+    <value>Import a previously exported database file to replace the current data.</value>
+  </data>
+  <data name="Settings_ImportBtn" xml:space="preserve">
+    <value>Import database</value>
+  </data>
+  <data name="Settings_ImportWarning" xml:space="preserve">
+    <value>Importing overwrites the local database and this action cannot be undone.</value>
+  </data>
+  <data name="Settings_ExportSuccessTitle" xml:space="preserve">
+    <value>Backup exported</value>
+  </data>
+  <data name="Settings_ExportSuccess" xml:space="preserve">
+    <value>The database was exported successfully to the location you chose.</value>
+  </data>
+  <data name="Settings_ExportErrorTitle" xml:space="preserve">
+    <value>Could not export</value>
+  </data>
+  <data name="Settings_ExportError" xml:space="preserve">
+    <value>The database file could not be saved. Please try again.</value>
+  </data>
+  <data name="Settings_ImportPickerTitle" xml:space="preserve">
+    <value>Choose the database file</value>
+  </data>
+  <data name="Settings_ImportConfirmTitle" xml:space="preserve">
+    <value>Import database?</value>
+  </data>
+  <data name="Settings_ImportConfirmMessage" xml:space="preserve">
+    <value>Importing this file will overwrite the app's local database and this action cannot be undone. Do you want to continue?</value>
+  </data>
+  <data name="Settings_ImportConfirmAccept" xml:space="preserve">
+    <value>Import and overwrite</value>
+  </data>
+  <data name="Settings_ImportInvalidTitle" xml:space="preserve">
+    <value>Invalid file</value>
+  </data>
+  <data name="Settings_ImportInvalid" xml:space="preserve">
+    <value>The selected file is not a valid tUtils database.</value>
+  </data>
+  <data name="Settings_ImportErrorTitle" xml:space="preserve">
+    <value>Could not import</value>
+  </data>
+  <data name="Settings_ImportError" xml:space="preserve">
+    <value>An error occurred while importing the database.</value>
+  </data>
+  <data name="Settings_ImportSuccessTitle" xml:space="preserve">
+    <value>Database imported</value>
+  </data>
+  <data name="Settings_ImportSuccess" xml:space="preserve">
+    <value>The local database was replaced successfully. The imported settings are now active.</value>
+  </data>
 
   <!-- Ruler -->
   <data name="Unit_Cm" xml:space="preserve">

@@ -1,11 +1,15 @@
 using app.Models;
 using app.Services;
 using app.Ui;
+using CommunityToolkit.Maui.Storage;
+using Microsoft.Maui.Storage;
 
 namespace app.Views;
 
 public partial class SettingsPage : ContentPage
 {
+    private bool _busy;
+
     public SettingsPage()
     {
         InitializeComponent();
@@ -28,6 +32,158 @@ public partial class SettingsPage : ContentPage
     private void ApplyTheme(ThemeMode theme)
     {
         AppServices.Theme.Apply(AppServices.App, theme);
+        RefreshSelection();
+    }
+
+    // ------------------------------------------------ copia de seguridad de la BD
+
+    private async void OnExportClicked(object? sender, EventArgs e)
+    {
+        if (_busy)
+            return;
+
+        LocalizationService loc = AppServices.Loc;
+        SetBusy(true);
+
+        try
+        {
+            await using var snapshot = new MemoryStream();
+            AppServices.Database.WriteSnapshot(snapshot);
+            snapshot.Position = 0;
+
+            string fileName = $"tutils-backup-{DateTime.Now:yyyyMMdd-HHmmss}.db3";
+            FileSaverResult result = await FileSaver.Default.SaveAsync(
+                fileName,
+                snapshot,
+                CancellationToken.None);
+
+            if (!result.IsSuccessful)
+            {
+                if (result.Exception is not null and not OperationCanceledException)
+                {
+                    await DisplayAlertAsync(
+                        loc["Settings_ExportErrorTitle"],
+                        loc["Settings_ExportError"],
+                        loc["Common_Accept"]);
+                }
+
+                return;
+            }
+
+            await DisplayAlertAsync(
+                loc["Settings_ExportSuccessTitle"],
+                loc["Settings_ExportSuccess"],
+                loc["Common_Accept"]);
+        }
+        catch (Exception)
+        {
+            await DisplayAlertAsync(
+                loc["Settings_ExportErrorTitle"],
+                loc["Settings_ExportError"],
+                loc["Common_Accept"]);
+        }
+        finally
+        {
+            SetBusy(false);
+        }
+    }
+
+    private async void OnImportClicked(object? sender, EventArgs e)
+    {
+        if (_busy)
+            return;
+
+        LocalizationService loc = AppServices.Loc;
+
+        FileResult? file;
+        try
+        {
+            file = await FilePicker.Default.PickAsync(new PickOptions
+            {
+                PickerTitle = loc["Settings_ImportPickerTitle"]
+            });
+        }
+        catch (Exception)
+        {
+            await DisplayAlertAsync(
+                loc["Settings_ImportErrorTitle"],
+                loc["Settings_ImportError"],
+                loc["Common_Accept"]);
+            return;
+        }
+
+        if (file is null)
+            return;
+
+        bool confirmed = await DisplayAlertAsync(
+            loc["Settings_ImportConfirmTitle"],
+            loc["Settings_ImportConfirmMessage"],
+            loc["Settings_ImportConfirmAccept"],
+            loc["Common_Cancel"]);
+
+        if (!confirmed)
+            return;
+
+        SetBusy(true);
+
+        try
+        {
+            await using Stream source = await file.OpenReadAsync();
+            AppServices.Database.ReplaceWith(source);
+            ApplyImportedSettings();
+
+            await DisplayAlertAsync(
+                loc["Settings_ImportSuccessTitle"],
+                loc["Settings_ImportSuccess"],
+                loc["Common_Accept"]);
+        }
+        catch (InvalidDataException)
+        {
+            await DisplayAlertAsync(
+                loc["Settings_ImportInvalidTitle"],
+                loc["Settings_ImportInvalid"],
+                loc["Common_Accept"]);
+        }
+        catch (Exception)
+        {
+            await DisplayAlertAsync(
+                loc["Settings_ImportErrorTitle"],
+                loc["Settings_ImportError"],
+                loc["Common_Accept"]);
+        }
+        finally
+        {
+            SetBusy(false);
+        }
+    }
+
+    private void SetBusy(bool busy)
+    {
+        _busy = busy;
+        ExportBtn.IsEnabled = !busy;
+        ImportBtn.IsEnabled = !busy;
+    }
+
+    /// <summary>
+    /// Aplica el idioma y el tema guardados en la base de datos importada para
+    /// que la interfaz refleje de inmediato la copia restaurada.
+    /// </summary>
+    private void ApplyImportedSettings()
+    {
+        string language = AppServices.Database.GetSetting(SettingsKeys.Language)
+                          ?? LocalizationService.SpanishMexico.Code;
+        AppServices.Loc.SetLanguage(language);
+
+        string? savedTheme = AppServices.Database.GetSetting(SettingsKeys.Theme);
+        ThemeMode theme = savedTheme switch
+        {
+            "light" => ThemeMode.Light,
+            "dark" => ThemeMode.Dark,
+            "oled" => ThemeMode.Oled,
+            _ => AppServices.Theme.Mode
+        };
+
+        AppServices.Theme.Apply(AppServices.App, theme, persist: false);
         RefreshSelection();
     }
 
