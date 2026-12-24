@@ -28,6 +28,7 @@ namespace app
             Routing.RegisterRoute(nameof(RuleOfThreePage), typeof(RuleOfThreePage));
             Routing.RegisterRoute(nameof(QrCodePage), typeof(QrCodePage));
             Routing.RegisterRoute(nameof(CompassPage), typeof(CompassPage));
+            Routing.RegisterRoute(nameof(LevelPage), typeof(LevelPage));
             Routing.RegisterRoute(nameof(ScrollingMessagePage), typeof(ScrollingMessagePage));
             Routing.RegisterRoute(nameof(SettingsPage), typeof(SettingsPage));
         }

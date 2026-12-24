@@ -18,4 +18,8 @@ public static class SettingsKeys
     public const string ScrollingMessageBackgroundColor = "scrolling.message.background";
     public const string ScrollingMessageTextColor = "scrolling.message.textcolor";
     public const string ScrollingMessageDirection = "scrolling.message.direction";
+    public const string LevelMode = "level.mode";
+    public const string LevelTarget = "level.target";
+    public const string LevelCalibrationBack = "level.calibration.back";
+    public const string LevelCalibrationSide = "level.calibration.side";
 }

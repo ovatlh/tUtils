@@ -23,6 +23,9 @@
   <data name="Tool_Compass" xml:space="preserve">
     <value>Compass</value>
   </data>
+  <data name="Tool_Level" xml:space="preserve">
+    <value>Level</value>
+  </data>
   <data name="Tool_Converter" xml:space="preserve">
     <value>Unit converter</value>
   </data>
@@ -458,6 +461,83 @@
   </data>
   <data name="Compass_CardinalW" xml:space="preserve">
     <value>W</value>
+  </data>
+
+  <!-- Level -->
+  <data name="Level_Help" xml:space="preserve">
+    <value>Use your phone as a level: rest its back or left side on the surface to measure its tilt.</value>
+  </data>
+  <data name="Level_ModeTitle" xml:space="preserve">
+    <value>Placement mode</value>
+  </data>
+  <data name="Level_ModeBack" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Level_ModeSide" xml:space="preserve">
+    <value>Left side</value>
+  </data>
+  <data name="Level_ModeHintBack" xml:space="preserve">
+    <value>Rest the back of the phone on the surface.</value>
+  </data>
+  <data name="Level_ModeHintSide" xml:space="preserve">
+    <value>Rest the left side of the phone on the surface.</value>
+  </data>
+  <data name="Level_AngleLabel" xml:space="preserve">
+    <value>Tilt</value>
+  </data>
+  <data name="Level_AxisX" xml:space="preserve">
+    <value>X axis</value>
+  </data>
+  <data name="Level_AxisY" xml:space="preserve">
+    <value>Y axis</value>
+  </data>
+  <data name="Level_Waiting" xml:space="preserve">
+    <value>Waiting for reading…</value>
+  </data>
+  <data name="Level_StatusLevel" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="Level_StatusNotLevel" xml:space="preserve">
+    <value>Not level</value>
+  </data>
+  <data name="Level_TargetSummary" xml:space="preserve">
+    <value>Target: {0} · Difference: {1}</value>
+  </data>
+  <data name="Level_SettingsTitle" xml:space="preserve">
+    <value>Level settings</value>
+  </data>
+  <data name="Level_TargetLabel" xml:space="preserve">
+    <value>Target angle (°)</value>
+  </data>
+  <data name="Level_CalibrationLabel" xml:space="preserve">
+    <value>Calibration (°)</value>
+  </data>
+  <data name="Level_CalibrationHelp" xml:space="preserve">
+    <value>Adjust the calibration in degrees if the reading isn't accurate. Reset returns to 0°.</value>
+  </data>
+  <data name="Level_CalibrateZeroBtn" xml:space="preserve">
+    <value>Calibrate to 0°</value>
+  </data>
+  <data name="Level_ResetCalibrationBtn" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="Level_InvalidTarget" xml:space="preserve">
+    <value>Enter a target angle between 0° and 90°.</value>
+  </data>
+  <data name="Level_InvalidCalibration" xml:space="preserve">
+    <value>Enter a calibration between -90° and 90°.</value>
+  </data>
+  <data name="Level_UnavailableTitle" xml:space="preserve">
+    <value>Level unavailable</value>
+  </data>
+  <data name="Level_Unavailable" xml:space="preserve">
+    <value>This device doesn't have an accelerometer to calculate tilt.</value>
+  </data>
+  <data name="Level_StartErrorTitle" xml:space="preserve">
+    <value>Could not start the level</value>
+  </data>
+  <data name="Level_StartError" xml:space="preserve">
+    <value>There was a problem activating the accelerometer.</value>
   </data>
 
   <!-- Scrolling message -->

@@ -23,6 +23,9 @@
   <data name="Tool_Compass" xml:space="preserve">
     <value>Brújula</value>
   </data>
+  <data name="Tool_Level" xml:space="preserve">
+    <value>Nivel</value>
+  </data>
   <data name="Tool_Converter" xml:space="preserve">
     <value>Conversor de unidades</value>
   </data>
@@ -458,6 +461,83 @@
   </data>
   <data name="Compass_CardinalW" xml:space="preserve">
     <value>O</value>
+  </data>
+
+  <!-- Nivel -->
+  <data name="Level_Help" xml:space="preserve">
+    <value>Usa el teléfono como nivel: apoya la parte trasera o el lado izquierdo sobre la superficie para medir su inclinación.</value>
+  </data>
+  <data name="Level_ModeTitle" xml:space="preserve">
+    <value>Modo de uso</value>
+  </data>
+  <data name="Level_ModeBack" xml:space="preserve">
+    <value>Parte trasera</value>
+  </data>
+  <data name="Level_ModeSide" xml:space="preserve">
+    <value>Lado izquierdo</value>
+  </data>
+  <data name="Level_ModeHintBack" xml:space="preserve">
+    <value>Apoya la parte trasera del teléfono sobre la superficie.</value>
+  </data>
+  <data name="Level_ModeHintSide" xml:space="preserve">
+    <value>Apoya el lado izquierdo del teléfono sobre la superficie.</value>
+  </data>
+  <data name="Level_AngleLabel" xml:space="preserve">
+    <value>Inclinación</value>
+  </data>
+  <data name="Level_AxisX" xml:space="preserve">
+    <value>Eje X</value>
+  </data>
+  <data name="Level_AxisY" xml:space="preserve">
+    <value>Eje Y</value>
+  </data>
+  <data name="Level_Waiting" xml:space="preserve">
+    <value>Esperando lectura…</value>
+  </data>
+  <data name="Level_StatusLevel" xml:space="preserve">
+    <value>Nivelado</value>
+  </data>
+  <data name="Level_StatusNotLevel" xml:space="preserve">
+    <value>Fuera de nivel</value>
+  </data>
+  <data name="Level_TargetSummary" xml:space="preserve">
+    <value>Objetivo: {0} · Diferencia: {1}</value>
+  </data>
+  <data name="Level_SettingsTitle" xml:space="preserve">
+    <value>Ajustes del nivel</value>
+  </data>
+  <data name="Level_TargetLabel" xml:space="preserve">
+    <value>Ángulo objetivo (°)</value>
+  </data>
+  <data name="Level_CalibrationLabel" xml:space="preserve">
+    <value>Calibración (°)</value>
+  </data>
+  <data name="Level_CalibrationHelp" xml:space="preserve">
+    <value>Ajusta la calibración en grados si la lectura no es exacta. Restablecer vuelve a 0°.</value>
+  </data>
+  <data name="Level_CalibrateZeroBtn" xml:space="preserve">
+    <value>Calibrar a 0°</value>
+  </data>
+  <data name="Level_ResetCalibrationBtn" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Level_InvalidTarget" xml:space="preserve">
+    <value>Ingresa un ángulo objetivo entre 0° y 90°.</value>
+  </data>
+  <data name="Level_InvalidCalibration" xml:space="preserve">
+    <value>Ingresa una calibración entre -90° y 90°.</value>
+  </data>
+  <data name="Level_UnavailableTitle" xml:space="preserve">
+    <value>Nivel no disponible</value>
+  </data>
+  <data name="Level_Unavailable" xml:space="preserve">
+    <value>Este dispositivo no cuenta con un acelerómetro para calcular la inclinación.</value>
+  </data>
+  <data name="Level_StartErrorTitle" xml:space="preserve">
+    <value>No se pudo iniciar el nivel</value>
+  </data>
+  <data name="Level_StartError" xml:space="preserve">
+    <value>Ocurrió un problema al activar el acelerómetro.</value>
   </data>
 
   <!-- Mensaje deslizante -->
