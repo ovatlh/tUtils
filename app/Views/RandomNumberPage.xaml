@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.RandomNumberPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_RandomNumber]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [Random_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Rango, cantidad y repetición -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <Grid ColumnDefinitions="*,*"
+                          ColumnSpacing="8">
+                        <VerticalStackLayout Grid.Column="0"
+                                             Spacing="4">
+                            <Label Text="{Binding [Random_MinLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="MinEntry"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnInputTextChanged"
+                                       Completed="OnMinCompleted" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1"
+                                             Spacing="4">
+                            <Label Text="{Binding [Random_MaxLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="MaxEntry"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnInputTextChanged"
+                                       Completed="OnMaxCompleted" />
+                            </Border>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Label Text="{Binding [Random_InclusiveHint]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [Random_CountLabel]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Border Padding="8,0"
+                                BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 10">
+                            <Entry x:Name="CountEntry"
+                                   Keyboard="Numeric"
+                                   FontSize="16"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnInputTextChanged"
+                                   Completed="OnCountCompleted" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,Auto"
+                          ColumnSpacing="12">
+                        <VerticalStackLayout Grid.Column="0"
+                                             Spacing="2"
+                                             VerticalOptions="Center">
+                            <Label Text="{Binding [Random_AllowRepeats]}"
+                                   FontSize="14"
+                                   FontAttributes="Bold"
+                                   LineBreakMode="WordWrap" />
+                            <Label Text="{Binding [Random_AllowRepeatsHelp]}"
+                                   FontSize="11"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                        <Switch x:Name="RepeatsSwitch"
+                                Grid.Column="1"
+                                VerticalOptions="Center"
+                                Toggled="OnRepeatsToggled" />
+                    </Grid>
+
+                    <Label x:Name="ErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button x:Name="GenerateBtn"
+                    Text="{Binding [Random_Generate]}"
+                    Clicked="OnGenerateClicked" />
+
+            <!-- Último resultado generado -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{Binding [Random_ResultTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                    <Label x:Name="ResultEmptyLbl"
+                           Text="{Binding [Random_EmptyResult]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                    <FlexLayout x:Name="ResultNumbers"
+                                Wrap="Wrap"
+                                AlignItems="Start"
+                                AlignContent="Start" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Historial en memoria de la sesión actual de la vista -->
+            <VerticalStackLayout Spacing="8">
+                <Grid ColumnDefinitions="*,Auto"
+                      ColumnSpacing="8">
+                    <Label Grid.Column="0"
+                           Text="{Binding [Random_HistoryTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           VerticalOptions="Center" />
+                    <Button x:Name="ClearHistoryBtn"
+                            Grid.Column="1"
+                            Text="{Binding [Random_ClearHistory]}"
+                            Clicked="OnClearHistoryClicked"
+                            IsVisible="False"
+                            FontSize="12"
+                            Padding="10,0"
+                            MinimumHeightRequest="34"
+                            HeightRequest="34"
+                            CornerRadius="8"
+                            BackgroundColor="Transparent"
+                            BorderColor="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            BorderWidth="1"
+                            TextColor="{AppThemeBinding Light=#404040, Dark=#ACACAC}" />
+                </Grid>
+
+                <Label x:Name="HistoryEmptyLbl"
+                       Text="{Binding [Random_HistoryEmpty]}"
+                       FontSize="12"
+                       Opacity="0.75"
+                       LineBreakMode="WordWrap" />
+
+                <VerticalStackLayout x:Name="HistoryList"
+                                     Spacing="10" />
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

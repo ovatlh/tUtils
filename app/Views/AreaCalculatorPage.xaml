@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.AreaCalculatorPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView x:Name="PageScroll">
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_Area]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [Area_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Selección de la figura geométrica -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{Binding [Area_SelectTitle]}"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           LineBreakMode="WordWrap" />
+
+                    <FlexLayout x:Name="FiguresFlex"
+                                Wrap="Wrap"
+                                JustifyContent="SpaceBetween"
+                                AlignItems="Start"
+                                AlignContent="Start" />
+
+                    <Label x:Name="SelectHintLbl"
+                           Text="{Binding [Area_SelectHint]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Formulario, resultado y dibujo de la figura seleccionada -->
+            <VerticalStackLayout x:Name="FormSection"
+                                 Spacing="16"
+                                 IsVisible="False">
+
+                <!-- Medidas de la figura -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="12">
+                        <Label x:Name="FigureTitleLbl"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+
+                        <Grid x:Name="InputsGrid"
+                              ColumnDefinitions="*,*"
+                              ColumnSpacing="10"
+                              RowSpacing="12" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Resultado -->
+                <Border Padding="12"
+                        BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 10">
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [Area_ResultTitle]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="ResultLbl"
+                               Text="—"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="FormulaLbl"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="EmptyLbl"
+                               Text="{Binding [Area_Empty]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="ErrorLbl"
+                               IsVisible="False"
+                               FontSize="12"
+                               LineBreakMode="WordWrap"
+                               TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Volumen (solo para figuras en 3D) -->
+                <Border x:Name="VolumeCard"
+                        IsVisible="False"
+                        Padding="12"
+                        BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 10">
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [Area_VolumeTitle]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="VolumeResultLbl"
+                               Text="—"
+                               FontSize="28"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label x:Name="VolumeFormulaLbl"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Dibujo de guía con las letras de cada medida -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="8">
+                        <Label Text="{Binding [Area_DiagramTitle]}"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <GraphicsView x:Name="DiagramView"
+                                      HeightRequest="240"
+                                      HorizontalOptions="Fill" />
+                        <Label Text="{Binding [Area_DiagramHint]}"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

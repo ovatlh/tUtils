@@ -1,0 +1,456 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.MainPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <Label Text="{Binding [Tools_Heading]}"
+                   FontSize="24"
+                   FontAttributes="Bold" />
+
+            <!-- Cuadrícula de 2 columnas con las herramientas.
+                 FlexLayout con Wrap y Basis del 48%: cada fila admite dos botones y
+                 los demás se ordenan según su orden de definición en el XAML. -->
+            <FlexLayout Wrap="Wrap"
+                        JustifyContent="SpaceBetween"
+                        AlignItems="Start"
+                        AlignContent="Start">
+
+                <!-- Mensaje deslizante a pantalla completa (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Mensaje deslizante">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnScrollingMessageTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="message.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_ScrollingMessage]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Regla (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Regla">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRuleTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="ruler.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Rule]}"
+                               FontSize="15"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Brújula (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Brújula">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCompassTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="compass.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Compass]}"
+                               FontSize="15"
+                               FontAttributes="Bold" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Nivel (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Nivel">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnLevelTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="level.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Level]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Generador de códigos QR (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Generador de códigos QR">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnQrCodeTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="qrcode.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_QrCode]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Conversor de unidades (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Conversor de unidades">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnConverterTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="convert.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Converter]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de edades (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de edades">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAgeCalculatorTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="age.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_AgeCalculator]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de áreas (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de áreas">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAreaCalculatorTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="area.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Area]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de relaciones de aspecto (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de relaciones de aspecto">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAspectRatioTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="aspectratio.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_AspectRatio]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de regla de 3 simple (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de regla de 3 simple">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRuleOfThreeTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="ruleofthree.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_RuleOfThree]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Morse con flash / pantalla (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Morse">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMorseTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="morse.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Morse]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Conversor de morse a texto (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Morse a texto">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnMorseDecoderTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="morsedecode.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_MorseToText]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Luces de emergencia (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Luces de emergencia">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnEmergencyLightsTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="lights.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_EmergencyLights]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Estrobo con flash / pantalla (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Estrobo">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnStrobeTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="strobe.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Strobe]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Luces personalizadas de cuadrícula (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Luces personalizadas">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnCustomLightsTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="customlights.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_CustomLights]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Selector de números aleatorios (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Números aleatorios">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRandomNumberTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="random.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_RandomNumber]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Selector de equipos (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Selector de equipos">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnTeamPickerTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="team.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_TeamPicker]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+            </FlexLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

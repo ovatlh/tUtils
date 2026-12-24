@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.MorseDecoderPage"
+             Title="tUtils">
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20,24"
+                                 Spacing="20">
+
+                <Label Text="{Binding [Tool_MorseToText]}"
+                       FontSize="24"
+                       FontAttributes="Bold" />
+
+                <Label Text="{Binding [MorseDecode_Help]}"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <!-- Código morse a traducir -->
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding [MorseDecode_TextLabel]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <Border Padding="12,4"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="8">
+                            <Editor Grid.Column="0"
+                                    x:Name="MorseEditor"
+                                    Placeholder="{Binding [MorseDecode_Placeholder]}"
+                                    AutoSize="TextChanges"
+                                    TextChanged="OnMorseChanged" />
+                            <Button Grid.Column="1"
+                                    Text="{Binding [MorseDecode_Clear]}"
+                                    Clicked="OnClearClicked"
+                                    Padding="12,0"
+                                    HeightRequest="40"
+                                    VerticalOptions="Center"
+                                    FontSize="13"
+                                    FontAttributes="Bold"
+                                    SemanticProperties.Description="Limpiar código morse" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Texto resultante -->
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding [MorseDecode_Result]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <Border Padding="12"
+                            BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Label x:Name="ResultLbl"
+                               Text="—"
+                               FontSize="16"
+                               LineBreakMode="WordWrap" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Botones rápidos para transcribir morse sin mirar la pantalla -->
+                <Grid ColumnDefinitions="*,*"
+                      RowDefinitions="Auto,Auto,Auto"
+                      ColumnSpacing="12"
+                      RowSpacing="12">
+                    <Button Grid.Row="0"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="2"
+                            Text="{Binding [MorseDecode_Space]}"
+                            CommandParameter=" "
+                            Clicked="OnAddTokenClicked"
+                            HeightRequest="150"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            SemanticProperties.Description="Agregar espacio" />
+
+                    <Button Grid.Row="1"
+                            Grid.Column="0"
+                            Text="{Binding [MorseDecode_Short]}"
+                            CommandParameter="."
+                            Clicked="OnAddTokenClicked"
+                            HeightRequest="200"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            SemanticProperties.Description="Pulsación corta" />
+
+                    <Button Grid.Row="1"
+                            Grid.Column="1"
+                            Text="{Binding [MorseDecode_Long]}"
+                            CommandParameter="-"
+                            Clicked="OnAddTokenClicked"
+                            HeightRequest="200"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            SemanticProperties.Description="Pulsación larga" />
+
+                    <Button Grid.Row="2"
+                            Grid.Column="0"
+                            Grid.ColumnSpan="2"
+                            Text="{Binding [MorseDecode_Delete]}"
+                            Clicked="OnDeleteLastClicked"
+                            HeightRequest="150"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            SemanticProperties.Description="Borrar último carácter" />
+                </Grid>
+            </VerticalStackLayout>
+        </ScrollView>
+    </Grid>
+
+</ContentPage>

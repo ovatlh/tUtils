@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.CustomLightsPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20,24"
+                                 Spacing="20">
+
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{Binding [Tool_CustomLights]}"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           LineBreakMode="WordWrap" />
+                    <Label Text="{Binding [CustomLights_Help]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                </VerticalStackLayout>
+
+                <!-- Velocidad: duración base de cada paso en milisegundos -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="6">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="8">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [CustomLights_Speed]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   VerticalOptions="Center" />
+
+                            <HorizontalStackLayout Grid.Column="1"
+                                                   Spacing="4"
+                                                   VerticalOptions="Center">
+                                <Border Padding="4,0"
+                                        BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 8">
+                                    <Entry x:Name="SpeedEntry"
+                                           WidthRequest="76"
+                                           MinimumHeightRequest="36"
+                                           HeightRequest="36"
+                                           FontSize="13"
+                                           FontAttributes="Bold"
+                                           HorizontalTextAlignment="End"
+                                           Keyboard="Numeric"
+                                           ReturnType="Done"
+                                           TextChanged="OnSpeedEntryTextChanged"
+                                           Completed="OnSpeedEntryCompleted"
+                                           Unfocused="OnSpeedEntryUnfocused" />
+                                </Border>
+                                <Label Text="{Binding [CustomLights_SpeedUnit]}"
+                                       FontSize="13"
+                                       FontAttributes="Bold"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </Grid>
+
+                        <Slider x:Name="SpeedSlider"
+                                Minimum="50"
+                                Maximum="600"
+                                ValueChanged="OnSpeedChanged" />
+
+                        <Label x:Name="SpeedErrorLbl"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}"
+                               LineBreakMode="WordWrap"
+                               IsVisible="False" />
+
+                        <Grid ColumnDefinitions="*,*">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [CustomLights_Slow]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="Start" />
+                            <Label Grid.Column="1"
+                                   Text="{Binding [CustomLights_Fast]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="End" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Luces predefinidas (incluye el semáforo) -->
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{Binding [CustomLights_ListTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <VerticalStackLayout x:Name="LightsList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+
+                <!-- Crear una luz personalizada -->
+                <Button x:Name="AddCustomBtn"
+                        Text="{Binding [CustomLights_AddCustom]}"
+                        Clicked="OnAddCustomClicked" />
+
+                <!-- Luces creadas por el usuario (guardadas en la base local) -->
+                <VerticalStackLayout x:Name="CustomSection"
+                                     Spacing="10"
+                                     IsVisible="False">
+                    <Label Text="{Binding [CustomLights_CustomTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <VerticalStackLayout x:Name="CustomLightsList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Vista previa a pantalla completa: la cuadrícula ocupa toda la pantalla
+             y cada celda cambia al color indicado por el paso de la secuencia.
+             Un doble toque sale de la vista previa. -->
+        <Grid x:Name="PreviewOverlay"
+              IsVisible="False"
+              BackgroundColor="Black">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnOverlayTapped"
+                                      NumberOfTapsRequired="2" />
+            </Grid.GestureRecognizers>
+
+            <Grid x:Name="PreviewGrid"
+                  BackgroundColor="Black"
+                  InputTransparent="True" />
+
+            <Border Padding="12,6"
+                    Margin="16,0,16,24"
+                    HorizontalOptions="Center"
+                    VerticalOptions="End"
+                    BackgroundColor="#99000000"
+                    StrokeThickness="0"
+                    StrokeShape="RoundRectangle 16"
+                    InputTransparent="True">
+                <Label x:Name="PreviewHintLbl"
+                       Text="{Binding [CustomLights_TapToExit]}"
+                       FontSize="12"
+                       TextColor="#FFFFFF"
+                       HorizontalTextAlignment="Center" />
+            </Border>
+        </Grid>
+    </Grid>
+
+</ContentPage>

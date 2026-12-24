@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.SettingsPage"
+             Title="tUtils">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="26">
+
+            <Label Text="{Binding [Settings_Heading]}"
+                   FontSize="24"
+                   FontAttributes="Bold" />
+
+            <!-- Apariencia -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_Appearance]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Label Text="{Binding [Settings_Theme]}"
+                       FontSize="16" />
+
+                <Grid ColumnDefinitions="*,*,*"
+                      ColumnSpacing="10">
+                    <Button x:Name="DayBtn"
+                            Grid.Column="0"
+                            Text="{Binding [Theme_Day]}"
+                            Clicked="OnDayClicked" />
+                    <Button x:Name="NightBtn"
+                            Grid.Column="1"
+                            Text="{Binding [Theme_Night]}"
+                            Clicked="OnNightClicked" />
+                    <Button x:Name="OledBtn"
+                            Grid.Column="2"
+                            Text="{Binding [Theme_Oled]}"
+                            Clicked="OnOledClicked" />
+                </Grid>
+            </VerticalStackLayout>
+
+            <!-- Idioma -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_Language]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <FlexLayout x:Name="LanguageFlex"
+                            Wrap="Wrap"
+                            AlignItems="Start" />
+            </VerticalStackLayout>
+
+            <!-- Datos y copia de seguridad -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_DataSection]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="{Binding [Settings_DataHelp]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+
+                        <Border Padding="10"
+                                BackgroundColor="{AppThemeBinding Light=#FFF8E1, Dark=#332B12}"
+                                Stroke="{AppThemeBinding Light=#F0C36D, Dark=#6B5724}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 8">
+                            <Label Text="{Binding [Settings_ExportDisclaimer]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#7A4F01, Dark=#FFD98A}"
+                                   LineBreakMode="WordWrap" />
+                        </Border>
+
+                        <Button x:Name="ExportBtn"
+                                Text="{Binding [Settings_ExportBtn]}"
+                                Clicked="OnExportClicked" />
+
+                        <BoxView HeightRequest="1"
+                                 Color="{AppThemeBinding Light=#E2E2E2, Dark=#383838}" />
+
+                        <Label Text="{Binding [Settings_ImportHelp]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+
+                        <Button x:Name="ImportBtn"
+                                Text="{Binding [Settings_ImportBtn]}"
+                                Clicked="OnImportClicked" />
+
+                        <Border Padding="10"
+                                BackgroundColor="{AppThemeBinding Light=#FDECEA, Dark=#3A1F1C}"
+                                Stroke="{AppThemeBinding Light=#E6A29B, Dark=#7A3B34}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 8">
+                            <Label Text="{Binding [Settings_ImportWarning]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#8C1D18, Dark=#F2B8B5}"
+                                   LineBreakMode="WordWrap" />
+                        </Border>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Acerca de -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_AboutSection]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="tUtils"
+                               FontSize="18"
+                               FontAttributes="Bold" />
+
+                        <Label Text="{Binding [Settings_AboutDescription]}"
+                               FontSize="13"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+
+                        <Label Text="{Binding [Settings_AboutFeatures]}"
+                               FontSize="13"
+                               FontAttributes="Bold"
+                               Margin="0,4,0,0" />
+
+                        <Label Text="{Binding [Settings_AboutFeatureTools]}"
+                               FontSize="13"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [Settings_AboutFeatureConverters]}"
+                               FontSize="13"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [Settings_AboutFeatureLights]}"
+                               FontSize="13"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [Settings_AboutFeatureUtilities]}"
+                               FontSize="13"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Creador -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_AboutCreator]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="@ovatlh"
+                               FontSize="16"
+                               FontAttributes="Bold" />
+
+                        <BoxView HeightRequest="1"
+                                 Color="{AppThemeBinding Light=#E2E2E2, Dark=#383838}" />
+
+                        <VerticalStackLayout Spacing="2">
+                            <Label Text="{Binding [Settings_AboutWebsite]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                            <Label Text="https://ovatlh.github.io/"
+                                   FontSize="14"
+                                   TextDecorations="Underline"
+                                   TextColor="{AppThemeBinding Light=#1A5FB4, Dark=#8AB4F8}"
+                                   SemanticProperties.Description="Página web de ovatlh">
+                                <Label.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnWebsiteTapped" />
+                                </Label.GestureRecognizers>
+                            </Label>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Spacing="2">
+                            <Label Text="{Binding [Settings_AboutRepository]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                            <Label Text="https://github.com/ovatlh/tUtils"
+                                   FontSize="14"
+                                   TextDecorations="Underline"
+                                   TextColor="{AppThemeBinding Light=#1A5FB4, Dark=#8AB4F8}"
+                                   SemanticProperties.Description="Repositorio de tUtils">
+                                <Label.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnRepositoryTapped" />
+                                </Label.GestureRecognizers>
+                            </Label>
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+            </VerticalStackLayout>
+
+            <!-- Descargo de responsabilidad -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Settings_DisclaimerHeading]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <Label Text="{Binding [Settings_AiDisclaimer]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                </Border>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

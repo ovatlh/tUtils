@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.CustomLightEditorPage"
+             Title="tUtils">
+
+    <Grid RowDefinitions="*,Auto">
+
+        <ScrollView x:Name="EditorScroll"
+                    Grid.Row="0">
+            <VerticalStackLayout Padding="20,20,20,24"
+                                 Spacing="18">
+
+                <!-- Vista previa de la secuencia, al inicio de la pantalla -->
+                <Border Padding="12"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="8">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="{Binding [Editor_Preview]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   VerticalOptions="Center" />
+                            <Label x:Name="PreviewInfoLbl"
+                                   Grid.Column="1"
+                                   FontSize="11"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   VerticalOptions="Center" />
+                        </Grid>
+
+                        <Border Padding="0"
+                                HeightRequest="180"
+                                BackgroundColor="Black"
+                                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 10">
+                            <Grid RowDefinitions="*,*">
+                                <BoxView x:Name="PreviewTop"
+                                         Grid.Row="0"
+                                         Color="#FF2D2D" />
+                                <BoxView x:Name="PreviewBottom"
+                                         Grid.Row="1"
+                                         Color="#1E6BFF" />
+                            </Grid>
+                        </Border>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Agregar un paso nuevo (debajo de la vista previa) -->
+                <Button x:Name="AddStepBtn"
+                        Text="{Binding [Editor_AddStep]}"
+                        Clicked="OnAddStepClicked" />
+
+                <!-- Pasos de la secuencia -->
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding [Editor_StepsTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <Label Text="{Binding [Editor_ReorderHint]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+
+                    <Label x:Name="EmptyStepsLbl"
+                           Text="{Binding [Editor_EmptySteps]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap"
+                           IsVisible="False" />
+
+                    <VerticalStackLayout x:Name="StepsList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+
+                <!-- Nombre de la luz -->
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{Binding [Editor_NameLabel]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <Border Padding="12,4"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Entry x:Name="NameEntry"
+                               Placeholder="{Binding [Editor_NamePlaceholder]}"
+                               MaxLength="40"
+                               ReturnType="Done" />
+                    </Border>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Acciones -->
+        <Border Grid.Row="1"
+                Padding="20,12"
+                BackgroundColor="{DynamicResource FooterBackgroundColor}"
+                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                StrokeThickness="1"
+                StrokeShape="Rectangle">
+            <VerticalStackLayout Spacing="8">
+                <Button x:Name="SaveBtn"
+                        Text="{Binding [Editor_Save]}"
+                        Clicked="OnSaveClicked" />
+
+                <Button x:Name="DeleteBtn"
+                        Text="{Binding [Editor_DeleteLight]}"
+                        Clicked="OnDeleteLightClicked"
+                        IsVisible="False"
+                        BackgroundColor="Transparent"
+                        TextColor="#E5484D"
+                        BorderColor="#E5484D"
+                        BorderWidth="1" />
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>

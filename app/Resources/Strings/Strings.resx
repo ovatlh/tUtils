@@ -1,0 +1,1528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- Pantalla principal -->
+  <data name="Tools_Heading" xml:space="preserve">
+    <value>Herramientas</value>
+  </data>
+  <data name="Tool_Rule" xml:space="preserve">
+    <value>Regla</value>
+  </data>
+  <data name="Tool_Compass" xml:space="preserve">
+    <value>Brújula</value>
+  </data>
+  <data name="Tool_Level" xml:space="preserve">
+    <value>Nivel</value>
+  </data>
+  <data name="Tool_Converter" xml:space="preserve">
+    <value>Conversor de unidades</value>
+  </data>
+  <data name="Tool_Area" xml:space="preserve">
+    <value>Calculadora de áreas</value>
+  </data>
+  <data name="Tool_Morse" xml:space="preserve">
+    <value>Morse</value>
+  </data>
+  <data name="Tool_MorseToText" xml:space="preserve">
+    <value>Morse a texto</value>
+  </data>
+  <data name="Tool_EmergencyLights" xml:space="preserve">
+    <value>Luces de emergencia</value>
+  </data>
+  <data name="Tool_AgeCalculator" xml:space="preserve">
+    <value>Calculadora de edades</value>
+  </data>
+  <data name="Tool_Strobe" xml:space="preserve">
+    <value>Estrobo</value>
+  </data>
+  <data name="Tool_CustomLights" xml:space="preserve">
+    <value>Luces personalizadas</value>
+  </data>
+  <data name="Tool_RandomNumber" xml:space="preserve">
+    <value>Números aleatorios</value>
+  </data>
+  <data name="Tool_TeamPicker" xml:space="preserve">
+    <value>Selector de equipos</value>
+  </data>
+  <data name="Tool_AspectRatio" xml:space="preserve">
+    <value>Calculadora de relaciones de aspecto</value>
+  </data>
+  <data name="Tool_RuleOfThree" xml:space="preserve">
+    <value>Calculadora de regla de 3 simple</value>
+  </data>
+  <data name="Tool_QrCode" xml:space="preserve">
+    <value>Generador de códigos QR</value>
+  </data>
+
+  <!-- Opciones -->
+  <data name="Settings_Heading" xml:space="preserve">
+    <value>Opciones</value>
+  </data>
+  <data name="Settings_Appearance" xml:space="preserve">
+    <value>Apariencia</value>
+  </data>
+  <data name="Settings_Theme" xml:space="preserve">
+    <value>Tema de la aplicación</value>
+  </data>
+  <data name="Theme_Day" xml:space="preserve">
+    <value>Día</value>
+  </data>
+  <data name="Theme_Night" xml:space="preserve">
+    <value>Noche</value>
+  </data>
+  <data name="Theme_Oled" xml:space="preserve">
+    <value>OLED</value>
+  </data>
+  <data name="Settings_Language" xml:space="preserve">
+    <value>Idioma de la aplicación</value>
+  </data>
+  <data name="Settings_DataSection" xml:space="preserve">
+    <value>Datos y copia de seguridad</value>
+  </data>
+  <data name="Settings_DataHelp" xml:space="preserve">
+    <value>Exporta una copia de la base de datos local para respaldar tus configuraciones y datos, o importa una copia existente para restaurarlos.</value>
+  </data>
+  <data name="Settings_ExportDisclaimer" xml:space="preserve">
+    <value>Eres el único responsable del archivo de base de datos que exportes y del lugar donde lo guardes. Puede contener tus configuraciones y datos personales; guárdalo en un lugar seguro y no lo compartas con personas de poca confianza.</value>
+  </data>
+  <data name="Settings_ExportBtn" xml:space="preserve">
+    <value>Exportar base de datos</value>
+  </data>
+  <data name="Settings_ImportHelp" xml:space="preserve">
+    <value>Importa un archivo de base de datos exportado previamente para reemplazar los datos actuales.</value>
+  </data>
+  <data name="Settings_ImportBtn" xml:space="preserve">
+    <value>Importar base de datos</value>
+  </data>
+  <data name="Settings_ImportWarning" xml:space="preserve">
+    <value>Al importar, se sobrescribe la base de datos local y esta acción no se puede deshacer.</value>
+  </data>
+  <data name="Settings_ExportSuccessTitle" xml:space="preserve">
+    <value>Copia exportada</value>
+  </data>
+  <data name="Settings_ExportSuccess" xml:space="preserve">
+    <value>La base de datos se exportó correctamente en la ubicación que elegiste.</value>
+  </data>
+  <data name="Settings_ExportErrorTitle" xml:space="preserve">
+    <value>No se pudo exportar</value>
+  </data>
+  <data name="Settings_ExportError" xml:space="preserve">
+    <value>No se pudo guardar el archivo de base de datos. Inténtalo de nuevo.</value>
+  </data>
+  <data name="Settings_ImportPickerTitle" xml:space="preserve">
+    <value>Elige el archivo de base de datos</value>
+  </data>
+  <data name="Settings_ImportConfirmTitle" xml:space="preserve">
+    <value>¿Importar base de datos?</value>
+  </data>
+  <data name="Settings_ImportConfirmMessage" xml:space="preserve">
+    <value>Al importar este archivo se sobrescribirá la base de datos local de la aplicación y esta acción no se puede deshacer. ¿Deseas continuar?</value>
+  </data>
+  <data name="Settings_ImportConfirmAccept" xml:space="preserve">
+    <value>Importar y sobrescribir</value>
+  </data>
+  <data name="Settings_ImportInvalidTitle" xml:space="preserve">
+    <value>Archivo no válido</value>
+  </data>
+  <data name="Settings_ImportInvalid" xml:space="preserve">
+    <value>El archivo seleccionado no es una base de datos válida de tUtils.</value>
+  </data>
+  <data name="Settings_ImportErrorTitle" xml:space="preserve">
+    <value>No se pudo importar</value>
+  </data>
+  <data name="Settings_ImportError" xml:space="preserve">
+    <value>Ocurrió un error al importar la base de datos.</value>
+  </data>
+  <data name="Settings_ImportSuccessTitle" xml:space="preserve">
+    <value>Base de datos importada</value>
+  </data>
+  <data name="Settings_ImportSuccess" xml:space="preserve">
+    <value>La base de datos local se reemplazó correctamente. Las configuraciones importadas ya están activas.</value>
+  </data>
+  <data name="Settings_AboutSection" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Settings_AboutDescription" xml:space="preserve">
+    <value>tUtils es un conjunto de herramientas que puedes llevar en tu bolsillo: utilidades prácticas para el día a día reunidas en una sola aplicación.</value>
+  </data>
+  <data name="Settings_AboutFeatures" xml:space="preserve">
+    <value>Funcionalidades</value>
+  </data>
+  <data name="Settings_AboutFeatureTools" xml:space="preserve">
+    <value>• Regla, brújula y nivel</value>
+  </data>
+  <data name="Settings_AboutFeatureConverters" xml:space="preserve">
+    <value>• Conversor de unidades y calculadora de áreas</value>
+  </data>
+  <data name="Settings_AboutFeatureLights" xml:space="preserve">
+    <value>• Morse a texto, luces de emergencia, estrobo y luces personalizadas</value>
+  </data>
+  <data name="Settings_AboutFeatureUtilities" xml:space="preserve">
+    <value>• Calculadora de edades, números aleatorios, selector de equipos, relaciones de aspecto, regla de 3 simple y generador de códigos QR</value>
+  </data>
+  <data name="Settings_AboutCreator" xml:space="preserve">
+    <value>Creador</value>
+  </data>
+  <data name="Settings_AboutWebsite" xml:space="preserve">
+    <value>Página web</value>
+  </data>
+  <data name="Settings_AboutRepository" xml:space="preserve">
+    <value>Repositorio</value>
+  </data>
+  <data name="Settings_DisclaimerHeading" xml:space="preserve">
+    <value>Descargo de responsabilidad</value>
+  </data>
+  <data name="Settings_AiDisclaimer" xml:space="preserve">
+    <value>Durante el desarrollo de esta aplicación se utilizó inteligencia artificial como herramienta de apoyo.</value>
+  </data>
+
+  <!-- Regla -->
+  <data name="Unit_Cm" xml:space="preserve">
+    <value>cm</value>
+  </data>
+  <data name="Unit_In" xml:space="preserve">
+    <value>in</value>
+  </data>
+  <data name="Rule_Calibrate" xml:space="preserve">
+    <value>Calibrar</value>
+  </data>
+  <data name="Rule_CalibrationTitle" xml:space="preserve">
+    <value>Calibración de la regla</value>
+  </data>
+  <data name="Rule_CalibrationHelp" xml:space="preserve">
+    <value>Coloca una regla física a lo largo del lado izquierdo de la pantalla, con su marca 0 en el borde superior. Ajusta la escala hasta que la línea de referencia coincida con la marca de la regla real. Si la línea de referencia se sale de la pantalla, elige una referencia menor.</value>
+  </data>
+  <data name="Rule_Reference" xml:space="preserve">
+    <value>Referencia</value>
+  </data>
+  <data name="Rule_Scale" xml:space="preserve">
+    <value>Escala</value>
+  </data>
+  <data name="Rule_ScreenLength" xml:space="preserve">
+    <value>Largo de la pantalla</value>
+  </data>
+  <data name="Rule_Save" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Rule_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Rule_Reset" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Rule_Saved" xml:space="preserve">
+    <value>Calibración guardada</value>
+  </data>
+  <data name="Rule_TapHint" xml:space="preserve">
+    <value>Toca la regla o escribe un número para colocar las guías</value>
+  </data>
+  <data name="Rule_LockGuides" xml:space="preserve">
+    <value>Bloquear guías</value>
+  </data>
+  <data name="Rule_UnlockGuides" xml:space="preserve">
+    <value>Desbloquear guías</value>
+  </data>
+  <data name="Rule_Vertical" xml:space="preserve">
+    <value>Vertical</value>
+  </data>
+  <data name="Rule_Horizontal" xml:space="preserve">
+    <value>Horizontal</value>
+  </data>
+
+  <!-- Morse con flash / pantalla -->
+  <data name="Morse_TextLabel" xml:space="preserve">
+    <value>Mensaje</value>
+  </data>
+  <data name="Morse_Placeholder" xml:space="preserve">
+    <value>Escribe el texto que quieres transmitir</value>
+  </data>
+  <data name="Morse_Preview" xml:space="preserve">
+    <value>Código morse</value>
+  </data>
+  <data name="Morse_UseFlash" xml:space="preserve">
+    <value>Usar flash</value>
+  </data>
+  <data name="Morse_ModeHelp" xml:space="preserve">
+    <value>Desactivado: transmite con la pantalla. Activado: transmite con el flash del dispositivo.</value>
+  </data>
+  <data name="Morse_ScreenColor" xml:space="preserve">
+    <value>Color de la pantalla</value>
+  </data>
+  <data name="Morse_CustomColor" xml:space="preserve">
+    <value>Color personalizado</value>
+  </data>
+  <data name="Morse_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Morse_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Morse_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Morse_Transmit" xml:space="preserve">
+    <value>Transmitir</value>
+  </data>
+  <data name="Morse_Stop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="Morse_TapToStop" xml:space="preserve">
+    <value>Toca dos veces la pantalla para detener</value>
+  </data>
+  <data name="Morse_FlashUnavailable" xml:space="preserve">
+    <value>Este dispositivo no tiene flash disponible; se usará la pantalla.</value>
+  </data>
+  <data name="Morse_FlashError" xml:space="preserve">
+    <value>No se pudo encender el flash. Se usará la pantalla.</value>
+  </data>
+  <data name="Morse_Empty" xml:space="preserve">
+    <value>Escribe un texto para transmitir.</value>
+  </data>
+
+  <!-- Traductor de morse a texto -->
+  <data name="MorseDecode_Help" xml:space="preserve">
+    <value>Separa las letras con espacios y las palabras con /.</value>
+  </data>
+  <data name="MorseDecode_TextLabel" xml:space="preserve">
+    <value>Código morse</value>
+  </data>
+  <data name="MorseDecode_Placeholder" xml:space="preserve">
+    <value>Escribe el código morse, por ejemplo: .... --- .-.. .-</value>
+  </data>
+  <data name="MorseDecode_Result" xml:space="preserve">
+    <value>Texto</value>
+  </data>
+  <data name="MorseDecode_Space" xml:space="preserve">
+    <value>Espacio</value>
+  </data>
+  <data name="MorseDecode_Short" xml:space="preserve">
+    <value>Corta</value>
+  </data>
+  <data name="MorseDecode_Long" xml:space="preserve">
+    <value>Larga</value>
+  </data>
+  <data name="MorseDecode_Delete" xml:space="preserve">
+    <value>Borrar</value>
+  </data>
+  <data name="MorseDecode_Clear" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmTitle" xml:space="preserve">
+    <value>¿Limpiar código morse?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmMessage" xml:space="preserve">
+    <value>Se borrará todo el contenido del código morse. ¿Deseas continuar?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmAccept" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+
+  <!-- Luces de emergencia -->
+  <data name="Lights_Help" xml:space="preserve">
+    <value>Elige un tipo de luz para verla a pantalla completa.</value>
+  </data>
+  <data name="Lights_ListTitle" xml:space="preserve">
+    <value>Tipos de luz</value>
+  </data>
+  <data name="Lights_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Lights_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Lights_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Lights_TapToExit" xml:space="preserve">
+    <value>Toca dos veces o presiona atrás para salir</value>
+  </data>
+  <data name="Lights_Police" xml:space="preserve">
+    <value>Policía</value>
+  </data>
+  <data name="Lights_Police_Desc" xml:space="preserve">
+    <value>Rojo y azul alternantes</value>
+  </data>
+  <data name="Lights_Ambulance" xml:space="preserve">
+    <value>Ambulancia</value>
+  </data>
+  <data name="Lights_Ambulance_Desc" xml:space="preserve">
+    <value>Rojo y blanco alternantes</value>
+  </data>
+  <data name="Lights_FireTruck" xml:space="preserve">
+    <value>Camión de bomberos</value>
+  </data>
+  <data name="Lights_FireTruck_Desc" xml:space="preserve">
+    <value>Rojo con destellos blancos</value>
+  </data>
+  <data name="Lights_Warning" xml:space="preserve">
+    <value>Advertencia</value>
+  </data>
+  <data name="Lights_Warning_Desc" xml:space="preserve">
+    <value>Ámbar alternante</value>
+  </data>
+  <data name="Lights_AddCustom" xml:space="preserve">
+    <value>Agregar luz personalizada</value>
+  </data>
+  <data name="Lights_CustomTitle" xml:space="preserve">
+    <value>Mis luces</value>
+  </data>
+  <data name="Lights_StepsCount" xml:space="preserve">
+    <value>Pasos: {0}</value>
+  </data>
+  <data name="Common_Edit" xml:space="preserve">
+    <value>Editar</value>
+  </data>
+  <data name="Common_Clone" xml:space="preserve">
+    <value>Clonar</value>
+  </data>
+  <data name="Common_Delete" xml:space="preserve">
+    <value>Eliminar</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancelar</value>
+  </data>
+  <data name="Common_Accept" xml:space="preserve">
+    <value>Aceptar</value>
+  </data>
+
+  <!-- Editor de luces personalizadas -->
+  <data name="Editor_Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="Editor_PreviewInfo" xml:space="preserve">
+    <value>Base: {0} ms</value>
+  </data>
+  <data name="Editor_NameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Editor_NamePlaceholder" xml:space="preserve">
+    <value>Nombre de la luz</value>
+  </data>
+  <data name="Editor_AddStep" xml:space="preserve">
+    <value>Agregar paso</value>
+  </data>
+  <data name="Editor_StepsTitle" xml:space="preserve">
+    <value>Pasos de la secuencia</value>
+  </data>
+  <data name="Editor_ReorderHint" xml:space="preserve">
+    <value>Mantén presionado ≡ en un paso y arrástralo para cambiar el orden.</value>
+  </data>
+  <data name="Editor_EmptySteps" xml:space="preserve">
+    <value>Aún no hay pasos. Agrega uno para empezar.</value>
+  </data>
+  <data name="Editor_StepNumber" xml:space="preserve">
+    <value>Paso {0}</value>
+  </data>
+  <data name="Editor_Top" xml:space="preserve">
+    <value>Arriba</value>
+  </data>
+  <data name="Editor_Bottom" xml:space="preserve">
+    <value>Abajo</value>
+  </data>
+  <data name="Editor_Duration" xml:space="preserve">
+    <value>Duración</value>
+  </data>
+  <data name="Editor_Swap" xml:space="preserve">
+    <value>Intercambiar</value>
+  </data>
+  <data name="Editor_Save" xml:space="preserve">
+    <value>Guardar luz</value>
+  </data>
+  <data name="Editor_DeleteLight" xml:space="preserve">
+    <value>Eliminar luz</value>
+  </data>
+  <data name="Editor_DeleteStepTitle" xml:space="preserve">
+    <value>Eliminar paso</value>
+  </data>
+  <data name="Editor_DeleteStepMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el paso {0}?</value>
+  </data>
+  <data name="Editor_NameRequiredTitle" xml:space="preserve">
+    <value>Falta el nombre</value>
+  </data>
+  <data name="Editor_NameRequired" xml:space="preserve">
+    <value>Escribe un nombre para la luz.</value>
+  </data>
+  <data name="Editor_StepsRequiredTitle" xml:space="preserve">
+    <value>Faltan pasos</value>
+  </data>
+  <data name="Editor_StepsRequired" xml:space="preserve">
+    <value>Agrega al menos un paso a la secuencia.</value>
+  </data>
+  <data name="Editor_DeleteLightTitle" xml:space="preserve">
+    <value>Eliminar luz</value>
+  </data>
+  <data name="Editor_DeleteLightMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar esta luz personalizada?</value>
+  </data>
+
+  <!-- Selector de color -->
+  <data name="Picker_TopColor" xml:space="preserve">
+    <value>Color de arriba</value>
+  </data>
+  <data name="Picker_BottomColor" xml:space="preserve">
+    <value>Color de abajo</value>
+  </data>
+  <data name="Picker_Title" xml:space="preserve">
+    <value>Elegir color</value>
+  </data>
+
+  <!-- Brújula -->
+  <data name="Compass_Help" xml:space="preserve">
+    <value>La flecha roja apunta siempre al norte magnético.</value>
+  </data>
+  <data name="Compass_HeadingLabel" xml:space="preserve">
+    <value>Rumbo</value>
+  </data>
+  <data name="Compass_UnavailableTitle" xml:space="preserve">
+    <value>Brújula no disponible</value>
+  </data>
+  <data name="Compass_Unavailable" xml:space="preserve">
+    <value>Este dispositivo no cuenta con los sensores necesarios (magnetómetro y acelerómetro) para calcular el norte.</value>
+  </data>
+  <data name="Compass_StartErrorTitle" xml:space="preserve">
+    <value>No se pudo iniciar la brújula</value>
+  </data>
+  <data name="Compass_StartError" xml:space="preserve">
+    <value>Ocurrió un problema al activar los sensores de la brújula.</value>
+  </data>
+  <data name="Compass_CardinalN" xml:space="preserve">
+    <value>N</value>
+  </data>
+  <data name="Compass_CardinalE" xml:space="preserve">
+    <value>E</value>
+  </data>
+  <data name="Compass_CardinalS" xml:space="preserve">
+    <value>S</value>
+  </data>
+  <data name="Compass_CardinalW" xml:space="preserve">
+    <value>O</value>
+  </data>
+
+  <!-- Nivel -->
+  <data name="Level_Help" xml:space="preserve">
+    <value>Usa el teléfono como nivel: apoya la parte trasera o el lado izquierdo sobre la superficie para medir su inclinación.</value>
+  </data>
+  <data name="Level_ModeTitle" xml:space="preserve">
+    <value>Modo de uso</value>
+  </data>
+  <data name="Level_ModeBack" xml:space="preserve">
+    <value>Parte trasera</value>
+  </data>
+  <data name="Level_ModeSide" xml:space="preserve">
+    <value>Lado izquierdo</value>
+  </data>
+  <data name="Level_ModeHintBack" xml:space="preserve">
+    <value>Apoya la parte trasera del teléfono sobre la superficie.</value>
+  </data>
+  <data name="Level_ModeHintSide" xml:space="preserve">
+    <value>Apoya el lado izquierdo del teléfono sobre la superficie.</value>
+  </data>
+  <data name="Level_AngleLabel" xml:space="preserve">
+    <value>Inclinación</value>
+  </data>
+  <data name="Level_AxisX" xml:space="preserve">
+    <value>Eje X</value>
+  </data>
+  <data name="Level_AxisY" xml:space="preserve">
+    <value>Eje Y</value>
+  </data>
+  <data name="Level_Waiting" xml:space="preserve">
+    <value>Esperando lectura…</value>
+  </data>
+  <data name="Level_StatusLevel" xml:space="preserve">
+    <value>Nivelado</value>
+  </data>
+  <data name="Level_StatusNotLevel" xml:space="preserve">
+    <value>Fuera de nivel</value>
+  </data>
+  <data name="Level_TargetSummary" xml:space="preserve">
+    <value>Objetivo: {0} · Diferencia: {1}</value>
+  </data>
+  <data name="Level_SettingsTitle" xml:space="preserve">
+    <value>Ajustes del nivel</value>
+  </data>
+  <data name="Level_TargetLabel" xml:space="preserve">
+    <value>Ángulo objetivo (°)</value>
+  </data>
+  <data name="Level_CalibrationLabel" xml:space="preserve">
+    <value>Calibración (°)</value>
+  </data>
+  <data name="Level_CalibrationHelp" xml:space="preserve">
+    <value>Ajusta la calibración en grados si la lectura no es exacta. Restablecer vuelve a 0°.</value>
+  </data>
+  <data name="Level_CalibrateZeroBtn" xml:space="preserve">
+    <value>Calibrar a 0°</value>
+  </data>
+  <data name="Level_ResetCalibrationBtn" xml:space="preserve">
+    <value>Restablecer</value>
+  </data>
+  <data name="Level_InvalidTarget" xml:space="preserve">
+    <value>Ingresa un ángulo objetivo entre 0° y 90°.</value>
+  </data>
+  <data name="Level_InvalidCalibration" xml:space="preserve">
+    <value>Ingresa una calibración entre -90° y 90°.</value>
+  </data>
+  <data name="Level_UnavailableTitle" xml:space="preserve">
+    <value>Nivel no disponible</value>
+  </data>
+  <data name="Level_Unavailable" xml:space="preserve">
+    <value>Este dispositivo no cuenta con un acelerómetro para calcular la inclinación.</value>
+  </data>
+  <data name="Level_StartErrorTitle" xml:space="preserve">
+    <value>No se pudo iniciar el nivel</value>
+  </data>
+  <data name="Level_StartError" xml:space="preserve">
+    <value>Ocurrió un problema al activar el acelerómetro.</value>
+  </data>
+
+  <!-- Mensaje deslizante -->
+  <data name="Tool_ScrollingMessage" xml:space="preserve">
+    <value>Mensaje deslizante</value>
+  </data>
+  <data name="Scrolling_Help" xml:space="preserve">
+    <value>Muestra un mensaje a pantalla completa que se desliza de un lado a otro para poder leerlo a distancia.</value>
+  </data>
+  <data name="Scrolling_MessageLabel" xml:space="preserve">
+    <value>Mensaje</value>
+  </data>
+  <data name="Scrolling_Placeholder" xml:space="preserve">
+    <value>Escribe el mensaje que quieres mostrar</value>
+  </data>
+  <data name="Scrolling_Font" xml:space="preserve">
+    <value>Fuente</value>
+  </data>
+  <data name="Scrolling_FontPixel" xml:space="preserve">
+    <value>Pixel</value>
+  </data>
+  <data name="Scrolling_FontConsolas" xml:space="preserve">
+    <value>Consolas</value>
+  </data>
+  <data name="Scrolling_FontSegoeUi" xml:space="preserve">
+    <value>Segoe UI</value>
+  </data>
+  <data name="Scrolling_FontLedBoard" xml:space="preserve">
+    <value>Panel LED</value>
+  </data>
+  <data name="Scrolling_Speed" xml:space="preserve">
+    <value>Velocidad de desplazamiento</value>
+  </data>
+  <data name="Scrolling_SpeedUnit" xml:space="preserve">
+    <value>px/s</value>
+  </data>
+  <data name="Scrolling_InvalidSpeed" xml:space="preserve">
+    <value>Escribe una velocidad mayor que 0.</value>
+  </data>
+  <data name="Scrolling_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Scrolling_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Scrolling_Colors" xml:space="preserve">
+    <value>Colores</value>
+  </data>
+  <data name="Scrolling_BackgroundColor" xml:space="preserve">
+    <value>Color de fondo</value>
+  </data>
+  <data name="Scrolling_TextColor" xml:space="preserve">
+    <value>Color del texto</value>
+  </data>
+  <data name="Scrolling_Direction" xml:space="preserve">
+    <value>Dirección del desplazamiento</value>
+  </data>
+  <data name="Scrolling_DirectionLeftToRight" xml:space="preserve">
+    <value>Izquierda a derecha</value>
+  </data>
+  <data name="Scrolling_DirectionRightToLeft" xml:space="preserve">
+    <value>Derecha a izquierda</value>
+  </data>
+  <data name="Scrolling_DirectionTopToBottom" xml:space="preserve">
+    <value>Arriba a abajo</value>
+  </data>
+  <data name="Scrolling_DirectionBottomToTop" xml:space="preserve">
+    <value>Abajo a arriba</value>
+  </data>
+  <data name="Scrolling_Start" xml:space="preserve">
+    <value>Iniciar transmisión</value>
+  </data>
+  <data name="Scrolling_TapToStop" xml:space="preserve">
+    <value>Toca dos veces la pantalla para detener</value>
+  </data>
+  <data name="Scrolling_Empty" xml:space="preserve">
+    <value>Escribe un mensaje para mostrar.</value>
+  </data>
+
+  <!-- Estrobo -->
+  <data name="Strobe_Help" xml:space="preserve">
+    <value>Elige un estrobo y ajusta la velocidad; puedes usar la pantalla o el flash del dispositivo.</value>
+  </data>
+  <data name="Strobe_UseFlash" xml:space="preserve">
+    <value>Usar flash</value>
+  </data>
+  <data name="Strobe_ModeHelp" xml:space="preserve">
+    <value>Desactivado: usa la pantalla. Activado: usa el flash del dispositivo.</value>
+  </data>
+  <data name="Strobe_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="Strobe_SpeedUnit" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Strobe_InvalidSpeed" xml:space="preserve">
+    <value>Escribe una velocidad mayor que 0.</value>
+  </data>
+  <data name="Strobe_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="Strobe_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="Strobe_FlashUnavailable" xml:space="preserve">
+    <value>Este dispositivo no tiene flash disponible; se usará la pantalla.</value>
+  </data>
+  <data name="Strobe_FlashError" xml:space="preserve">
+    <value>No se pudo encender el flash. Se usará la pantalla.</value>
+  </data>
+  <data name="Strobe_ListTitle" xml:space="preserve">
+    <value>Estrobos</value>
+  </data>
+  <data name="Strobe_AddCustom" xml:space="preserve">
+    <value>Agregar estrobo personalizado</value>
+  </data>
+  <data name="Strobe_CustomTitle" xml:space="preserve">
+    <value>Mis estrobos</value>
+  </data>
+  <data name="Strobe_StepsCount" xml:space="preserve">
+    <value>Pasos: {0}</value>
+  </data>
+  <data name="Strobe_Start" xml:space="preserve">
+    <value>Iniciar</value>
+  </data>
+  <data name="Strobe_Stop" xml:space="preserve">
+    <value>Detener</value>
+  </data>
+  <data name="Strobe_TapToStop" xml:space="preserve">
+    <value>Toca dos veces la pantalla para detener</value>
+  </data>
+  <data name="Strobe_PresetFlash" xml:space="preserve">
+    <value>Destello</value>
+  </data>
+  <data name="Strobe_PresetFlash_Desc" xml:space="preserve">
+    <value>Un destello breve cada segundo</value>
+  </data>
+  <data name="Strobe_PresetFast" xml:space="preserve">
+    <value>Estrobo rápido</value>
+  </data>
+  <data name="Strobe_PresetFast_Desc" xml:space="preserve">
+    <value>Destellos rápidos continuos</value>
+  </data>
+  <data name="Strobe_PresetDouble" xml:space="preserve">
+    <value>Doble destello</value>
+  </data>
+  <data name="Strobe_PresetDouble_Desc" xml:space="preserve">
+    <value>Dos destellos rápidos con una pausa</value>
+  </data>
+  <data name="Strobe_PresetPulse" xml:space="preserve">
+    <value>Pulso</value>
+  </data>
+  <data name="Strobe_PresetPulse_Desc" xml:space="preserve">
+    <value>Encendido y apagado suaves</value>
+  </data>
+
+  <!-- Editor de estrobos personalizados -->
+  <data name="StrobeEditor_Preview" xml:space="preserve">
+    <value>Vista previa</value>
+  </data>
+  <data name="StrobeEditor_PreviewCycle" xml:space="preserve">
+    <value>Ciclo: {0} ms</value>
+  </data>
+  <data name="StrobeEditor_NameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="StrobeEditor_NamePlaceholder" xml:space="preserve">
+    <value>Nombre del estrobo</value>
+  </data>
+  <data name="StrobeEditor_Color" xml:space="preserve">
+    <value>Color de la pantalla</value>
+  </data>
+  <data name="StrobeEditor_ColorHelp" xml:space="preserve">
+    <value>Solo se usa cuando el estrobo se muestra en la pantalla.</value>
+  </data>
+  <data name="StrobeEditor_AddStep" xml:space="preserve">
+    <value>Agregar paso</value>
+  </data>
+  <data name="StrobeEditor_StepsTitle" xml:space="preserve">
+    <value>Pasos de la secuencia</value>
+  </data>
+  <data name="StrobeEditor_ReorderHint" xml:space="preserve">
+    <value>Mantén presionado ≡ en un paso y arrástralo para cambiar el orden.</value>
+  </data>
+  <data name="StrobeEditor_EmptySteps" xml:space="preserve">
+    <value>Aún no hay pasos. Agrega uno para empezar.</value>
+  </data>
+  <data name="StrobeEditor_StepNumber" xml:space="preserve">
+    <value>Paso {0}</value>
+  </data>
+  <data name="StrobeEditor_State" xml:space="preserve">
+    <value>Estado</value>
+  </data>
+  <data name="StrobeEditor_On" xml:space="preserve">
+    <value>Encendido</value>
+  </data>
+  <data name="StrobeEditor_Off" xml:space="preserve">
+    <value>Apagado</value>
+  </data>
+  <data name="StrobeEditor_DurationMs" xml:space="preserve">
+    <value>Duración (ms)</value>
+  </data>
+  <data name="StrobeEditor_Save" xml:space="preserve">
+    <value>Guardar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobe" xml:space="preserve">
+    <value>Eliminar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepTitle" xml:space="preserve">
+    <value>Eliminar paso</value>
+  </data>
+  <data name="StrobeEditor_DeleteStepMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el paso {0}?</value>
+  </data>
+  <data name="StrobeEditor_NameRequiredTitle" xml:space="preserve">
+    <value>Falta el nombre</value>
+  </data>
+  <data name="StrobeEditor_NameRequired" xml:space="preserve">
+    <value>Escribe un nombre para el estrobo.</value>
+  </data>
+  <data name="StrobeEditor_StepsRequiredTitle" xml:space="preserve">
+    <value>Faltan pasos</value>
+  </data>
+  <data name="StrobeEditor_StepsRequired" xml:space="preserve">
+    <value>Agrega al menos un paso a la secuencia.</value>
+  </data>
+  <data name="StrobeEditor_InvalidDurationTitle" xml:space="preserve">
+    <value>Duración no válida</value>
+  </data>
+  <data name="StrobeEditor_InvalidDuration" xml:space="preserve">
+    <value>Cada paso debe tener una duración entre {0} y {1} ms.</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeTitle" xml:space="preserve">
+    <value>Eliminar estrobo</value>
+  </data>
+  <data name="StrobeEditor_DeleteStrobeMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar este estrobo personalizado?</value>
+  </data>
+
+  <!-- Luces personalizadas (cuadrícula) -->
+  <data name="CustomLights_Help" xml:space="preserve">
+    <value>Crea luces con una cuadrícula de colores y míralas a pantalla completa.</value>
+  </data>
+  <data name="CustomLights_ListTitle" xml:space="preserve">
+    <value>Luces predefinidas</value>
+  </data>
+  <data name="CustomLights_Speed" xml:space="preserve">
+    <value>Velocidad</value>
+  </data>
+  <data name="CustomLights_SpeedUnit" xml:space="preserve">
+    <value>ms</value>
+  </data>
+  <data name="CustomLights_InvalidSpeed" xml:space="preserve">
+    <value>Escribe una velocidad mayor que 0.</value>
+  </data>
+  <data name="CustomLights_Slow" xml:space="preserve">
+    <value>Lento</value>
+  </data>
+  <data name="CustomLights_Fast" xml:space="preserve">
+    <value>Rápido</value>
+  </data>
+  <data name="CustomLights_TapToExit" xml:space="preserve">
+    <value>Toca dos veces o presiona atrás para salir</value>
+  </data>
+  <data name="CustomLights_AddCustom" xml:space="preserve">
+    <value>Crear luz personalizada</value>
+  </data>
+  <data name="CustomLights_CustomTitle" xml:space="preserve">
+    <value>Mis luces personalizadas</value>
+  </data>
+  <data name="CustomLights_Info" xml:space="preserve">
+    <value>{0} × {1} · Pasos: {2}</value>
+  </data>
+  <data name="CustomLights_TrafficLight" xml:space="preserve">
+    <value>Semáforo</value>
+  </data>
+  <data name="CustomLights_TrafficLight_Desc" xml:space="preserve">
+    <value>Cuadrícula de 1 × 3 con rojo, ámbar y verde</value>
+  </data>
+
+  <!-- Editor de luces personalizadas de cuadrícula -->
+  <data name="GridEditor_GridSize" xml:space="preserve">
+    <value>Tamaño de la cuadrícula</value>
+  </data>
+  <data name="GridEditor_Columns" xml:space="preserve">
+    <value>Columnas</value>
+  </data>
+  <data name="GridEditor_Rows" xml:space="preserve">
+    <value>Filas</value>
+  </data>
+  <data name="GridEditor_Gap" xml:space="preserve">
+    <value>Separación entre celdas</value>
+  </data>
+  <data name="GridEditor_Cells" xml:space="preserve">
+    <value>Colores de las celdas</value>
+  </data>
+  <data name="GridEditor_CellLabel" xml:space="preserve">
+    <value>F{0} C{1}</value>
+  </data>
+  <data name="GridEditor_CellColorTitle" xml:space="preserve">
+    <value>Color de la celda (fila {0}, columna {1})</value>
+  </data>
+  <data name="GridEditor_InvalidGapTitle" xml:space="preserve">
+    <value>Separación no válida</value>
+  </data>
+  <data name="GridEditor_InvalidGap" xml:space="preserve">
+    <value>Escribe una separación entre {0} y {1}.</value>
+  </data>
+
+  <!-- Selector de números aleatorios -->
+  <data name="Random_Help" xml:space="preserve">
+    <value>Elige un rango, cuántos números quieres y si se pueden repetir. Cada vez que generes, los resultados se agregan al historial.</value>
+  </data>
+  <data name="Random_MinLabel" xml:space="preserve">
+    <value>Número mínimo</value>
+  </data>
+  <data name="Random_MaxLabel" xml:space="preserve">
+    <value>Número máximo</value>
+  </data>
+  <data name="Random_InclusiveHint" xml:space="preserve">
+    <value>El mínimo y el máximo se incluyen en la selección.</value>
+  </data>
+  <data name="Random_CountLabel" xml:space="preserve">
+    <value>Cantidad de números</value>
+  </data>
+  <data name="Random_AllowRepeats" xml:space="preserve">
+    <value>Permitir números repetidos</value>
+  </data>
+  <data name="Random_AllowRepeatsHelp" xml:space="preserve">
+    <value>Si se desactiva, todos los números de cada generación serán distintos; el historial no se toma en cuenta.</value>
+  </data>
+  <data name="Random_Generate" xml:space="preserve">
+    <value>Generar</value>
+  </data>
+  <data name="Random_ResultTitle" xml:space="preserve">
+    <value>Resultado</value>
+  </data>
+  <data name="Random_EmptyResult" xml:space="preserve">
+    <value>Presiona Generar para obtener tus números.</value>
+  </data>
+  <data name="Random_HistoryTitle" xml:space="preserve">
+    <value>Historial</value>
+  </data>
+  <data name="Random_HistoryEmpty" xml:space="preserve">
+    <value>Aún no has generado números.</value>
+  </data>
+  <data name="Random_ClearHistory" xml:space="preserve">
+    <value>Borrar historial</value>
+  </data>
+  <data name="Random_HistoryEntryTitle" xml:space="preserve">
+    <value>Generación {0}</value>
+  </data>
+  <data name="Random_HistoryEntryInfo" xml:space="preserve">
+    <value>Rango: {0} a {1} · {2}</value>
+  </data>
+  <data name="Random_RepeatsOn" xml:space="preserve">
+    <value>con repetición</value>
+  </data>
+  <data name="Random_RepeatsOff" xml:space="preserve">
+    <value>sin repetición</value>
+  </data>
+  <data name="Random_InvalidRange" xml:space="preserve">
+    <value>Escribe números enteros válidos en el mínimo y el máximo.</value>
+  </data>
+  <data name="Random_MinGreaterThanMax" xml:space="preserve">
+    <value>El número mínimo debe ser menor o igual que el máximo.</value>
+  </data>
+  <data name="Random_InvalidCount" xml:space="preserve">
+    <value>Escribe una cantidad entre 1 y {0}.</value>
+  </data>
+  <data name="Random_NotEnoughUnique" xml:space="preserve">
+    <value>El rango solo tiene {0} números disponibles. Activa los números repetidos o reduce la cantidad.</value>
+  </data>
+
+  <!-- Selector de equipos -->
+  <data name="TeamPicker_Help" xml:space="preserve">
+    <value>Escribe los nombres, uno por línea, y el tamaño de cada equipo. Los nombres se mezclan al azar y el último equipo puede quedar con menos integrantes.</value>
+  </data>
+  <data name="TeamPicker_NamesLabel" xml:space="preserve">
+    <value>Nombres (uno por línea)</value>
+  </data>
+  <data name="TeamPicker_NamesPlaceholder" xml:space="preserve">
+    <value>Ana
+Luis
+Sofía
+Carlos</value>
+  </data>
+  <data name="TeamPicker_SizeLabel" xml:space="preserve">
+    <value>Tamaño de cada equipo</value>
+  </data>
+  <data name="TeamPicker_SizeHint" xml:space="preserve">
+    <value>El último equipo puede quedar con menos integrantes.</value>
+  </data>
+  <data name="TeamPicker_Form" xml:space="preserve">
+    <value>Formar equipos</value>
+  </data>
+  <data name="TeamPicker_ResultTitle" xml:space="preserve">
+    <value>Equipos formados</value>
+  </data>
+  <data name="TeamPicker_EmptyResult" xml:space="preserve">
+    <value>Presiona Formar equipos para repartir los nombres.</value>
+  </data>
+  <data name="TeamPicker_TeamTitle" xml:space="preserve">
+    <value>Equipo {0}</value>
+  </data>
+  <data name="TeamPicker_InvalidNames" xml:space="preserve">
+    <value>Escribe al menos un nombre (uno por línea).</value>
+  </data>
+  <data name="TeamPicker_InvalidSize" xml:space="preserve">
+    <value>Escribe un tamaño de equipo mayor o igual a 1.</value>
+  </data>
+
+  <!-- Calculadora de relaciones de aspecto -->
+  <data name="AspectRatio_Help" xml:space="preserve">
+    <value>Escribe un ancho y un alto para obtener su relación de aspecto, o calcula una resolución que mantenga la relación que indiques.</value>
+  </data>
+  <data name="AspectRatio_RatioSectionTitle" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="AspectRatio_RatioHelp" xml:space="preserve">
+    <value>Escribe el ancho y el alto sin unidades; se mostrará la relación simplificada.</value>
+  </data>
+  <data name="AspectRatio_WidthLabel" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+  <data name="AspectRatio_HeightLabel" xml:space="preserve">
+    <value>Alto</value>
+  </data>
+  <data name="AspectRatio_RatioResultTitle" xml:space="preserve">
+    <value>Relación de aspecto</value>
+  </data>
+  <data name="AspectRatio_RatioEmpty" xml:space="preserve">
+    <value>Escribe el ancho y el alto para calcular la relación.</value>
+  </data>
+  <data name="AspectRatio_RatioInvalid" xml:space="preserve">
+    <value>Escribe números positivos válidos para el ancho y el alto.</value>
+  </data>
+  <data name="AspectRatio_DecimalRatio" xml:space="preserve">
+    <value>≈ {0} : 1</value>
+  </data>
+  <data name="AspectRatio_ResizeSectionTitle" xml:space="preserve">
+    <value>Calcular resolución</value>
+  </data>
+  <data name="AspectRatio_ResizeHelp" xml:space="preserve">
+    <value>Escribe la relación de aspecto que quieres mantener (por ejemplo, 16 y 9) y luego escribe el ancho o el alto; el otro lado se calculará automáticamente.</value>
+  </data>
+  <data name="AspectRatio_RatioInputLabel" xml:space="preserve">
+    <value>Relación de aspecto a mantener (ancho : alto)</value>
+  </data>
+  <data name="AspectRatio_ResizeRatioInvalid" xml:space="preserve">
+    <value>Escribe una relación de aspecto válida con números positivos.</value>
+  </data>
+  <data name="AspectRatio_TargetWidthLabel" xml:space="preserve">
+    <value>Nuevo ancho</value>
+  </data>
+  <data name="AspectRatio_TargetHeightLabel" xml:space="preserve">
+    <value>Nuevo alto</value>
+  </data>
+  <data name="AspectRatio_ResizeResultTitle" xml:space="preserve">
+    <value>Resolución calculada</value>
+  </data>
+  <data name="AspectRatio_ResizeEmpty" xml:space="preserve">
+    <value>Escribe un ancho o un alto para calcular el otro lado.</value>
+  </data>
+  <data name="AspectRatio_ResizeInvalid" xml:space="preserve">
+    <value>Escribe un número positivo válido.</value>
+  </data>
+  <data name="AspectRatio_ResultFormat" xml:space="preserve">
+    <value>{0} × {1}</value>
+  </data>
+
+  <!-- Calculadora de regla de 3 simple -->
+  <data name="RuleOfThree_Help" xml:space="preserve">
+    <value>Escribe tres valores de una proporción para calcular el cuarto valor desconocido.</value>
+  </data>
+  <data name="RuleOfThree_SectionTitle" xml:space="preserve">
+    <value>Proporción</value>
+  </data>
+  <data name="RuleOfThree_SectionHelp" xml:space="preserve">
+    <value>A es a B como C es a X. Escribe los tres valores conocidos y se calculará X = (B × C) ÷ A.</value>
+  </data>
+  <data name="RuleOfThree_ValueA" xml:space="preserve">
+    <value>Valor A</value>
+  </data>
+  <data name="RuleOfThree_ValueB" xml:space="preserve">
+    <value>Valor B</value>
+  </data>
+  <data name="RuleOfThree_ValueC" xml:space="preserve">
+    <value>Valor C</value>
+  </data>
+  <data name="RuleOfThree_ResultTitle" xml:space="preserve">
+    <value>Resultado (X)</value>
+  </data>
+  <data name="RuleOfThree_Empty" xml:space="preserve">
+    <value>Escribe los tres valores para calcular el cuarto.</value>
+  </data>
+  <data name="RuleOfThree_Invalid" xml:space="preserve">
+    <value>Escribe números válidos en los tres campos.</value>
+  </data>
+  <data name="RuleOfThree_Zero" xml:space="preserve">
+    <value>El valor A no puede ser 0.</value>
+  </data>
+  <data name="RuleOfThree_InvalidResult" xml:space="preserve">
+    <value>No se pudo obtener un resultado válido con esos valores.</value>
+  </data>
+  <data name="RuleOfThree_Expression" xml:space="preserve">
+    <value>X = ({0} × {1}) ÷ {2}</value>
+  </data>
+
+  <!-- Generador de códigos QR -->
+  <data name="QrCode_Help" xml:space="preserve">
+    <value>Escribe un texto y genera un código QR estático que se puede leer con cualquier dispositivo.</value>
+  </data>
+  <data name="QrCode_TextLabel" xml:space="preserve">
+    <value>Texto</value>
+  </data>
+  <data name="QrCode_TextPlaceholder" xml:space="preserve">
+    <value>Escribe aquí el texto que quieres convertir en código QR</value>
+  </data>
+  <data name="QrCode_TextHint" xml:space="preserve">
+    <value>El texto se codifica directamente en el QR, sin enlaces externos ni caducidad.</value>
+  </data>
+  <data name="QrCode_Generate" xml:space="preserve">
+    <value>Generar código QR</value>
+  </data>
+  <data name="QrCode_ResultTitle" xml:space="preserve">
+    <value>Código QR</value>
+  </data>
+  <data name="QrCode_ResultHelp" xml:space="preserve">
+    <value>Código QR estático listo para escanear o guardar.</value>
+  </data>
+  <data name="QrCode_Save" xml:space="preserve">
+    <value>Guardar imagen</value>
+  </data>
+  <data name="QrCode_Empty" xml:space="preserve">
+    <value>Escribe un texto para generar el código QR.</value>
+  </data>
+  <data name="QrCode_TooLong" xml:space="preserve">
+    <value>El texto es demasiado largo para un código QR. Acórtalo e inténtalo de nuevo.</value>
+  </data>
+  <data name="QrCode_Error" xml:space="preserve">
+    <value>No se pudo generar el código QR. Inténtalo de nuevo.</value>
+  </data>
+  <data name="QrCode_SaveSuccessTitle" xml:space="preserve">
+    <value>Imagen guardada</value>
+  </data>
+  <data name="QrCode_SaveSuccess" xml:space="preserve">
+    <value>El código QR se guardó como imagen.</value>
+  </data>
+  <data name="QrCode_SaveErrorTitle" xml:space="preserve">
+    <value>No se pudo guardar</value>
+  </data>
+  <data name="QrCode_SaveError" xml:space="preserve">
+    <value>No se pudo guardar la imagen del código QR.</value>
+  </data>
+
+  <!-- Calculadora de edades -->
+  <data name="Age_Help" xml:space="preserve">
+    <value>Elige dos fechas para ver la edad entre ellas en años, meses, días y segundos. Guarda tus fechas favoritas para ver su edad actualizada en tiempo real.</value>
+  </data>
+  <data name="Age_FirstDate" xml:space="preserve">
+    <value>Fecha 1</value>
+  </data>
+  <data name="Age_SecondDate" xml:space="preserve">
+    <value>Fecha 2</value>
+  </data>
+  <data name="Age_ResultTitle" xml:space="preserve">
+    <value>Edad entre las fechas</value>
+  </data>
+  <data name="Age_YearsLabel" xml:space="preserve">
+    <value>Años</value>
+  </data>
+  <data name="Age_MonthsLabel" xml:space="preserve">
+    <value>Meses</value>
+  </data>
+  <data name="Age_DaysLabel" xml:space="preserve">
+    <value>Días</value>
+  </data>
+  <data name="Age_SecondsLabel" xml:space="preserve">
+    <value>Segundos</value>
+  </data>
+  <data name="Age_ShowFavorites" xml:space="preserve">
+    <value>Mostrar favoritos</value>
+  </data>
+  <data name="Age_HideFavorites" xml:space="preserve">
+    <value>Ocultar favoritos</value>
+  </data>
+  <data name="Age_NewFavorite" xml:space="preserve">
+    <value>Guardar nuevo favorito</value>
+  </data>
+  <data name="Age_NewFavoriteTitle" xml:space="preserve">
+    <value>Nuevo favorito</value>
+  </data>
+  <data name="Age_FavoriteNameLabel" xml:space="preserve">
+    <value>Nombre</value>
+  </data>
+  <data name="Age_FavoriteNamePlaceholder" xml:space="preserve">
+    <value>Nombre del favorito</value>
+  </data>
+  <data name="Age_FavoriteDateLabel" xml:space="preserve">
+    <value>Fecha y hora</value>
+  </data>
+  <data name="Age_SaveFavorite" xml:space="preserve">
+    <value>Guardar</value>
+  </data>
+  <data name="Age_FavoriteNameRequired" xml:space="preserve">
+    <value>Escribe un nombre para el favorito.</value>
+  </data>
+  <data name="Age_FavoritesTitle" xml:space="preserve">
+    <value>Favoritos</value>
+  </data>
+  <data name="Age_FavoritesEmpty" xml:space="preserve">
+    <value>Aún no hay favoritos guardados.</value>
+  </data>
+  <data name="Age_EditFavorite" xml:space="preserve">
+    <value>Editar favorito</value>
+  </data>
+  <data name="Age_UpdateFavorite" xml:space="preserve">
+    <value>Actualizar</value>
+  </data>
+  <data name="Age_DeleteFavorite" xml:space="preserve">
+    <value>Eliminar favorito</value>
+  </data>
+  <data name="Age_DeleteTitle" xml:space="preserve">
+    <value>Eliminar favorito</value>
+  </data>
+  <data name="Age_DeleteMessage" xml:space="preserve">
+    <value>¿Seguro que quieres eliminar el favorito "{0}"?</value>
+  </data>
+
+  <!-- Conversor de unidades -->
+  <data name="UnitConv_Help" xml:space="preserve">
+    <value>Escribe un número, elige la magnitud y agrega las conversiones que quieras ver.</value>
+  </data>
+  <data name="UnitConv_NumberPlaceholder" xml:space="preserve">
+    <value>Número</value>
+  </data>
+  <data name="UnitConv_CategoryTitle" xml:space="preserve">
+    <value>Magnitud</value>
+  </data>
+  <data name="UnitConv_SourceTitle" xml:space="preserve">
+    <value>Origen</value>
+  </data>
+  <data name="UnitConv_Add" xml:space="preserve">
+    <value>Agregar conversión</value>
+  </data>
+  <data name="UnitConv_InvalidNumber" xml:space="preserve">
+    <value>Escribe un número válido.</value>
+  </data>
+  <data name="UnitConv_ListTitle" xml:space="preserve">
+    <value>Conversiones</value>
+  </data>
+  <data name="UnitConv_Empty" xml:space="preserve">
+    <value>Aún no has agregado conversiones.</value>
+  </data>
+  <data name="UnitConv_TargetTitle" xml:space="preserve">
+    <value>Convertir a</value>
+  </data>
+  <data name="UnitConv_Remove" xml:space="preserve">
+    <value>Quitar conversión</value>
+  </data>
+
+  <data name="UnitConv_Category_Length" xml:space="preserve">
+    <value>Longitud</value>
+  </data>
+  <data name="UnitConv_Category_Time" xml:space="preserve">
+    <value>Tiempo</value>
+  </data>
+  <data name="UnitConv_Category_Mass" xml:space="preserve">
+    <value>Masa</value>
+  </data>
+  <data name="UnitConv_Category_Current" xml:space="preserve">
+    <value>Corriente eléctrica</value>
+  </data>
+  <data name="UnitConv_Category_Temperature" xml:space="preserve">
+    <value>Temperatura</value>
+  </data>
+  <data name="UnitConv_Category_Amount" xml:space="preserve">
+    <value>Cantidad de sustancia</value>
+  </data>
+  <data name="UnitConv_Category_Intensity" xml:space="preserve">
+    <value>Intensidad</value>
+  </data>
+
+  <data name="UnitConv_Unit_Millimeter" xml:space="preserve">
+    <value>Milímetro (mm)</value>
+  </data>
+  <data name="UnitConv_Unit_Centimeter" xml:space="preserve">
+    <value>Centímetro (cm)</value>
+  </data>
+  <data name="UnitConv_Unit_Meter" xml:space="preserve">
+    <value>Metro (m)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilometer" xml:space="preserve">
+    <value>Kilómetro (km)</value>
+  </data>
+  <data name="UnitConv_Unit_Inch" xml:space="preserve">
+    <value>Pulgada (in)</value>
+  </data>
+  <data name="UnitConv_Unit_Foot" xml:space="preserve">
+    <value>Pie (ft)</value>
+  </data>
+  <data name="UnitConv_Unit_Yard" xml:space="preserve">
+    <value>Yarda (yd)</value>
+  </data>
+  <data name="UnitConv_Unit_Mile" xml:space="preserve">
+    <value>Milla (mi)</value>
+  </data>
+  <data name="UnitConv_Unit_Millisecond" xml:space="preserve">
+    <value>Milisegundo (ms)</value>
+  </data>
+  <data name="UnitConv_Unit_Second" xml:space="preserve">
+    <value>Segundo (s)</value>
+  </data>
+  <data name="UnitConv_Unit_Minute" xml:space="preserve">
+    <value>Minuto (min)</value>
+  </data>
+  <data name="UnitConv_Unit_Hour" xml:space="preserve">
+    <value>Hora (h)</value>
+  </data>
+  <data name="UnitConv_Unit_Day" xml:space="preserve">
+    <value>Día (d)</value>
+  </data>
+  <data name="UnitConv_Unit_Week" xml:space="preserve">
+    <value>Semana (sem)</value>
+  </data>
+  <data name="UnitConv_Unit_Month" xml:space="preserve">
+    <value>Mes (mes)</value>
+  </data>
+  <data name="UnitConv_Unit_Year" xml:space="preserve">
+    <value>Año (año)</value>
+  </data>
+  <data name="UnitConv_Symbol_Week" xml:space="preserve">
+    <value>sem</value>
+  </data>
+  <data name="UnitConv_Symbol_Month" xml:space="preserve">
+    <value>mes</value>
+  </data>
+  <data name="UnitConv_Symbol_Year" xml:space="preserve">
+    <value>año</value>
+  </data>
+  <data name="UnitConv_Unit_Milligram" xml:space="preserve">
+    <value>Miligramo (mg)</value>
+  </data>
+  <data name="UnitConv_Unit_Gram" xml:space="preserve">
+    <value>Gramo (g)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilogram" xml:space="preserve">
+    <value>Kilogramo (kg)</value>
+  </data>
+  <data name="UnitConv_Unit_Tonne" xml:space="preserve">
+    <value>Tonelada (t)</value>
+  </data>
+  <data name="UnitConv_Unit_Ounce" xml:space="preserve">
+    <value>Onza (oz)</value>
+  </data>
+  <data name="UnitConv_Unit_Pound" xml:space="preserve">
+    <value>Libra (lb)</value>
+  </data>
+  <data name="UnitConv_Unit_Milliampere" xml:space="preserve">
+    <value>Miliamperio (mA)</value>
+  </data>
+  <data name="UnitConv_Unit_Ampere" xml:space="preserve">
+    <value>Amperio (A)</value>
+  </data>
+  <data name="UnitConv_Unit_Kiloampere" xml:space="preserve">
+    <value>Kiloamperio (kA)</value>
+  </data>
+  <data name="UnitConv_Unit_Celsius" xml:space="preserve">
+    <value>Celsius (°C)</value>
+  </data>
+  <data name="UnitConv_Unit_Fahrenheit" xml:space="preserve">
+    <value>Fahrenheit (°F)</value>
+  </data>
+  <data name="UnitConv_Unit_Kelvin" xml:space="preserve">
+    <value>Kelvin (K)</value>
+  </data>
+  <data name="UnitConv_Unit_Millimole" xml:space="preserve">
+    <value>Milimol (mmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Micromole" xml:space="preserve">
+    <value>Micromol (µmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Mole" xml:space="preserve">
+    <value>Mol (mol)</value>
+  </data>
+  <data name="UnitConv_Unit_Kilomole" xml:space="preserve">
+    <value>Kilomol (kmol)</value>
+  </data>
+  <data name="UnitConv_Unit_Millicandela" xml:space="preserve">
+    <value>Milicandela (mcd)</value>
+  </data>
+  <data name="UnitConv_Unit_Candela" xml:space="preserve">
+    <value>Candela (cd)</value>
+  </data>
+
+  <data name="UnitConv_Category_Volume" xml:space="preserve">
+    <value>Volumen</value>
+  </data>
+  <data name="UnitConv_Unit_Milliliter" xml:space="preserve">
+    <value>Mililitro (mL)</value>
+  </data>
+  <data name="UnitConv_Unit_Liter" xml:space="preserve">
+    <value>Litro (L)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicCentimeter" xml:space="preserve">
+    <value>Centímetro cúbico (cm³)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicMeter" xml:space="preserve">
+    <value>Metro cúbico (m³)</value>
+  </data>
+  <data name="UnitConv_Unit_FluidOunce" xml:space="preserve">
+    <value>Onza líquida (fl oz)</value>
+  </data>
+  <data name="UnitConv_Unit_Cup" xml:space="preserve">
+    <value>Taza (cup)</value>
+  </data>
+  <data name="UnitConv_Unit_Pint" xml:space="preserve">
+    <value>Pinta (pt)</value>
+  </data>
+  <data name="UnitConv_Unit_Quart" xml:space="preserve">
+    <value>Cuarto de galón (qt)</value>
+  </data>
+  <data name="UnitConv_Unit_Gallon" xml:space="preserve">
+    <value>Galón estadounidense (gal)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicInch" xml:space="preserve">
+    <value>Pulgada cúbica (in³)</value>
+  </data>
+  <data name="UnitConv_Unit_CubicFoot" xml:space="preserve">
+    <value>Pie cúbico (ft³)</value>
+  </data>
+
+  <!-- Calculadora de áreas -->
+  <data name="Area_Help" xml:space="preserve">
+    <value>Elige una figura, escribe sus medidas y obtén su área. En las figuras en 3D, como el cubo, el cono y la esfera, también se muestra su volumen.</value>
+  </data>
+  <data name="Area_SelectTitle" xml:space="preserve">
+    <value>Figura</value>
+  </data>
+  <data name="Area_SelectHint" xml:space="preserve">
+    <value>Selecciona una figura para calcular su área.</value>
+  </data>
+  <data name="Area_ResultTitle" xml:space="preserve">
+    <value>Área</value>
+  </data>
+  <data name="Area_ResultFormat" xml:space="preserve">
+    <value>{0} {1}</value>
+  </data>
+  <data name="Area_UnitSquare" xml:space="preserve">
+    <value>u²</value>
+  </data>
+  <data name="Area_VolumeTitle" xml:space="preserve">
+    <value>Volumen</value>
+  </data>
+  <data name="Area_VolumeUnitCube" xml:space="preserve">
+    <value>u³</value>
+  </data>
+  <data name="Area_Empty" xml:space="preserve">
+    <value>Escribe todas las medidas para calcular el área.</value>
+  </data>
+  <data name="Area_InvalidInput" xml:space="preserve">
+    <value>Escribe números positivos válidos en todas las medidas.</value>
+  </data>
+  <data name="Area_AngleRange" xml:space="preserve">
+    <value>El ángulo debe ser mayor que 0° y menor o igual que 360°.</value>
+  </data>
+  <data name="Area_InvalidResult" xml:space="preserve">
+    <value>No se pudo calcular un área válida con esas medidas.</value>
+  </data>
+  <data name="Area_DiagramTitle" xml:space="preserve">
+    <value>Guía visual</value>
+  </data>
+  <data name="Area_DiagramHint" xml:space="preserve">
+    <value>Las letras del dibujo coinciden con los campos del formulario.</value>
+  </data>
+  <data name="Area_Figure_Rectangle" xml:space="preserve">
+    <value>Rectángulo</value>
+  </data>
+  <data name="Area_Figure_Triangle" xml:space="preserve">
+    <value>Triángulo</value>
+  </data>
+  <data name="Area_Figure_Trapezoid" xml:space="preserve">
+    <value>Trapezoide</value>
+  </data>
+  <data name="Area_Figure_Circle" xml:space="preserve">
+    <value>Círculo</value>
+  </data>
+  <data name="Area_Figure_Sector" xml:space="preserve">
+    <value>Sector</value>
+  </data>
+  <data name="Area_Figure_Ellipse" xml:space="preserve">
+    <value>Elipse</value>
+  </data>
+  <data name="Area_Figure_Parallelogram" xml:space="preserve">
+    <value>Paralelogramo</value>
+  </data>
+  <data name="Area_Figure_Cube" xml:space="preserve">
+    <value>Cubo</value>
+  </data>
+  <data name="Area_Figure_Cone" xml:space="preserve">
+    <value>Cono</value>
+  </data>
+  <data name="Area_Figure_Sphere" xml:space="preserve">
+    <value>Esfera</value>
+  </data>
+  <data name="Area_Base" xml:space="preserve">
+    <value>Base</value>
+  </data>
+  <data name="Area_Height" xml:space="preserve">
+    <value>Altura</value>
+  </data>
+  <data name="Area_MajorBase" xml:space="preserve">
+    <value>Base mayor</value>
+  </data>
+  <data name="Area_MinorBase" xml:space="preserve">
+    <value>Base menor</value>
+  </data>
+  <data name="Area_Length" xml:space="preserve">
+    <value>Largo</value>
+  </data>
+  <data name="Area_Width" xml:space="preserve">
+    <value>Ancho</value>
+  </data>
+  <data name="Area_Depth" xml:space="preserve">
+    <value>Profundidad</value>
+  </data>
+  <data name="Area_Radius" xml:space="preserve">
+    <value>Radio</value>
+  </data>
+  <data name="Area_Angle" xml:space="preserve">
+    <value>Ángulo en grados</value>
+  </data>
+  <data name="Area_SemiMajorAxis" xml:space="preserve">
+    <value>Semieje mayor</value>
+  </data>
+  <data name="Area_SemiMinorAxis" xml:space="preserve">
+    <value>Semieje menor</value>
+  </data>
+</root>

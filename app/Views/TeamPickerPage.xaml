@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.TeamPickerPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_TeamPicker]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [TeamPicker_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Nombres y tamaño de los equipos -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [TeamPicker_NamesLabel]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Border Padding="10,6"
+                                BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 10">
+                            <Editor x:Name="NamesEditor"
+                                    Placeholder="{Binding [TeamPicker_NamesPlaceholder]}"
+                                    HeightRequest="160"
+                                    FontSize="15"
+                                    TextChanged="OnInputChanged" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [TeamPicker_SizeLabel]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Border Padding="8,0"
+                                BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 10">
+                            <Entry x:Name="SizeEntry"
+                                   Keyboard="Numeric"
+                                   FontSize="16"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnInputChanged"
+                                   Completed="OnSizeCompleted" />
+                        </Border>
+                        <Label Text="{Binding [TeamPicker_SizeHint]}"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Label x:Name="ErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button x:Name="FormBtn"
+                    Text="{Binding [TeamPicker_Form]}"
+                    Clicked="OnFormClicked" />
+
+            <!-- Equipos formados -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{Binding [TeamPicker_ResultTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                    <Label x:Name="ResultEmptyLbl"
+                           Text="{Binding [TeamPicker_EmptyResult]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                    <VerticalStackLayout x:Name="TeamsList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

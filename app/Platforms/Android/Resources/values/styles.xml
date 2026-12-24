@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--
+        MAUI arranca con Maui.SplashTheme y en tiempo de ejecución cambia a
+        Maui.MainTheme.NoActionBar (ver PlatformMauiAppCompatActivity). Ese tema
+        hereda de Maui.MainTheme, que en MAUI está vacío, así que aquí se completa
+        con la barra de estado negra y los iconos/texto en blanco.
+    -->
+    <style name="Maui.MainTheme" parent="Maui.MainTheme.Base">
+        <item name="android:statusBarColor">@color/status_bar</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!--
+        MAUI dibuja de borde a borde, así que lo que se ve detrás de la barra de
+        estado es el fondo del AppBarLayout. Por defecto usa ?attr/colorPrimary
+        (el color primario del tema); se fuerza a negro.
+    -->
+    <style name="MauiAppBarLayout" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:background">@color/status_bar</item>
+    </style>
+
+</resources>

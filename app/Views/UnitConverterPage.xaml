@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:app.Models"
+             x:Class="app.Views.UnitConverterPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_Converter]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [UnitConv_Help]}"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+            </VerticalStackLayout>
+
+            <!-- Número a convertir y magnitud (longitud, tiempo, masa, etc.) -->
+            <VerticalStackLayout Spacing="8">
+                <Grid ColumnDefinitions="*,1.3*,1.05*"
+                      ColumnSpacing="8">
+                    <Border Grid.Column="0"
+                            Padding="10,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Entry x:Name="NumberEntry"
+                               Placeholder="{Binding [UnitConv_NumberPlaceholder]}"
+                               Keyboard="Text"
+                               IsSpellCheckEnabled="False"
+                               IsTextPredictionEnabled="False"
+                               FontSize="17"
+                               ReturnType="Done"
+                               TextChanged="OnNumberChanged" />
+                    </Border>
+
+                    <Border Grid.Column="1"
+                            Padding="4,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Picker x:Name="CategoryPicker"
+                                Title="{Binding [UnitConv_CategoryTitle]}"
+                                FontSize="12"
+                                VerticalOptions="Center"
+                                SelectedIndexChanged="OnCategoryChanged" />
+                    </Border>
+
+                    <!-- Unidad de origen del número escrito -->
+                    <Border Grid.Column="2"
+                            Padding="4,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Picker x:Name="SourcePicker"
+                                Title="{Binding [UnitConv_SourceTitle]}"
+                                FontSize="12"
+                                VerticalOptions="Center"
+                                SelectedIndexChanged="OnSourceChanged" />
+                    </Border>
+                </Grid>
+            </VerticalStackLayout>
+
+            <!-- Agregar una nueva conversión a la lista -->
+            <VerticalStackLayout Spacing="8">
+                <Button x:Name="AddConversionBtn"
+                        Text="{Binding [UnitConv_Add]}"
+                        Clicked="OnAddConversionClicked" />
+
+                <Label x:Name="ErrorLbl"
+                       IsVisible="False"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+            </VerticalStackLayout>
+
+            <!-- Lista de conversiones agregadas por el usuario -->
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [UnitConv_ListTitle]}"
+                       FontSize="12"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                <Label x:Name="EmptyHintLbl"
+                       Text="{Binding [UnitConv_Empty]}"
+                       FontSize="12"
+                       Opacity="0.75"
+                       LineBreakMode="WordWrap" />
+
+                <VerticalStackLayout x:Name="ConversionsList"
+                                     Spacing="10">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate x:DataType="models:UnitConversionItem">
+                            <Border Padding="10,6"
+                                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Grid ColumnDefinitions="*,Auto,Auto"
+                                      ColumnSpacing="10">
+                                    <Picker Grid.Column="0"
+                                            ItemsSource="{Binding TargetNames}"
+                                            SelectedIndex="{Binding TargetIndex, Mode=TwoWay}"
+                                            Title="{Binding TargetTitle}"
+                                            FontSize="13"
+                                            VerticalOptions="Center" />
+
+                                    <VerticalStackLayout Grid.Column="1"
+                                                         Spacing="0"
+                                                         VerticalOptions="Center"
+                                                         HorizontalOptions="End">
+                                        <Label Text="{Binding ResultText}"
+                                               FontSize="17"
+                                               FontAttributes="Bold"
+                                               HorizontalTextAlignment="End" />
+                                        <Label Text="{Binding SourceText}"
+                                               FontSize="11"
+                                               HorizontalTextAlignment="End"
+                                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                                    </VerticalStackLayout>
+
+                                    <Button Grid.Column="2"
+                                            Text="✕"
+                                            CommandParameter="{Binding .}"
+                                            Clicked="OnRemoveConversionClicked"
+                                            SemanticProperties.Description="{Binding RemoveTitle}"
+                                            FontSize="14"
+                                            WidthRequest="36"
+                                            HeightRequest="36"
+                                            MinimumWidthRequest="36"
+                                            MinimumHeightRequest="36"
+                                            Padding="0"
+                                            CornerRadius="8"
+                                            BackgroundColor="Transparent"
+                                            BorderColor="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                            BorderWidth="1"
+                                            TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                            VerticalOptions="Center" />
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

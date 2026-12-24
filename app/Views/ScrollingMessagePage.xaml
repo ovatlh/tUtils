@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.ScrollingMessagePage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20,24"
+                                 Spacing="20">
+
+                <Label Text="{Binding [Tool_ScrollingMessage]}"
+                       FontSize="24"
+                       FontAttributes="Bold" />
+
+                <Label Text="{Binding [Scrolling_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+
+                <!-- Texto que se mostrará en pantalla completa -->
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="{Binding [Scrolling_MessageLabel]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <Border Padding="12,4"
+                            BackgroundColor="{DynamicResource CardBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Editor x:Name="MessageEditor"
+                                Placeholder="{Binding [Scrolling_Placeholder]}"
+                                AutoSize="TextChanges"
+                                HeightRequest="96"
+                                TextChanged="OnMessageChanged" />
+                    </Border>
+                </VerticalStackLayout>
+
+                <!-- Tipo de fuente -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="{Binding [Scrolling_Font]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                        <Grid ColumnDefinitions="*,*,*"
+                              ColumnSpacing="6">
+                            <Button x:Name="ConsolasFontBtn"
+                                    Grid.Column="0"
+                                    Clicked="OnFontClicked"
+                                    FontSize="11"
+                                    Padding="2,8"
+                                    MinimumHeightRequest="40"
+                                    HeightRequest="40" />
+                            <Button x:Name="SegoeUiFontBtn"
+                                    Grid.Column="1"
+                                    Clicked="OnFontClicked"
+                                    FontSize="11"
+                                    Padding="2,8"
+                                    MinimumHeightRequest="40"
+                                    HeightRequest="40" />
+                            <Button x:Name="LedBoardFontBtn"
+                                    Grid.Column="2"
+                                    Clicked="OnFontClicked"
+                                    FontSize="11"
+                                    Padding="2,8"
+                                    MinimumHeightRequest="40"
+                                    HeightRequest="40" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Colores del mensaje -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="12">
+                        <Label Text="{Binding [Scrolling_Colors]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding [Scrolling_BackgroundColor]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                            <Grid x:Name="BackgroundColorPickerHost" />
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding [Scrolling_TextColor]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                            <Grid x:Name="TextColorPickerHost" />
+                        </VerticalStackLayout>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Velocidad del desplazamiento en píxeles por segundo -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="6">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="8">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [Scrolling_Speed]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   VerticalOptions="Center"
+                                   LineBreakMode="WordWrap" />
+
+                            <HorizontalStackLayout Grid.Column="1"
+                                                   Spacing="4"
+                                                   VerticalOptions="Center">
+                                <Border Padding="4,0"
+                                        BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 8">
+                                    <Entry x:Name="SpeedEntry"
+                                           WidthRequest="70"
+                                           MinimumHeightRequest="36"
+                                           HeightRequest="36"
+                                           FontSize="13"
+                                           FontAttributes="Bold"
+                                           HorizontalTextAlignment="End"
+                                           Keyboard="Numeric"
+                                           ReturnType="Done"
+                                           TextChanged="OnSpeedEntryTextChanged"
+                                           Completed="OnSpeedEntryCompleted"
+                                           Unfocused="OnSpeedEntryUnfocused" />
+                                </Border>
+                                <Label Text="{Binding [Scrolling_SpeedUnit]}"
+                                       FontSize="12"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </Grid>
+
+                        <Slider x:Name="SpeedSlider"
+                                Minimum="40"
+                                Maximum="500"
+                                ValueChanged="OnSpeedChanged" />
+
+                        <Label x:Name="SpeedErrorLbl"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}"
+                               LineBreakMode="WordWrap"
+                               IsVisible="False" />
+
+                        <Grid ColumnDefinitions="*,*">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [Scrolling_Slow]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="Start" />
+                            <Label Grid.Column="1"
+                                   Text="{Binding [Scrolling_Fast]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="End" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Dirección del desplazamiento -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="{Binding [Scrolling_Direction]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                        <Grid ColumnDefinitions="*,*"
+                              RowDefinitions="Auto,Auto"
+                              ColumnSpacing="8"
+                              RowSpacing="8">
+                            <Button x:Name="LeftToRightBtn"
+                                    Grid.Row="0"
+                                    Grid.Column="0"
+                                    Clicked="OnDirectionClicked"
+                                    FontSize="11"
+                                    Padding="4,6"
+                                    MinimumHeightRequest="42"
+                                    HeightRequest="42" />
+                            <Button x:Name="RightToLeftBtn"
+                                    Grid.Row="0"
+                                    Grid.Column="1"
+                                    Clicked="OnDirectionClicked"
+                                    FontSize="11"
+                                    Padding="4,6"
+                                    MinimumHeightRequest="42"
+                                    HeightRequest="42" />
+                            <Button x:Name="TopToBottomBtn"
+                                    Grid.Row="1"
+                                    Grid.Column="0"
+                                    Clicked="OnDirectionClicked"
+                                    FontSize="11"
+                                    Padding="4,6"
+                                    MinimumHeightRequest="42"
+                                    HeightRequest="42" />
+                            <Button x:Name="BottomToTopBtn"
+                                    Grid.Row="1"
+                                    Grid.Column="1"
+                                    Clicked="OnDirectionClicked"
+                                    FontSize="11"
+                                    Padding="4,6"
+                                    MinimumHeightRequest="42"
+                                    HeightRequest="42" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <Button x:Name="StartBtn"
+                        Clicked="OnStartClicked" />
+
+                <Label x:Name="StatusLbl"
+                       FontSize="12"
+                       HorizontalTextAlignment="Center"
+                       IsVisible="False" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Pantalla completa: el mensaje se desliza en la dirección elegida.
+             Un doble toque detiene la transmisión. -->
+        <Grid x:Name="MessageOverlay"
+              IsVisible="False"
+              IsClippedToBounds="True"
+              BackgroundColor="Black"
+              SizeChanged="OnOverlaySizeChanged">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnOverlayTapped"
+                                      NumberOfTapsRequired="2" />
+            </Grid.GestureRecognizers>
+
+            <AbsoluteLayout x:Name="MarqueeLayer"
+                            IsClippedToBounds="True">
+                <Label x:Name="MarqueeLabel"
+                       AbsoluteLayout.LayoutFlags="None"
+                       AbsoluteLayout.LayoutBounds="0,0,100,100"
+                       TextColor="White"
+                       LineBreakMode="NoWrap"
+                       HorizontalTextAlignment="Start"
+                       VerticalTextAlignment="Center" />
+            </AbsoluteLayout>
+
+            <Label x:Name="OverlayHintLbl"
+                   Text="{Binding [Scrolling_TapToStop]}"
+                   FontSize="12"
+                   TextColor="#8A8A8A"
+                   HorizontalOptions="Center"
+                   VerticalOptions="End"
+                   Margin="0,0,0,24" />
+        </Grid>
+    </Grid>
+
+</ContentPage>

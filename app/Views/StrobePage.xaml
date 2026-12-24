@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.StrobePage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+        <ScrollView>
+            <VerticalStackLayout Padding="20,24"
+                                 Spacing="20">
+
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="{Binding [Tool_Strobe]}"
+                           FontSize="24"
+                           FontAttributes="Bold"
+                           LineBreakMode="WordWrap" />
+                    <Label Text="{Binding [Strobe_Help]}"
+                           FontSize="12"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                           LineBreakMode="WordWrap" />
+                </VerticalStackLayout>
+
+                <!-- Interruptor flash / pantalla -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <Grid ColumnDefinitions="*,Auto"
+                          ColumnSpacing="12">
+                        <VerticalStackLayout Spacing="2"
+                                             VerticalOptions="Center">
+                            <Label Text="{Binding [Strobe_UseFlash]}"
+                                   FontSize="15"
+                                   FontAttributes="Bold" />
+                            <Label Text="{Binding [Strobe_ModeHelp]}"
+                                   FontSize="11"
+                                   LineBreakMode="WordWrap"
+                                   Opacity="0.75" />
+                        </VerticalStackLayout>
+                        <Switch x:Name="FlashSwitch"
+                                Grid.Column="1"
+                                VerticalOptions="Center"
+                                Toggled="OnFlashToggled" />
+                    </Grid>
+                </Border>
+
+                <Label x:Name="FlashStatusLbl"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       TextColor="{AppThemeBinding Light=#9A6700, Dark=#D4A72C}"
+                       IsVisible="False" />
+
+                <!-- Velocidad del estrobo: multiplicador con deslizador y cuadro de texto -->
+                <Border Padding="14"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12">
+                    <VerticalStackLayout Spacing="6">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="8">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [Strobe_Speed]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   VerticalOptions="Center"
+                                   LineBreakMode="WordWrap" />
+
+                            <HorizontalStackLayout Grid.Column="1"
+                                                   Spacing="4"
+                                                   VerticalOptions="Center">
+                                <Border Padding="4,0"
+                                        BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                        StrokeThickness="1"
+                                        StrokeShape="RoundRectangle 8">
+                                    <Entry x:Name="SpeedEntry"
+                                           WidthRequest="76"
+                                           MinimumHeightRequest="36"
+                                           HeightRequest="36"
+                                           FontSize="13"
+                                           FontAttributes="Bold"
+                                           HorizontalTextAlignment="End"
+                                           Keyboard="Numeric"
+                                           ReturnType="Done"
+                                           TextChanged="OnSpeedEntryTextChanged"
+                                           Completed="OnSpeedEntryCompleted"
+                                           Unfocused="OnSpeedEntryUnfocused" />
+                                </Border>
+                                <Label Text="{Binding [Strobe_SpeedUnit]}"
+                                       FontSize="13"
+                                       FontAttributes="Bold"
+                                       VerticalOptions="Center" />
+                            </HorizontalStackLayout>
+                        </Grid>
+
+                        <Slider x:Name="SpeedSlider"
+                                Minimum="0.1"
+                                Maximum="10"
+                                ValueChanged="OnSpeedChanged" />
+
+                        <Label x:Name="SpeedErrorLbl"
+                               FontSize="11"
+                               TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}"
+                               LineBreakMode="WordWrap"
+                               IsVisible="False" />
+
+                        <Grid ColumnDefinitions="*,*">
+                            <Label Grid.Column="0"
+                                   Text="{Binding [Strobe_Slow]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="Start" />
+                            <Label Grid.Column="1"
+                                   Text="{Binding [Strobe_Fast]}"
+                                   FontSize="10"
+                                   Opacity="0.7"
+                                   HorizontalOptions="End" />
+                        </Grid>
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Lista de estrobos predefinidos -->
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="{Binding [Strobe_ListTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <VerticalStackLayout x:Name="StrobeList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+
+                <!-- Agregar un estrobo personalizado -->
+                <Button x:Name="AddCustomBtn"
+                        Text="{Binding [Strobe_AddCustom]}"
+                        Clicked="OnAddCustomClicked" />
+
+                <!-- Estrobos creados por el usuario (guardados en la base local) -->
+                <VerticalStackLayout x:Name="CustomSection"
+                                     Spacing="10"
+                                     IsVisible="False">
+                    <Label Text="{Binding [Strobe_CustomTitle]}"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+
+                    <VerticalStackLayout x:Name="CustomStrobesList"
+                                         Spacing="10" />
+                </VerticalStackLayout>
+
+                <Button x:Name="StartBtn"
+                        Clicked="OnStartClicked" />
+
+                <Label x:Name="StatusLbl"
+                       FontSize="12"
+                       HorizontalTextAlignment="Center"
+                       IsVisible="False" />
+            </VerticalStackLayout>
+        </ScrollView>
+
+        <!-- Pantalla completa del modo pantalla: se enciende en blanco y se apaga en
+             negro. Un doble toque detiene el estrobo. -->
+        <Grid x:Name="ScreenOverlay"
+              IsVisible="False"
+              BackgroundColor="Black">
+            <Grid.GestureRecognizers>
+                <TapGestureRecognizer Tapped="OnOverlayTapped"
+                                      NumberOfTapsRequired="2" />
+            </Grid.GestureRecognizers>
+
+            <Label x:Name="OverlayHintLbl"
+                   Text="{Binding [Strobe_TapToStop]}"
+                   FontSize="12"
+                   TextColor="#8A8A8A"
+                   HorizontalOptions="Center"
+                   VerticalOptions="End"
+                   Margin="0,0,0,32"
+                   InputTransparent="True" />
+        </Grid>
+    </Grid>
+
+</ContentPage>

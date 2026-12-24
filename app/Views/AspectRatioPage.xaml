@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.AspectRatioPage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                     Clicked="OnSettingsClicked"
+                     SemanticProperties.Description="Opciones" />
+    </ContentPage.ToolbarItems>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20,24"
+                             Spacing="20">
+
+            <VerticalStackLayout Spacing="6">
+                <Label Text="{Binding [Tool_AspectRatio]}"
+                       FontSize="24"
+                       FontAttributes="Bold"
+                       LineBreakMode="WordWrap" />
+                <Label Text="{Binding [AspectRatio_Help]}"
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                       LineBreakMode="WordWrap" />
+            </VerticalStackLayout>
+
+            <!-- Relación de aspecto a partir de un ancho y un alto -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [AspectRatio_RatioSectionTitle]}"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [AspectRatio_RatioHelp]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,*"
+                          ColumnSpacing="8">
+                        <VerticalStackLayout Grid.Column="0"
+                                             Spacing="4">
+                            <Label Text="{Binding [AspectRatio_WidthLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="SourceWidthEntry"
+                                       Placeholder="1920"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnSourceInputChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1"
+                                             Spacing="4">
+                            <Label Text="{Binding [AspectRatio_HeightLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="SourceHeightEntry"
+                                       Placeholder="1080"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Done"
+                                       TextChanged="OnSourceInputChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Border Padding="12"
+                            BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding [AspectRatio_RatioResultTitle]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="RatioResultLbl"
+                                   Text="—"
+                                   FontSize="28"
+                                   FontAttributes="Bold"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="RatioDetailLbl"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label x:Name="RatioErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Cálculo de una resolución manteniendo una relación de aspecto -->
+            <Border Padding="14"
+                    BackgroundColor="{DynamicResource CardBackgroundColor}"
+                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 12">
+                <VerticalStackLayout Spacing="12">
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [AspectRatio_ResizeSectionTitle]}"
+                               FontSize="14"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                        <Label Text="{Binding [AspectRatio_ResizeHelp]}"
+                               FontSize="12"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="{Binding [AspectRatio_RatioInputLabel]}"
+                               FontSize="12"
+                               FontAttributes="Bold"
+                               TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                               LineBreakMode="WordWrap" />
+                        <Grid ColumnDefinitions="*,Auto,*"
+                              ColumnSpacing="8">
+                            <Border Grid.Column="0"
+                                    Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="RatioWidthEntry"
+                                       Placeholder="16"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnRatioInputChanged" />
+                            </Border>
+                            <Label Grid.Column="1"
+                                   Text=":"
+                                   FontSize="18"
+                                   FontAttributes="Bold"
+                                   VerticalOptions="Center" />
+                            <Border Grid.Column="2"
+                                    Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="RatioHeightEntry"
+                                       Placeholder="9"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnRatioInputChanged" />
+                            </Border>
+                        </Grid>
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,*"
+                          ColumnSpacing="8">
+                        <VerticalStackLayout Grid.Column="0"
+                                             Spacing="4">
+                            <Label Text="{Binding [AspectRatio_TargetWidthLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="ResizeWidthEntry"
+                                       Placeholder="1920"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Next"
+                                       TextChanged="OnResizeWidthTextChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1"
+                                             Spacing="4">
+                            <Label Text="{Binding [AspectRatio_TargetHeightLabel]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Border Padding="8,0"
+                                    BackgroundColor="{DynamicResource InputBackgroundColor}"
+                                    Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                                    StrokeThickness="1"
+                                    StrokeShape="RoundRectangle 10">
+                                <Entry x:Name="ResizeHeightEntry"
+                                       Placeholder="1080"
+                                       Keyboard="Text"
+                                       IsSpellCheckEnabled="False"
+                                       IsTextPredictionEnabled="False"
+                                       FontSize="16"
+                                       HorizontalTextAlignment="End"
+                                       ReturnType="Done"
+                                       TextChanged="OnResizeHeightTextChanged" />
+                            </Border>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <Border Padding="12"
+                            BackgroundColor="{DynamicResource SubtleBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="{Binding [AspectRatio_ResizeResultTitle]}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="ResizeResultLbl"
+                                   Text="—"
+                                   FontSize="22"
+                                   FontAttributes="Bold"
+                                   LineBreakMode="WordWrap" />
+                            <Label x:Name="ResizeEmptyLbl"
+                                   Text="{Binding [AspectRatio_ResizeEmpty]}"
+                                   FontSize="12"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}"
+                                   LineBreakMode="WordWrap" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Label x:Name="ResizeErrorLbl"
+                           IsVisible="False"
+                           FontSize="12"
+                           LineBreakMode="WordWrap"
+                           TextColor="{AppThemeBinding Light=#B3261E, Dark=#F2B8B5}" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

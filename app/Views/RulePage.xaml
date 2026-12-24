@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="app.Views.RulePage"
+             Title="tUtils">
+
+    <ContentPage.ToolbarItems>
+        <ToolbarItem IconImageSource="settings.png"
+                      Clicked="OnSettingsClicked" />
+    </ContentPage.ToolbarItems>
+
+    <Grid>
+        <!-- Regla a pantalla completa -->
+        <GraphicsView x:Name="RulerView">
+            <GraphicsView.GestureRecognizers>
+                <PointerGestureRecognizer PointerPressed="OnRulerPointerPressed"
+                                          PointerMoved="OnRulerPointerMoved" />
+            </GraphicsView.GestureRecognizers>
+        </GraphicsView>
+
+        <!-- Barra inferior: medidas editables, unidades, bloqueo y calibración -->
+        <VerticalStackLayout x:Name="BottomBar"
+                             VerticalOptions="End"
+                             Padding="14,12"
+                             Spacing="8"
+                             BackgroundColor="{DynamicResource BarBackgroundColor}">
+            <Grid ColumnDefinitions="*,*"
+                  ColumnSpacing="12">
+                <VerticalStackLayout Grid.Column="0"
+                                     Spacing="4">
+                    <Label Text="{Binding [Rule_Vertical]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                    <Border Padding="8,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="6">
+                            <Entry x:Name="VerticalEntry"
+                                   Grid.Column="0"
+                                   Placeholder="—"
+                                   Keyboard="Numeric"
+                                   IsSpellCheckEnabled="False"
+                                   IsTextPredictionEnabled="False"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnVerticalMeasureChanged" />
+                            <Label x:Name="VerticalUnitLbl"
+                                   Grid.Column="1"
+                                   Text="cm"
+                                   FontSize="12"
+                                   VerticalOptions="Center"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
+
+                <VerticalStackLayout Grid.Column="1"
+                                     Spacing="4">
+                    <Label Text="{Binding [Rule_Horizontal]}"
+                           FontSize="11"
+                           TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                    <Border Padding="8,0"
+                            BackgroundColor="{DynamicResource InputBackgroundColor}"
+                            Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                            StrokeThickness="1"
+                            StrokeShape="RoundRectangle 10">
+                        <Grid ColumnDefinitions="*,Auto"
+                              ColumnSpacing="6">
+                            <Entry x:Name="HorizontalEntry"
+                                   Grid.Column="0"
+                                   Placeholder="—"
+                                   Keyboard="Numeric"
+                                   IsSpellCheckEnabled="False"
+                                   IsTextPredictionEnabled="False"
+                                   FontSize="16"
+                                   FontAttributes="Bold"
+                                   HorizontalTextAlignment="End"
+                                   ReturnType="Done"
+                                   TextChanged="OnHorizontalMeasureChanged" />
+                            <Label x:Name="HorizontalUnitLbl"
+                                   Grid.Column="1"
+                                   Text="cm"
+                                   FontSize="12"
+                                   VerticalOptions="Center"
+                                   TextColor="{AppThemeBinding Light=#6E6E6E, Dark=#B3B3B3}" />
+                        </Grid>
+                    </Border>
+                </VerticalStackLayout>
+            </Grid>
+
+            <Grid ColumnDefinitions="Auto,Auto,*,Auto"
+                  ColumnSpacing="6">
+                <Button x:Name="CmBtn"
+                        Grid.Column="0"
+                        Text="cm"
+                        Clicked="OnCmClicked"
+                        WidthRequest="46"
+                        Padding="8,6" />
+                <Button x:Name="InBtn"
+                        Grid.Column="1"
+                        Text="in"
+                        Clicked="OnInClicked"
+                        WidthRequest="46"
+                        Padding="8,6" />
+
+                <Button x:Name="LockBtn"
+                        Grid.Column="2"
+                        Text="{Binding [Rule_LockGuides]}"
+                        Clicked="OnLockClicked"
+                        FontSize="12"
+                        Padding="8,6"
+                        HorizontalOptions="Fill" />
+
+                <Button Grid.Column="3"
+                        Text="{Binding [Rule_Calibrate]}"
+                        Clicked="OnCalibrateClicked"
+                        Padding="12,6" />
+            </Grid>
+
+            <Label Text="{Binding [Rule_TapHint]}"
+                   FontSize="11"
+                   Opacity="0.75" />
+
+            <Label x:Name="StatusLbl"
+                   FontSize="12"
+                   HorizontalOptions="Center"
+                   IsVisible="False" />
+        </VerticalStackLayout>
+
+        <!-- Panel de calibración -->
+        <Border x:Name="CalibPanel"
+                IsVisible="False"
+                VerticalOptions="End"
+                Margin="10,0,10,10"
+                Padding="14"
+                BackgroundColor="{DynamicResource PanelBackgroundColor}"
+                Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                StrokeThickness="1"
+                StrokeShape="RoundRectangle 14">
+            <VerticalStackLayout Spacing="10">
+                <Label Text="{Binding [Rule_CalibrationTitle]}"
+                       FontSize="15"
+                       FontAttributes="Bold" />
+
+                <Label Text="{Binding [Rule_CalibrationHelp]}"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       Opacity="0.85" />
+
+                <Grid ColumnDefinitions="Auto,*"
+                      ColumnSpacing="8">
+                    <Label Grid.Column="0"
+                           Text="{Binding [Rule_Reference]}"
+                           FontSize="13"
+                           VerticalOptions="Center" />
+                    <HorizontalStackLayout x:Name="ReferenceRow"
+                                           Grid.Column="1"
+                                           Spacing="6"
+                                           HorizontalOptions="End" />
+                </Grid>
+
+                <Grid ColumnDefinitions="Auto,*,Auto,Auto"
+                      ColumnSpacing="8">
+                    <Button Grid.Column="0"
+                            Text="-"
+                            Clicked="OnMinusClicked"
+                            WidthRequest="44"
+                            Padding="8,6" />
+                    <Slider x:Name="ScaleSlider"
+                            Grid.Column="1"
+                            VerticalOptions="Center"
+                            ValueChanged="OnScaleSliderChanged" />
+                    <Button Grid.Column="2"
+                            Text="+"
+                            Clicked="OnPlusClicked"
+                            WidthRequest="44"
+                            Padding="8,6" />
+                    <Button Grid.Column="3"
+                            Text="{Binding [Rule_Reset]}"
+                            Clicked="OnResetClicked"
+                            Padding="10,6"
+                            FontSize="13" />
+                </Grid>
+
+                <Label x:Name="ScaleInfoLbl"
+                       FontSize="12"
+                       LineBreakMode="WordWrap"
+                       Opacity="0.85" />
+
+                <Grid ColumnDefinitions="*,*"
+                      ColumnSpacing="8">
+                    <Button Grid.Column="0"
+                            Text="{Binding [Rule_Cancel]}"
+                            Clicked="OnCancelCalibration" />
+                    <Button Grid.Column="1"
+                            Text="{Binding [Rule_Save]}"
+                            Clicked="OnSaveCalibration" />
+                </Grid>
+            </VerticalStackLayout>
+        </Border>
+    </Grid>
+
+</ContentPage>
