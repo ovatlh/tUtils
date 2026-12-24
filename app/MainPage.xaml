@@ -26,6 +26,31 @@
                         AlignItems="Start"
                         AlignContent="Start">
 
+                <!-- Mensaje deslizante a pantalla completa (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Mensaje deslizante">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnScrollingMessageTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="message.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_ScrollingMessage]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
                 <!-- Regla (disponible) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"
@@ -124,6 +149,106 @@
                     </VerticalStackLayout>
                 </Border>
 
+                <!-- Calculadora de edades (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de edades">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAgeCalculatorTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="age.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_AgeCalculator]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de áreas (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de áreas">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAreaCalculatorTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="area.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_Area]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de relaciones de aspecto (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de relaciones de aspecto">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnAspectRatioTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="aspectratio.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_AspectRatio]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
+                <!-- Calculadora de regla de 3 simple (disponible) -->
+                <Border FlexLayout.Basis="48%"
+                        Margin="0,0,0,12"
+                        Padding="16"
+                        BackgroundColor="{DynamicResource CardBackgroundColor}"
+                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
+                        StrokeThickness="1"
+                        StrokeShape="RoundRectangle 12"
+                        SemanticProperties.Description="Calculadora de regla de 3 simple">
+                    <Border.GestureRecognizers>
+                        <TapGestureRecognizer Tapped="OnRuleOfThreeTapped" />
+                    </Border.GestureRecognizers>
+                    <VerticalStackLayout Spacing="10">
+                        <Image Source="ruleofthree.png"
+                               WidthRequest="32"
+                               HeightRequest="32"
+                               Aspect="AspectFit"
+                               HorizontalOptions="Start" />
+                        <Label Text="{Binding [Tool_RuleOfThree]}"
+                               FontSize="15"
+                               FontAttributes="Bold"
+                               LineBreakMode="WordWrap" />
+                    </VerticalStackLayout>
+                </Border>
+
                 <!-- Morse con flash / pantalla (disponible) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"
@@ -143,56 +268,6 @@
                                Aspect="AspectFit"
                                HorizontalOptions="Start" />
                         <Label Text="{Binding [Tool_Morse]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Luces de emergencia (disponible) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Luces de emergencia">
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnEmergencyLightsTapped" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="lights.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_EmergencyLights]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Mensaje deslizante a pantalla completa (disponible) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Mensaje deslizante">
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnScrollingMessageTapped" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="message.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_ScrollingMessage]}"
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />
@@ -224,7 +299,7 @@
                     </VerticalStackLayout>
                 </Border>
 
-                <!-- Calculadora de edades (disponible) -->
+                <!-- Luces de emergencia (disponible) -->
                 <Border FlexLayout.Basis="48%"
                         Margin="0,0,0,12"
                         Padding="16"
@@ -232,17 +307,17 @@
                         Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
                         StrokeThickness="1"
                         StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Calculadora de edades">
+                        SemanticProperties.Description="Luces de emergencia">
                     <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnAgeCalculatorTapped" />
+                        <TapGestureRecognizer Tapped="OnEmergencyLightsTapped" />
                     </Border.GestureRecognizers>
                     <VerticalStackLayout Spacing="10">
-                        <Image Source="age.png"
+                        <Image Source="lights.png"
                                WidthRequest="32"
                                HeightRequest="32"
                                Aspect="AspectFit"
                                HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_AgeCalculator]}"
+                        <Label Text="{Binding [Tool_EmergencyLights]}"
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />
@@ -343,81 +418,6 @@
                                Aspect="AspectFit"
                                HorizontalOptions="Start" />
                         <Label Text="{Binding [Tool_TeamPicker]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Calculadora de áreas (disponible) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Calculadora de áreas">
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnAreaCalculatorTapped" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="area.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_Area]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Calculadora de relaciones de aspecto (disponible) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Calculadora de relaciones de aspecto">
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnAspectRatioTapped" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="aspectratio.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_AspectRatio]}"
-                               FontSize="15"
-                               FontAttributes="Bold"
-                               LineBreakMode="WordWrap" />
-                    </VerticalStackLayout>
-                </Border>
-
-                <!-- Calculadora de regla de 3 simple (disponible) -->
-                <Border FlexLayout.Basis="48%"
-                        Margin="0,0,0,12"
-                        Padding="16"
-                        BackgroundColor="{DynamicResource CardBackgroundColor}"
-                        Stroke="{AppThemeBinding Light=#E2E2E2, Dark=#383838}"
-                        StrokeThickness="1"
-                        StrokeShape="RoundRectangle 12"
-                        SemanticProperties.Description="Calculadora de regla de 3 simple">
-                    <Border.GestureRecognizers>
-                        <TapGestureRecognizer Tapped="OnRuleOfThreeTapped" />
-                    </Border.GestureRecognizers>
-                    <VerticalStackLayout Spacing="10">
-                        <Image Source="ruleofthree.png"
-                               WidthRequest="32"
-                               HeightRequest="32"
-                               Aspect="AspectFit"
-                               HorizontalOptions="Start" />
-                        <Label Text="{Binding [Tool_RuleOfThree]}"
                                FontSize="15"
                                FontAttributes="Bold"
                                LineBreakMode="WordWrap" />
