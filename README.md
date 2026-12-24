@@ -8,10 +8,9 @@
   <img src="media/img_01.jpg" alt="tUtils tools screen" width="220" />
   <img src="media/img_02.jpg" alt="Random numbers tool" width="220" />
   <img src="media/img_03.jpg" alt="QR code generator tool" width="220" />
-</p>
 
-<p align="center">
-  <a href="media/video_01.mp4">Watch the tUtils demo video (MP4)</a>
+https://github.com/user-attachments/assets/af52fd83-fe3b-4d05-8b98-e243e9ce23dd
+  
 </p>
 
 ## Tech stack
