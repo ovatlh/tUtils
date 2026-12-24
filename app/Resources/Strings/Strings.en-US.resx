@@ -151,6 +151,42 @@
   <data name="Settings_ImportSuccess" xml:space="preserve">
     <value>The local database was replaced successfully. The imported settings are now active.</value>
   </data>
+  <data name="Settings_AboutSection" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="Settings_AboutDescription" xml:space="preserve">
+    <value>tUtils is a set of tools you can carry in your pocket: practical everyday utilities gathered in a single app.</value>
+  </data>
+  <data name="Settings_AboutFeatures" xml:space="preserve">
+    <value>Features</value>
+  </data>
+  <data name="Settings_AboutFeatureTools" xml:space="preserve">
+    <value>• Ruler, compass and level</value>
+  </data>
+  <data name="Settings_AboutFeatureConverters" xml:space="preserve">
+    <value>• Unit converter and area calculator</value>
+  </data>
+  <data name="Settings_AboutFeatureLights" xml:space="preserve">
+    <value>• Morse to text, emergency lights, strobe and custom lights</value>
+  </data>
+  <data name="Settings_AboutFeatureUtilities" xml:space="preserve">
+    <value>• Age calculator, random numbers, team picker, aspect ratio, simple rule of three and QR code generator</value>
+  </data>
+  <data name="Settings_AboutCreator" xml:space="preserve">
+    <value>Creator</value>
+  </data>
+  <data name="Settings_AboutWebsite" xml:space="preserve">
+    <value>Website</value>
+  </data>
+  <data name="Settings_AboutRepository" xml:space="preserve">
+    <value>Repository</value>
+  </data>
+  <data name="Settings_DisclaimerHeading" xml:space="preserve">
+    <value>Disclaimer</value>
+  </data>
+  <data name="Settings_AiDisclaimer" xml:space="preserve">
+    <value>Artificial intelligence was used as a supporting tool during the development of this application.</value>
+  </data>
 
   <!-- Ruler -->
   <data name="Unit_Cm" xml:space="preserve">
@@ -279,6 +315,18 @@
   </data>
   <data name="MorseDecode_Delete" xml:space="preserve">
     <value>Delete</value>
+  </data>
+  <data name="MorseDecode_Clear" xml:space="preserve">
+    <value>Clear</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmTitle" xml:space="preserve">
+    <value>Clear Morse code?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmMessage" xml:space="preserve">
+    <value>All Morse code content will be cleared. Do you want to continue?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmAccept" xml:space="preserve">
+    <value>Clear</value>
   </data>
 
   <!-- Emergency lights -->

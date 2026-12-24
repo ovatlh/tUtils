@@ -187,6 +187,24 @@ public partial class SettingsPage : ContentPage
         RefreshSelection();
     }
 
+    private async void OnWebsiteTapped(object? sender, TappedEventArgs e) =>
+        await OpenUrlAsync("https://ovatlh.github.io/");
+
+    private async void OnRepositoryTapped(object? sender, TappedEventArgs e) =>
+        await OpenUrlAsync("https://github.com/ovatlh/tUtils");
+
+    private async Task OpenUrlAsync(string url)
+    {
+        try
+        {
+            await Launcher.Default.OpenAsync(new Uri(url));
+        }
+        catch (Exception)
+        {
+            // Si no hay una aplicación para abrir enlaces, no se interrumpe la pantalla.
+        }
+    }
+
     private void OnLanguageClicked(object? sender, EventArgs e)
     {
         if (sender is not Button { BindingContext: LanguageInfo language })

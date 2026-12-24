@@ -151,6 +151,42 @@
   <data name="Settings_ImportSuccess" xml:space="preserve">
     <value>La base de datos local se reemplazó correctamente. Las configuraciones importadas ya están activas.</value>
   </data>
+  <data name="Settings_AboutSection" xml:space="preserve">
+    <value>Acerca de</value>
+  </data>
+  <data name="Settings_AboutDescription" xml:space="preserve">
+    <value>tUtils es un conjunto de herramientas que puedes llevar en tu bolsillo: utilidades prácticas para el día a día reunidas en una sola aplicación.</value>
+  </data>
+  <data name="Settings_AboutFeatures" xml:space="preserve">
+    <value>Funcionalidades</value>
+  </data>
+  <data name="Settings_AboutFeatureTools" xml:space="preserve">
+    <value>• Regla, brújula y nivel</value>
+  </data>
+  <data name="Settings_AboutFeatureConverters" xml:space="preserve">
+    <value>• Conversor de unidades y calculadora de áreas</value>
+  </data>
+  <data name="Settings_AboutFeatureLights" xml:space="preserve">
+    <value>• Morse a texto, luces de emergencia, estrobo y luces personalizadas</value>
+  </data>
+  <data name="Settings_AboutFeatureUtilities" xml:space="preserve">
+    <value>• Calculadora de edades, números aleatorios, selector de equipos, relaciones de aspecto, regla de 3 simple y generador de códigos QR</value>
+  </data>
+  <data name="Settings_AboutCreator" xml:space="preserve">
+    <value>Creador</value>
+  </data>
+  <data name="Settings_AboutWebsite" xml:space="preserve">
+    <value>Página web</value>
+  </data>
+  <data name="Settings_AboutRepository" xml:space="preserve">
+    <value>Repositorio</value>
+  </data>
+  <data name="Settings_DisclaimerHeading" xml:space="preserve">
+    <value>Descargo de responsabilidad</value>
+  </data>
+  <data name="Settings_AiDisclaimer" xml:space="preserve">
+    <value>Durante el desarrollo de esta aplicación se utilizó inteligencia artificial como herramienta de apoyo.</value>
+  </data>
 
   <!-- Regla -->
   <data name="Unit_Cm" xml:space="preserve">
@@ -279,6 +315,18 @@
   </data>
   <data name="MorseDecode_Delete" xml:space="preserve">
     <value>Borrar</value>
+  </data>
+  <data name="MorseDecode_Clear" xml:space="preserve">
+    <value>Limpiar</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmTitle" xml:space="preserve">
+    <value>¿Limpiar código morse?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmMessage" xml:space="preserve">
+    <value>Se borrará todo el contenido del código morse. ¿Deseas continuar?</value>
+  </data>
+  <data name="MorseDecode_ClearConfirmAccept" xml:space="preserve">
+    <value>Limpiar</value>
   </data>
 
   <!-- Luces de emergencia -->
